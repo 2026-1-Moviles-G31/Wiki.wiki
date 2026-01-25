@@ -22,4 +22,5 @@ We have chosen the following four problems:
   * [[Jessica's interview]]
   * [[Enrique's interview]]
 
+## Our two Journey maps
 
