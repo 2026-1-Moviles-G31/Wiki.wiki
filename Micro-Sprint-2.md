@@ -7,4 +7,19 @@ We have chosen the following four problems:
 3. Student Housing Trust Bridge
 4. Tutoring Appointment App
 
+## Interviews' structure, evidence and insight by person
+* Recyclable and Reusable Materials at the University
+> [[Miguel's interview]]
+
+* Clothes in Bogotá (Reuse)
+> [[Juan Esteban]]
+> [[Juan David]]
+
+* Student Housing Trust Bridge
+> [[Daniel]]
+
+* Tutoring Appointment App
+> [[Jessica]]
+> [[Enrique]]
+
 
