@@ -13,6 +13,7 @@ We have chosen the following four problems:
 
 * Clothes in Bogotá (Reuse)
 > [[Juan Esteban's interview]]
+
 > [[Juan David's interview]]
 
 * Student Housing Trust Bridge
