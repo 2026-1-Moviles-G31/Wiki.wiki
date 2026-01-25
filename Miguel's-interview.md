@@ -1,5 +1,5 @@
 # Interview Structure
 
-# Inverview evidence
+# Inverview Evidence
 
-# Inverview summary
+# Inverview Summary
