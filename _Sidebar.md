@@ -1,4 +1,4 @@
 **Micro Sprint 2**
-* [The 4 problems selected](https://github.com/2026-1-Moviles-G31/G23-MobileDevelopment/wiki/The-4-problems-selected)
+* [Micro Sprint 2 main page](https://github.com/2026-1-Moviles-G31/G23-MobileDevelopment/wiki/Micro-Sprint-2)
 * Interview Structure and Evidence
 * Interview Summary 
