@@ -12,15 +12,14 @@ We have chosen the following four problems:
   * [[Miguel's interview]]
 
 * Clothes in Bogotá (Reuse)
-> [[Juan Esteban's interview]]
-
-> [[Juan David's interview]]
+  * [[Juan Esteban's interview]]
+  * [[Juan David's interview]]
 
 * Student Housing Trust Bridge
-> [[Daniel's interview]]
+  * [[Daniel's interview]]
 
 * Tutoring Appointment App
-> [[Jessica's interview]]
-> [[Enrique's interview]]
+  * [[Jessica's interview]]
+  * [[Enrique's interview]]
 
 
