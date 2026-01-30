@@ -2,9 +2,9 @@ I selected the **Recyclable and Reusable Materials at the University** problem.
 # Interview Structure
 
 # Inverview Evidence
-- [Interview to Johan Cifuentes, a doctorate student at Uniandes](https://youtu.be/c_aoasGBRWo)
+- [Interviewing Johan Cifuentes, a doctorate student at Uniandes](https://youtu.be/c_aoasGBRWo). At one point, other people interrupted and damaged the quality of the interview, so I did another interview to ensure this point. Plus, I got to see the two perspectives relating the problem. 
+- [Interviewing Matilde, acleaning employee at Uniandes (monis)](https://youtu.be/Hhq35Qy6iSs)
 
-# Inverview Summary
 
 **Insights**:
 1. Recyclable materials dumped in the bathroom trash cannot be recycled because of cross-contamination
