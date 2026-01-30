@@ -2,7 +2,8 @@ I selected the **Recyclable and Reusable Materials at the University** problem.
 # Interview Structure
 
 # Inverview Evidence
-- [Interviewing Johan Cifuentes, a doctorate student at Uniandes](https://youtu.be/c_aoasGBRWo). At one point, other people interrupted and damaged the quality of the interview, so I did another interview to ensure this point. Plus, I got to see the two perspectives relating the problem. 
+- [Interviewing Johan Cifuentes, a doctorate student at Uniandes](https://youtu.be/c_aoasGBRWo). (At one point, other people interrupted and damaged the quality of the interview, so I did another interview to ensure this point. Plus, I got to see the two perspectives involving the problem).
+
 - [Interviewing Matilde, acleaning employee at Uniandes (monis)](https://youtu.be/Hhq35Qy6iSs)
 
 
