@@ -14,15 +14,15 @@ I selected the **Recyclable and Reusable Materials at the University** problem.
 # Inverview Evidence
 - [Interviewing Matilde, acleaning employee at Uniandes (monis)](https://youtu.be/Hhq35Qy6iSs)
 
-- [Interviewing Johan Cifuentes, a doctorate student at Uniandes](https://youtu.be/c_aoasGBRWo). (At one point, other people interrupted and damaged the quality of the interview, so I did another interview to ensure this point. Plus, I got to see the two perspectives involving the problem).
+- [Interviewing Johan Cifuentes, a doctorate student at Uniandes](https://youtu.be/c_aoasGBRWo). (At one point, other people interrupted and damaged the quality of the interview, so I did the other interview to ensure this point. Plus, I got to see the two perspectives involving the problem).
 
 
 
 
 # Insights
-1. Recyclable materials dumped in the bathroom trash cannot be recycled because of cross-contamination
-2. Batteries should be disposed in a special container and are a main problem at the University
-3. Las monitas at the University are constantly under pressure because the amount of work they need to do
-4. Disinformation about what the types of materials are recyclable or not maybe a key point in minimizing the separation problem at the University
-5. The availability of each type of trashshoot could help negligence in the separation problem at the University. 
-6. There seems to be no apparent difference in the residues separation at everypoint of the University
+1. Recyclable materials cannot be recycled if they are dumped in the bathroom trash due to cross-contamination.
+2. Batteries should be disposed of in a special container; they are a major problem at the university.
+3. The Las Monitas at the university are under constant pressure due to the amount of work they need to do.
+4. Disinformation about which materials are recyclable and which are not may be a key factor in minimising the problem of separating waste at the university.
+5. Providing more separate bins for each type of waste could help reduce the problem of negligence in waste separation at the university, since the distribution of these types of bins isn't well distributed. 
+6. There seems to be no apparent difference in residue separation at any point in the university.
