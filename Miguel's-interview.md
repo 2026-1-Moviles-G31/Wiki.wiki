@@ -1,6 +1,14 @@
 I selected the **Recyclable and Reusable Materials at the University** problem. 
 # Interview Structure
 
+| Question                                                                                                                     | Purpose                                                                                                                     |
+|------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| What is your name and your occupation at the university?                                                                     | The aim is to get to know the other person, create an environment of trust, and introduce the interviewee to the listener.  |
+| What is happening with waste separation at the university?                                                                   | To understand the overall current situation and challenges with waste separation practices on campus.                       |
+| How have you observed waste separation at the university?                                                                    | To gather the interviewee's general perception and firsthand observations of waste separation behaviors                     |
+| Why do students throw waste incorrectly into bins despite having colored bins (white, black, green)?                         | To explore root causes of improper waste disposal despite available infrastructure.                                         |
+| How does it make you feel when some students don't separate waste correctly?                                                 | To gauge the emotional or motivational impact on cleaning staff from non-compliance.                                        |
+| Have you noticed any patterns in waste separation across different university areas (e.g., one building worse than another)? | To identify location-based trends or inconsistencies in waste practices.                                                    |
 # Inverview Evidence
 - [Interviewing Johan Cifuentes, a doctorate student at Uniandes](https://youtu.be/c_aoasGBRWo). (At one point, other people interrupted and damaged the quality of the interview, so I did another interview to ensure this point. Plus, I got to see the two perspectives involving the problem).
 
