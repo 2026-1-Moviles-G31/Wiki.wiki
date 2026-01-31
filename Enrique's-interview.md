@@ -30,7 +30,7 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **What:** There is a strong preference for real-time communication tools over traditional institutional email.
 
-**How:** uan highlights that emails are often responded to at the last minute or not at all, whereas platforms like Discord provide a much smoother, approachable communication flow.
+**How:** user highlights that emails are often responded to at the last minute or not at all, whereas platforms like Discord provide a much smoother, approachable communication flow.
 
 **Why:** In a fast-paced engineering curriculum, a delayed response is equivalent to no response; students need immediate confirmation to manage their study schedules effectively.
 
