@@ -9,7 +9,7 @@ We have chosen the following four problems:
 
 ## Interviews' structure, evidence and insight by person
 * Recyclable and Reusable Materials at the University
-  * [[Miguel's interview]] (Miguel Arturo Reina)
+  * [[Miguel's interview]] 
 
 * Clothes in Bogotá (Reuse)
   * [[Juan Esteban's interview]]
