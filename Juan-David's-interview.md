@@ -1,5 +1,27 @@
 # Interview Structure
+| **Question** | **Purpose of the Question** |
+|---|---|
+| | |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
 
 # Inverview Evidence
 
-# Inverview Summary
+# Situations presented in the interview
+
+| Situation | What? | How? | Why? | Who? |
+|----------|------|-----|-----|-----|
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+
+## # Insights
