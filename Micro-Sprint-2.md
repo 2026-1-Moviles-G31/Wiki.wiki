@@ -37,7 +37,11 @@ This Journey Map is based on Jessica's interview
 <img width="100%" alt="Gabriel´s journey map" src="https://github.com/user-attachments/assets/499fdf26-2e87-41e6-835a-92d4fb536b3e" />
 
 ## Brainstorming process
-We decided to focus on the Tutoring App Appointment
+We decided to focus on the Tutoring App Appointment since the topic is something we all went through at some point. To do so, we created a padlet and shared ideas using the divergence and convergence technique.
+
+For instance, for divergence each of us tried to come up with a different idea for solving the problem based on the interviews and journey map developed. For convergence each of us voted using hearts to focus on one idea. Turns out we agreed on the idea of making an app that connects tutors with students so that the tutors could earn some revenue for sharing their knowledge and experience in a course and the student could resolve their questions. (Padlet)[https://padlet.com/uniandes/ideas-for-tutoring-app-704q8832w7kd8x5r]
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7d79840f-50ff-4321-8632-ca6b5ce44783" />
+
 
 ## The prototype of our solution
 
