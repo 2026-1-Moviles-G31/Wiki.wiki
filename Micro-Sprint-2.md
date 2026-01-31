@@ -24,3 +24,9 @@ We have chosen the following four problems:
 
 ## Our two Journey maps
 
+For the Journey maps, we have selected to do the **Student Housing Trust Bridge** and ***
+
+### The experience of a foreign student looking for housing
+
+
+
