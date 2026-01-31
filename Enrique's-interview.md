@@ -22,37 +22,46 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 ## Who
 
-- Quién: Mujer de 24 años, coordinadora de marketing en una empresa.
-- Perfil: Persona organizada, con un alto sentido de la practicidad y el valor de las prendas.
+
+- Who: Male, 24 years old, eighth-semester undergraduate student in ISIS.
+- Profile: Individual with many academic obligations and experience in the academic field.
 
 ## Insight 1:
 
-**What:** La usuaria termina donando su ropa a la persona que ayuda en su casa en lugar de a fundaciones u organizaciones formales.
+**What:** There is a strong preference for real-time communication tools over traditional institutional email.
 
-**How:** Se siente limitada y con falta de "contexto" o contactos confiables. Esto le resulta difícil y "molesto" encontrar lugares para donar en comparación con vender.
+**How:** uan highlights that emails are often responded to at the last minute or not at all, whereas platforms like Discord provide a much smoother, approachable communication flow.
 
-**Why:** Existe una barrera de desinformación y desconfianza. Ella prefiere la entrega directa a alguien conocido porque no tiene garantías de que una organización cumpla con sus expectativas de transparencia o misión.
+**Why:** In a fast-paced engineering curriculum, a delayed response is equivalent to no response; students need immediate confirmation to manage their study schedules effectively.
 
 ## Insight 2:
 
-**What:** Busca una herramienta que consolide opciones de donación y venta, que sea fácil de usar y no requiera llenar demasiada información.
+**What:** Tutoring is only perceived as valuable if it aligns perfectly with the specific professor's curriculum and section.
 
-**How:** Actúa de forma práctica, ya utiliza sus propias redes sociales para vender por facilidad, pero se frustra al no tener un canal digital igual de ágil para donar.
+**How:** Juan shares a negative experience where a paid tutor explained topics that only appeared in "other sections," leading to a perceived waste of time and money.
 
-**Why:** Su tiempo es un recurso crítico. Para ella, el acto de disponer de la ropa (aunque sea para donar) debe estar integrado a su estilo de vida digital, si el proceso es manual o burocrático, la intención de ayudar pierde prioridad frente a la pereza logística.
+**Why:** Students aren't just looking for subject mastery; they are looking for assessment mastery. Knowledge that doesn't translate directly to their specific exam is considered irrelevant.
 
 ## Insight 3:
 
-**What:** Clasifica su ropa estrictamente: lo que no usa hace años va a donación, mientras que lo reciente intenta venderlo primero (y solo se dona si no se vende).
+**What:** Paid tutoring is viewed as an "extreme" or final option after all free avenues are exhausted.
 
-**How:** Mantiene una estructura de clóset organizada por frecuencia de uso y antigüedad, moviendo las prendas entre categorías según su estado.
+**How:** Juan's routine starts with resolve-it-yourself, then peers, then faculty TAs (monitors); he only considers external help for critical, unresolved situations.
 
-**Why:** Maneja un equilibrio entre recuperación económica y altruismo. Considera que las prendas más nuevas aún poseen un "capital" que quiere recuperar, mientras que la ropa con años de desuso ya ha cumplido su ciclo personal y solo tiene valor como impacto social.
+**Why:** Students operate on a limited budget; the perceived value of a paid tutor must significantly outweigh the "free" support already provided by the university.
 
 ## Insight 4:
 
-**What:** La entrevistada opta por entregar la ropa a la persona que ayuda en su casa como su método principal de donación.
+**What:** Efficiency is measured by the quality of the scheduling and hosting tools used.
 
-**How:** Admite que lo hace porque no conoce fundaciones ni tiene "contextos" claros, a pesar de que le gustaría saber a quién más podría donarle.
+**How:** He explicitly mentions Doodle for coordinating group availability and Discord for hosting the actual interaction.
 
-**Why:** Esto revela que en Bogotá, las redes informales son más fuertes que las institucionales debido a la falta de visibilidad de las organizaciones.
+**Why:** These tools reduce the administrative friction of "setting up" a meeting, allowing the student to focus entirely on the academic problem at hand.
+
+## Insight 5:
+
+**What:** The choice between virtual and in-person tutoring is determined by the subject's complexity.
+
+**How:** For "heavy" or difficult subjects, he demands in-person sessions with a physical whiteboard; for "average" subjects, virtuality is acceptable.
+
+**Why:** A physical whiteboard provides a level of procedural clarity and focus that is often lost in digital screen-sharing for high-stakes engineering problems.
