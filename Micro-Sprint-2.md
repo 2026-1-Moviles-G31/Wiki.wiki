@@ -27,7 +27,7 @@ We have chosen the following four problems:
 For the Journey maps, we have selected to do the **Student Housing Trust Bridge** and ***
 
 ### The experience of a foreign student looking for housing
-
+This Journey Map is based on Daniel's interview
 
 <img width="100%" alt="JourneyMap-Housing" src="https://github.com/user-attachments/assets/298ba8bd-6381-4b15-bacf-0ef2de923180" />
 
