@@ -26,7 +26,7 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 - Who: Male, 24 years old, eighth-semester undergraduate student in ISIS.
 - Profile: Individual with many academic obligations and experience in the academic field.
 
-## Insight 1:
+## Situation 1:
 
 **What:** There is a strong preference for real-time communication tools over traditional institutional email.
 
@@ -34,7 +34,9 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** In a fast-paced engineering curriculum, a delayed response is equivalent to no response; students need immediate confirmation to manage their study schedules effectively.
 
-## Insight 2:
+**Insight:** 
+
+## Situation 2:
 
 **What:** Tutoring is only perceived as valuable if it aligns perfectly with the specific professor's curriculum and section.
 
@@ -42,7 +44,9 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** Students aren't just looking for subject mastery; they are looking for assessment mastery. Knowledge that doesn't translate directly to their specific exam is considered irrelevant.
 
-## Insight 3:
+**Insight:**
+
+## Situation 3:
 
 **What:** Paid tutoring is viewed as an "extreme" or final option after all free avenues are exhausted.
 
@@ -50,7 +54,9 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** Students operate on a limited budget; the perceived value of a paid tutor must significantly outweigh the "free" support already provided by the university.
 
-## Insight 4:
+**Insight:**
+
+## Situation 4:
 
 **What:** Efficiency is measured by the quality of the scheduling and hosting tools used.
 
@@ -58,10 +64,14 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** These tools reduce the administrative friction of "setting up" a meeting, allowing the student to focus entirely on the academic problem at hand.
 
-## Insight 5:
+**Insight:**
+
+## Situation 5:
 
 **What:** The choice between virtual and in-person tutoring is determined by the subject's complexity.
 
 **How:** For "heavy" or difficult subjects, he demands in-person sessions with a physical whiteboard; for "average" subjects, virtuality is acceptable.
 
 **Why:** A physical whiteboard provides a level of procedural clarity and focus that is often lost in digital screen-sharing for high-stakes engineering problems.
+
+**Insight:**
