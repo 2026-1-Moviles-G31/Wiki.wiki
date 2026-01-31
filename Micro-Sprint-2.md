@@ -22,6 +22,8 @@ We have chosen the following four problems:
   * [[Jessica's interview]]
   * [[Enrique's interview]]
 
+[Interviews' summary (highlights)](link)
+
 ## Our two Journey maps
 
 For the Journey maps, we have selected to do the **Student Housing Trust Bridge** and **Tutoring Appointment App**
