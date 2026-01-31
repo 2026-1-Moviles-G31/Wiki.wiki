@@ -9,7 +9,7 @@
 | What barriers do you most frequently encounter when seeking academic help? | To identify obstacles that cause students to remain uncertain (e.g., embarrassment, lack of time, or complex procedures) in order to design a solution that reduces or eliminates these barriers. |
 | How valuable would it be for you to be able to contact upperclassmen to resolve specific questions? | To validate the project’s core proposal by assessing whether students value support from peers who have already taken the course. |
 | Who do you currently turn to when you have academic questions, and what is your relationship with those people? | To identify the student’s current support network and assess whether trust plays a key role in seeking help, in order to replicate that sense of comfort within the project. |
-| How would you describe the ideal person to help you resolve an academic question? | To understand what students value beyond technical knowledge (e.g., empathy, patience, and approachability) and define the ideal tutor profile for the project. |
+| How would you describe the ideal person to help you resolve an academic question? | To understand what students value beyond technical knowledge (empathy, patience, and approachability) and define the ideal tutor profile for the project. |
 
 
 # Inverview Evidence
