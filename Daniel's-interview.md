@@ -21,13 +21,13 @@ https://youtu.be/x4r2zzefjI8
 
 ## Who
 
-- **Who:** Female university student.
+- **Who:** Female university student.  
 - **Profile:** Student who moved to Bogotá from another city and looked for an apartment to live with roommates when starting her studies. Cautious person with high sensitivity toward trust and safety.
 
-## Insight 1
+## Situation 1
 
 **What:**  
-The interviewee searched for housing mainly through general internet searches using Google and non‑specialized links.
+The interviewee searched for housing mainly through general internet searches using Google and non-specialized links.
 
 **How:**  
 She felt distrustful during the process, especially when reviewing basic information such as photos and property descriptions.
@@ -35,7 +35,10 @@ She felt distrustful during the process, especially when reviewing basic informa
 **Why:**  
 There was no reliable source to verify the authenticity of the information, forcing her to assume risks from the very beginning of the search.
 
-## Insight 2
+**Insight:**  
+Students suffer when searching for housing because the available sources are not reliable or specialized for their context.
+
+## Situation 2
 
 **What:**  
 The interviewee considers both the physical place and the people involved (landlord and roommates) as key factors when choosing housing.
@@ -44,9 +47,12 @@ The interviewee considers both the physical place and the people involved (landl
 She felt insecure about both aspects, being unable to easily assess the reliability of the landlord or the people she would live with.
 
 **Why:**  
-The lack of previous references and shared experiences from other students limits informed decision‑making.
+The lack of previous references and shared experiences from other students limits informed decision-making.
 
-## Insight 3
+**Insight:**  
+Housing decisions for students depend not only on the place itself, but also on trust in the people involved.
+
+## Situation 3
 
 **What:**  
 The interviewee relied mainly on online reviews to build trust.
@@ -57,7 +63,10 @@ She used reviews as a validation mechanism, even though they were not always cle
 **Why:**  
 Reviews represent the only available way to reduce uncertainty before making an important decision.
 
-## Insight 4
+**Insight:**  
+In the absence of verified information, students rely on informal reviews to compensate for uncertainty.
+
+## Situation 4
 
 **What:**  
 The interviewee reacted very positively to the idea of a platform exclusive to students with institutional email verification.
@@ -67,3 +76,6 @@ She identified user verification as the most valuable element of the proposal.
 
 **Why:**  
 Belonging to a verified university community creates a stronger sense of security and reduces fear of scams.
+
+**Insight:**  
+Verification within a university community is perceived as a key factor to generate trust in housing platforms.
