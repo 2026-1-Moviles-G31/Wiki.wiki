@@ -2,16 +2,18 @@
 
 |**Pregunta**|**Propósito de la pregunta**|
 |---|---|
-|¿Qué edad tienes y a qué te dedicas actualmente?|Establecer el perfil demográfico y el contexto académico/laboral del entrevistado.|
-|¿En qué situaciones sueles necesitar ayuda académica y qué haces normalmente hoy en día?|Entender los detonantes de búsqueda y soluciones actuales (monitores, amigos, etc.).|
-|Cuando necesitas ayuda para una materia o tema, ¿qué haces normalmente hoy en día?|Identificar comportamientos actuales y soluciones alternativas (YouTube, amigos, clases presenciales, etc.).|
-|¿Qué es lo más difícil o frustrante de conseguir tutorías actualmente?|Detectar puntos de dolor, barreras y fricciones reales en la experiencia actual.|
-|¿Has usado alguna plataforma de tutorías en línea? Si sí, ¿qué te gustó y qué no?|Extraer aprendizajes de experiencias previas y oportunidades de mejora.|
-|¿Qué factores te harían confiar en un tutor en línea (perfil, calificaciones, precio, certificaciones, otros)?|Identificar criterios de confianza y credibilidad clave para el diseño de la app.|
-|¿Qué tan importante es para ti la flexibilidad de horarios y la inmediatez al solicitar una tutoría?|Validar necesidades de disponibilidad, urgencia y uso en tiempo real.|
-|¿Prefieres tutorías en video, chat, pizarra compartida o una combinación? ¿Por qué?|Entender preferencias de interacción y formato para decisiones de diseño UX/UI.|
-|¿Qué te haría volver a usar una aplicación de tutorías en línea de manera frecuente? ¿Por qué?|Identificar factores de retención y valor percibido por el usuario.|
-|Si pudieras cambiar una sola cosa de las tutorías en línea actuales, ¿cuál sería? ¿Por qué?|Obtener un insight directo sobre la principal oportunidad de mejora desde la voz del usuario.|
+|How old are you and what do you currently do (student, professional, other)?|Establish the interviewee’s demographic profile and academic/work context.|
+
+|In what situations do you usually need academic help or tutoring?|Understand the real usage context and the triggers that lead the user to seek tutoring.|
+
+|When you need help with a subject or topic, what do you usually do today?|Identify current behaviors and alternative solutions (YouTube, friends, in-person classes, etc.).|
+|What is the most difficult or frustrating part of finding tutoring services today?|Detect real pain points, barriers, and frictions in the current experience.|
+|Have you used any online tutoring platforms? If so, what did you like and dislike about them?|Extract learnings from previous experiences and identify improvement opportunities.|
+|What factors would make you trust an online tutor (profile, ratings, price, certifications, others)?|Identify key trust and credibility criteria for app design.|
+|How important are schedule flexibility and immediacy when requesting a tutoring session for you?|Validate needs related to availability, urgency, and real-time use.|
+|Do you prefer tutoring via video, chat, shared whiteboard, or a combination? Why?|Understand interaction and format preferences for UX/UI design decisions.|
+|What would make you use an online tutoring application on a regular basis?|Identify retention factors and perceived user value.|
+|If you could change one thing about current online tutoring services, what would it be?|Obtain a direct insight into the main improvement opportunity from the user’s perspective.|
 
 
 # Inverview Evidence
