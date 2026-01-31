@@ -37,6 +37,7 @@ This Journey Map is based on Jessica's interview
 <img width="100%" alt="Gabriel´s journey map" src="https://github.com/user-attachments/assets/499fdf26-2e87-41e6-835a-92d4fb536b3e" />
 
 ## Brainstorming process
+We decided to focus on the Tutoring App Appointment
 
 ## The prototype of our solution
 
