@@ -44,7 +44,7 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** Students aren't just looking for subject mastery; they are looking for assessment mastery. Knowledge that doesn't translate directly to their specific exam is considered irrelevant.
 
-**insight:**The "Product" being sold isn't knowledge—it's exam performance. A successful platform must categorize tutors not just by "Subject" (Calculus), but by "Professor/Section" to ensure content relevance and user retention.
+**insight:** The "Product" being sold isn't knowledge—it's exam performance. A successful platform must categorize tutors not just by "Subject" (Calculus), but by "Professor/Section" to ensure content relevance and user retention.
 
 ## Situation 3:
 
@@ -54,7 +54,7 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** Students operate on a limited budget; the perceived value of a paid tutor must significantly outweigh the "free" support already provided by the university.
 
-**insight:**A paid service is a competitor to "free time," not just other paid services. The platform must position itself as a premium "time-saver" that solves problems faster and more accurately than a volunteer monitor can.
+**insight:** A paid service is a competitor to "free time," not just other paid services. The platform must position itself as a premium "time-saver" that solves problems faster and more accurately than a volunteer monitor can.
 
 ## Situation 4:
 
@@ -64,7 +64,7 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** These tools reduce the administrative friction of "setting up" a meeting, allowing the student to focus entirely on the academic problem at hand.
 
-**insight**Logistical friction is a primary churn factor. The platform should ideally integrate scheduling (Doodle-like) and hosting (Discord-like) within its own ecosystem to minimize the cognitive load of switching between multiple apps.
+**insight** Logistical friction is a primary churn factor. The platform should ideally integrate scheduling (Doodle-like) and hosting (Discord-like) within its own ecosystem to minimize the cognitive load of switching between multiple apps.
 
 ## Situation 5:
 
@@ -74,4 +74,4 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** A physical whiteboard provides a level of procedural clarity and focus that is often lost in digital screen-sharing for high-stakes engineering problems.
 
-**insight:**Virtuality has a "complexity ceiling." For STEM-heavy applications, the platform should offer a hybrid model or invest in high-fidelity digital whiteboarding tools that replicate the "step-by-step" physical experience.
+**insight:** Virtuality has a "complexity ceiling." For STEM-heavy applications, the platform should offer a hybrid model or invest in high-fidelity digital whiteboarding tools that replicate the "step-by-step" physical experience.
