@@ -5,7 +5,6 @@
 |How old are you and what do you currently do (student, professional, other)?|Establish the interviewee’s demographic profile and academic/work context.|
 
 |In what situations do you usually need academic help or tutoring?|Understand the real usage context and the triggers that lead the user to seek tutoring.|
-
 |When you need help with a subject or topic, what do you usually do today?|Identify current behaviors and alternative solutions (YouTube, friends, in-person classes, etc.).|
 |What is the most difficult or frustrating part of finding tutoring services today?|Detect real pain points, barriers, and frictions in the current experience.|
 |Have you used any online tutoring platforms? If so, what did you like and dislike about them?|Extract learnings from previous experiences and identify improvement opportunities.|
