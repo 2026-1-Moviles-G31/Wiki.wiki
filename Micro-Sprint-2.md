@@ -22,7 +22,7 @@ We have chosen the following four problems:
   * [[Jessica's interview]]
   * [[Enrique's interview]]
 
-[Interviews' summary (highlights)](link)
+[Interviews' summary (highlights)](https://youtu.be/8I6fZGQrgS8?si=mUrB61qdLzmkoULy)
 
 ## Our two Journey maps
 
