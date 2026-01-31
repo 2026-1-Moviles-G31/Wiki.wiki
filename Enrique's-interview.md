@@ -16,7 +16,7 @@
 
 # Interview Evidence
 
-D:\USUARIO\Documentos\Zoom\2026-01-30 19.15.14 Reunión de Zoom de Enrique Gomez Gonzalez 
+https://uniandes-my.sharepoint.com/:u:/r/personal/e_gomezg_uniandes_edu_co/Documents/entrevista_usuario.m4a?csf=1&web=1&e=r7gzu6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)https://uniandes-my.sharepoint.com/:u:/r/personal/e_gomezg_uniandes_edu_co/Documents/[entrevista_usuario.m4a](https://uniandes-my.sharepoint.com/:u:/r/personal/e_gomezg_uniandes_edu_co/Documents/entrevista_usuario.m4a?csf=1&web=1&e=r7gzu6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)?csf=1&web=1&e=r7gzu6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
 # Interview Summary
 
