@@ -52,7 +52,7 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 ### Insight 3:
 
-Garments undergo a shift in perceived value from financial assets (items to sell) to social assets (items to donate) based strictly on a "time-since-last-wear" threshold, meaning users only feel comfortable donating once the economic potential of the item has "expired" in their minds.
+- Garments undergo a shift in perceived value from financial assets (items to sell) to social assets (items to donate) based strictly on a "time-since-last-wear" threshold, meaning users only feel comfortable donating once the economic potential of the item has "expired" in their minds.
 
 ## Situation 4:
 
@@ -64,4 +64,4 @@ Garments undergo a shift in perceived value from financial assets (items to sell
 
 ### Insight 4:
 
-Users don't view their clothes as generic waste; they see them as objects with specific identities (materials/styles). A major barrier to donation is the fear that a "generic" bin will devalue the item’s specialty, leading to a need for specialized destinations that respect the garment's specific craft.
+- Users don't view their clothes as generic waste; they see them as objects with specific identities (materials/styles). A major barrier to donation is the fear that a "generic" bin will devalue the item’s specialty, leading to a need for specialized destinations that respect the garment's specific craft.
