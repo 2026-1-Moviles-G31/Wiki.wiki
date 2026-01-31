@@ -1,6 +1,6 @@
 # Interview Structure
 
-|**Pregunta**|**Propósito de la pregunta**|
+|**Question**|**Purpose of the question**|
 |---|---|
 |How old are you, and what is your current occupation?|To establish the interviewee's demographic profile and context.|
 |What is your usual process from the moment you decide you no longer want a garment until it leaves your home?|To understand the user's routine and natural behavior without bias.|
@@ -15,37 +15,37 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 ## Who
 
-- Quién: Mujer de 24 años, coordinadora de marketing en una empresa.
-- Perfil: Persona organizada, con un alto sentido de la practicidad y el valor de las prendas.
+- Who: 24-year-old woman, marketing coordinator at a company.
+- Profile: An organized individual with a high sense of practicality and a keen eye for the value of garments.
 
-## Insight 1:
+## Situation 1:
 
-**What:** La usuaria termina donando su ropa a la persona que ayuda en su casa en lugar de a fundaciones u organizaciones formales.
+**What:** The user ends up donating her clothes to her domestic worker instead of formal foundations or organizations.
 
-**How:** Se siente limitada y con falta de "contexto" o contactos confiables. Esto le resulta difícil y "molesto" encontrar lugares para donar en comparación con vender.
+**How:** She feels restricted by a lack of "context" or reliable contacts. She finds searching for donation spots difficult and "annoying" compared to the ease of selling.
 
-**Why:** Existe una barrera de desinformación y desconfianza. Ella prefiere la entrega directa a alguien conocido porque no tiene garantías de que una organización cumpla con sus expectativas de transparencia o misión.
+**Why:** There is a barrier of misinformation and distrust. She prefers direct hand-offs to someone she knows because she lacks guarantees that an organization will meet her expectations regarding transparency or mission.
 
-## Insight 2:
+## Situation 2:
 
-**What:** Busca una herramienta que consolide opciones de donación y venta, que sea fácil de usar y no requiera llenar demasiada información.
+**What:** She is looking for a tool that consolidates donation and sales options, is easy to use, and doesn't require filling out excessive information.
 
-**How:** Actúa de forma práctica, ya utiliza sus propias redes sociales para vender por facilidad, pero se frustra al no tener un canal digital igual de ágil para donar.
+**How:** She acts practically; she already uses her own social media accounts to sell items for convenience, but she feels frustrated by the lack of a digital channel for donating that is just as agile.
 
-**Why:** Su tiempo es un recurso crítico. Para ella, el acto de disponer de la ropa (aunque sea para donar) debe estar integrado a su estilo de vida digital, si el proceso es manual o burocrático, la intención de ayudar pierde prioridad frente a la pereza logística.
+**Why:** Her time is a critical resource. For her, the act of disposing of clothes—even for donation—must be integrated into her digital lifestyle. If the process is manual or bureaucratic, the intention to help loses priority to logistical friction.
 
-## Insight 3:
+## Situation 3:
 
-**What:** Clasifica su ropa estrictamente: lo que no usa hace años va a donación, mientras que lo reciente intenta venderlo primero (y solo se dona si no se vende).
+**What:** She classifies her clothes strictly: items not worn for years go to donation, while recent items are put up for sale first (and only donated if they don't sell).
 
-**How:** Mantiene una estructura de clóset organizada por frecuencia de uso y antigüedad, moviendo las prendas entre categorías según su estado.
+**How:** She maintains a closet structure organized by frequency of use and age, moving garments between categories based on their condition.
 
-**Why:** Maneja un equilibrio entre recuperación económica y altruismo. Considera que las prendas más nuevas aún poseen un "capital" que quiere recuperar, mientras que la ropa con años de desuso ya ha cumplido su ciclo personal y solo tiene valor como impacto social.
+**Why:** She manages a balance between financial recovery and altruism. She considers newer garments to still hold "capital" she wants to recover, while clothes unused for years have completed their personal cycle and only hold value for social impact.
 
-## Insight 4:
+## Situation 4:
 
-**What:** La entrevistada opta por entregar la ropa a la persona que ayuda en su casa como su método principal de donación.
+**What:** The interviewee opts to give her clothes to her domestic helper as her primary donation method.
 
-**How:** Admite que lo hace porque no conoce fundaciones ni tiene "contextos" claros, a pesar de que le gustaría saber a quién más podría donarle.
+**How:** She admits she does this because she is unaware of foundations and lacks clear "contexts," even though she would like to know who else she could donate to.
 
-**Why:** Esto revela que en Bogotá, las redes informales son más fuertes que las institucionales debido a la falta de visibilidad de las organizaciones.
+**Why:** This reveals that in Bogotá, informal networks are stronger than institutional ones due to the lack of visibility of formal organizations.
