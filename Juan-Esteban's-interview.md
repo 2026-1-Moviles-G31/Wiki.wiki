@@ -2,10 +2,10 @@
 
 |**Pregunta**|**Propósito de la pregunta**|
 |---|---|
-|¿Qué edad tienes y a qué te dedicas actualmente?|Establecer el perfil demográfico y contexto del entrevistado|
-|¿Cómo es tu proceso habitual desde que decides que ya no quieres una prenda hasta que sale de tu casa?|Entender la rutina y el comportamiento natural del usuario sin sesgos.|
-|¿Qué es lo más difícil o molesto de intentar donar o vender ropa usada en Bogotá?|Extraer "Insights" sobre las barreras reales que enfrenta el ciudadano|
-|¿Qué señales o información te darían la seguridad de que la ropa que entregaste llego a un lugar que cumpla tus expectativas?|Identificar los criterios de confianza y las necesidades de transparencia del usuario para validar si la desconfianza es un factor que impide la reutilización|
+|How old are you, and what is your current occupation?|To establish the interviewee's demographic profile and context.|
+|What is your usual process from the moment you decide you no longer want a garment until it leaves your home?|To understand the user's routine and natural behavior without bias.|
+|What is the most difficult or annoying part of trying to donate or sell used clothes in Bogotá?|To extract insights regarding the actual barriers faced by citizens|
+|What signs or information would give you the assurance that the clothes you handed over reached a destination that meets your expectations?|To identify trust criteria and transparency needs to validate if distrust is a factor preventing reuse.|
 
 # Inverview Evidence
 
