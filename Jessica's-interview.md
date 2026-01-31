@@ -29,38 +29,16 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/js_garay_uniandes_edu_co/IQAUu
 | Lack of a peer support network for consulting on class topics | The student acknowledges that contacting students in higher semesters would be valuable, but currently has no one to turn to. | There is no direct channel; ideally, he would look for students who have already passed the course and have time to help. | Senior students contribute practical experience and course-specific knowledge; however, the lack of a network prevents access to this support. | Students in higher semesters and the student himself |
 
 
-## Who
+## # Insights
 
+1. When faced with academic difficulties, students prefer tools that allow for immediate and independent problem-solving rather than relying on human assistance.
 
+2. Students tend to consult websites, YouTube, and AI tools before considering institutional or peer-based support.
 
-## Insight 1:
+3. Official academic support channels are perceived as unclear and difficult to navigate.
 
-**What:** 
+4. As a result, students view institutional support as less efficient than self-service digital tools.
 
-**How:**
+5. Peer support from upperclassmen is considered highly valuable but largely inaccessible. Students recognize the unique value of advice from those who have already passed the course yet lack a clear way to connect with them.
 
-**Why:**
-
-## Insight 2:
-
-**What:** 
-
-**How:** 
-
-**Why:** 
-
-## Insight 3:
-
-**What:**
-
-**How:** 
-
-**Why:**
-
-## Insight 4:
-
-**What:** 
-
-**How:**
-
-**Why:** 
+6. The absence of a peer support network leaves students academically isolated and increasingly dependent on digital resources.
