@@ -16,7 +16,7 @@
 
 # Interview Evidence
 
-https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQanvwTGEyT79v3f9tkVeZAQwILvNj1BeHTiltnOVOmok?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SiVMBl
+https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQanvwTGEyT79v3f9tkVeZAQwILvNj1BeHTiltnOVOmok?e=2HuG3o
 
 # Interview Summary
 
