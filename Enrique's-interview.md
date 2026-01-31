@@ -16,7 +16,7 @@
 
 # Interview Evidence
 
-https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQanvwTGEyT79v3f9tkVeZAQwILvNj1BeHTiltnOVOmok?e=2HuG3o
+D:\USUARIO\Documentos\Zoom\2026-01-30 19.15.14 Reunión de Zoom de Enrique Gomez Gonzalez 
 
 # Interview Summary
 
