@@ -34,7 +34,7 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** In a fast-paced engineering curriculum, a delayed response is equivalent to no response; students need immediate confirmation to manage their study schedules effectively.
 
-**Insight:** Efficiency in academic support is defined by response speed, not formal protocol. To be viable, a tutoring platform must integrate instant messaging (like Discord) rather than relying on asynchronous ticketing or email systems.
+**insight:** Efficiency in academic support is defined by response speed, not formal protocol. To be viable, a tutoring platform must integrate instant messaging (like Discord) rather than relying on asynchronous ticketing or email systems.
 
 ## Situation 2:
 
