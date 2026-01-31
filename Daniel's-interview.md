@@ -1,69 +1,69 @@
 # Interview Structure
 
-| **Pregunta** | **Propósito de la pregunta** |
+| **Question** | **Purpose of the question** |
 |---|---|
-| ¿Puedes contarme quién eres, qué estudias y si eres de Bogotá o vienes de otra ciudad? | Establecer el perfil del entrevistado y su contexto como estudiante |
-| ¿Cuándo fue la última vez que buscaste un lugar para vivir y qué tipo de vivienda estabas buscando? | Entender el contexto inicial y el tipo de necesidad habitacional |
-| ¿Cómo fue tu proceso de búsqueda de vivienda paso a paso? | Identificar el flujo natural de acciones del usuario sin inducir respuestas |
-| ¿Cómo te sentiste durante el proceso de búsqueda de vivienda? | Explorar emociones asociadas al proceso |
-| ¿En qué aspectos te sentiste más insegura o desconfiada durante la búsqueda? | Identificar puntos críticos de desconfianza |
-| ¿Has escuchado o vivido malas experiencias o estafas relacionadas con vivienda estudiantil? | Validar la percepción de riesgo dentro del ecosistema |
-| ¿Qué factores son más importantes para ti al elegir dónde vivir? | Priorizar criterios de decisión del usuario |
-| ¿En qué te basaste para confiar en un arrendador o en el lugar? | Identificar mecanismos actuales de generación de confianza |
-| ¿Qué opinas de una plataforma exclusiva para estudiantes con usuarios verificados y sistema de reseñas? | Validar la hipótesis de la solución propuesta |
-| ¿Te sería útil que la misma app ayudara a encontrar vivienda y roommates? | Validar la integración de ambas necesidades |
+| Can you tell me who you are, what you study, and whether you are from Bogotá or another city? | Establish the interviewee’s profile and student context |
+| When was the last time you looked for a place to live and what type of housing were you looking for? | Understand the initial context and housing need |
+| Can you describe your housing search process step by step? | Identify the user’s natural flow of actions without bias |
+| How did you feel during the housing search process? | Explore emotions associated with the process |
+| In which aspects did you feel most insecure or distrustful during the search? | Identify critical points of distrust |
+| Have you heard about or experienced bad situations or scams related to student housing? | Validate the perception of risk within the ecosystem |
+| What factors are most important to you when choosing where to live? | Prioritize the user’s decision criteria |
+| What did you rely on to trust a landlord or a place? | Identify current trust‑building mechanisms |
+| What do you think about a platform exclusive to students with verified users and a review system? | Validate the proposed solution hypothesis |
+| Would it be useful for you if the same app helped you find housing and roommates? | Validate the integration of both needs |
 
 # Interview Evidence
 
-https://youtu.be/x4r2zzefjI8
+(Attach here the audio, video, or transcript of the interview)
 
 # Interview Summary
 
 ## Who
 
-- **Quién:** Mujer, estudiante universitaria.
-- **Perfil:** Estudiante que llegó a Bogotá desde otra ciudad, buscaba apartamento para vivir con roommates al iniciar sus estudios. Persona cautelosa, con alta sensibilidad frente a la confianza y la seguridad.
+- **Who:** Female university student.
+- **Profile:** Student who moved to Bogotá from another city and looked for an apartment to live with roommates when starting her studies. Cautious person with high sensitivity toward trust and safety.
 
 ## Insight 1
 
 **What:**  
-La entrevistada buscó vivienda principalmente a través de búsquedas generales en internet, utilizando Google y enlaces encontrados sin una plataforma especializada.
+The interviewee searched for housing mainly through general internet searches using Google and non‑specialized links.
 
 **How:**  
-Se sintió desconfiada durante el proceso, especialmente al revisar información básica como fotos y descripciones del lugar.
+She felt distrustful during the process, especially when reviewing basic information such as photos and property descriptions.
 
 **Why:**  
-No existía una fuente confiable que validara la autenticidad de la información, lo que la obligó a asumir riesgos desde el inicio de la búsqueda.
+There was no reliable source to verify the authenticity of the information, forcing her to assume risks from the very beginning of the search.
 
 ## Insight 2
 
 **What:**  
-La entrevistada percibe tanto al lugar físico como a las personas involucradas (arrendador y roommates) como factores clave en su decisión de vivienda.
+The interviewee considers both the physical place and the people involved (landlord and roommates) as key factors when choosing housing.
 
 **How:**  
-Se sintió insegura respecto a ambos aspectos, sin poder evaluar fácilmente la confiabilidad del arrendador ni de las personas con las que iba a vivir.
+She felt insecure about both aspects, being unable to easily assess the reliability of the landlord or the people she would live with.
 
 **Why:**  
-La falta de referencias previas y experiencias compartidas por otros estudiantes limita la capacidad de tomar decisiones informadas.
+The lack of previous references and shared experiences from other students limits informed decision‑making.
 
 ## Insight 3
 
 **What:**  
-La entrevistada se basó principalmente en reseñas encontradas en internet para generar confianza.
+The interviewee relied mainly on online reviews to build trust.
 
 **How:**  
-Utilizó estas reseñas como mecanismo de validación, aunque no siempre eran claras ni específicas para estudiantes.
+She used reviews as a validation mechanism, even though they were not always clear or specific to students.
 
 **Why:**  
-Las reseñas representan el único medio disponible para reducir la incertidumbre antes de tomar una decisión importante.
+Reviews represent the only available way to reduce uncertainty before making an important decision.
 
 ## Insight 4
 
 **What:**  
-La entrevistada reaccionó de forma muy positiva a la idea de una plataforma exclusiva para estudiantes con verificación por correo institucional.
+The interviewee reacted very positively to the idea of a platform exclusive to students with institutional email verification.
 
 **How:**  
-Identificó la verificación de usuarios como el elemento más valioso de la propuesta.
+She identified user verification as the most valuable element of the proposal.
 
 **Why:**  
-La pertenencia a una comunidad universitaria verificada genera una mayor sensación de seguridad y reduce el miedo a estafas.
+Belonging to a verified university community creates a stronger sense of security and reduces fear of scams.
