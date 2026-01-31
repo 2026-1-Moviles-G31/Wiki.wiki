@@ -46,7 +46,7 @@ For instance, for divergence each of us tried to come up with a different idea f
 
 ## The prototype of our solution
 The video and prototype are available on this [link](https://youtu.be/_P1CrqqgeZ0)
-(Evidence of correct time of delivery can be seen in this picture)
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/470dc3e0-e4e5-49df-b272-a0ebc4d538e5" />
+(Evidence of correct time of delivery can be seen in this page: [[Evidence MS2]])
+
 
 
