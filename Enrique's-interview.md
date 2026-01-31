@@ -14,11 +14,11 @@
 |If you could change one thing about current online tutoring services, what would it be?|Obtain a direct insight into the main improvement opportunity from the user’s perspective.|
 
 
-# Inverview Evidence
+# Interview Evidence
 
 https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQanvwTGEyT79v3f9tkVeZAQwILvNj1BeHTiltnOVOmok?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SiVMBl
 
-# Inverview Summary
+# Interview Summary
 
 ## Who
 
@@ -34,7 +34,7 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** In a fast-paced engineering curriculum, a delayed response is equivalent to no response; students need immediate confirmation to manage their study schedules effectively.
 
-**insight:** Efficiency in academic support is defined by response speed, not formal protocol. To be viable, a tutoring platform must integrate instant messaging (like Discord) rather than relying on asynchronous ticketing or email systems.
+**Insight:** Efficiency in academic support is defined by response speed, not formal protocol. To be viable, a tutoring platform must integrate instant messaging (like Discord) rather than relying on asynchronous ticketing or email systems.
 
 ## Situation 2:
 
@@ -44,7 +44,7 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** Students aren't just looking for subject mastery; they are looking for assessment mastery. Knowledge that doesn't translate directly to their specific exam is considered irrelevant.
 
-**insight:** The "Product" being sold isn't knowledge—it's exam performance. A successful platform must categorize tutors not just by "Subject" (Calculus), but by "Professor/Section" to ensure content relevance and user retention.
+**Insight:** The "Product" being sold isn't knowledge—it's exam performance. A successful platform must categorize tutors not just by "Subject" (Calculus), but by "Professor/Section" to ensure content relevance and user retention.
 
 ## Situation 3:
 
@@ -54,7 +54,7 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** Students operate on a limited budget; the perceived value of a paid tutor must significantly outweigh the "free" support already provided by the university.
 
-**insight:** A paid service is a competitor to "free time," not just other paid services. The platform must position itself as a premium "time-saver" that solves problems faster and more accurately than a volunteer monitor can.
+**Insight:** A paid service is a competitor to "free time," not just other paid services. The platform must position itself as a premium "time-saver" that solves problems faster and more accurately than a volunteer monitor can.
 
 ## Situation 4:
 
@@ -74,4 +74,4 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/j_lopezt_uniandes_edu_co/IQDQa
 
 **Why:** A physical whiteboard provides a level of procedural clarity and focus that is often lost in digital screen-sharing for high-stakes engineering problems.
 
-**insight:** Virtuality has a "complexity ceiling." For STEM-heavy applications, the platform should offer a hybrid model or invest in high-fidelity digital whiteboarding tools that replicate the "step-by-step" physical experience.
+**Insight:** Virtuality has a "complexity ceiling." For STEM-heavy applications, the platform should offer a hybrid model or invest in high-fidelity digital whiteboarding tools that replicate the "step-by-step" physical experience.
