@@ -34,4 +34,6 @@ This Journey Map is based on Daniel's interview
 ### The experience of asking for academic help without a tutor at the University
 This Journey Map is based on Jessica's interview
 
+<img width="1920" height="1080" alt="Gabriel´s journey map" src="https://github.com/user-attachments/assets/499fdf26-2e87-41e6-835a-92d4fb536b3e" />
+
 
