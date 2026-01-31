@@ -19,7 +19,14 @@ https://uniandes-my.sharepoint.com/:u:/g/personal/js_garay_uniandes_edu_co/IQAUu
 
 
 
-# Inverview Summary
+# Situations presented in the interview
+
+| Situation                                    | What?                                                                                                                         | How?                                                                                                                                 | Why?                                                                                                                                  | Who?                                           |
+|----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------|
+| Avoid asking for help and try to solve it on your own.            |The student seeks information independently. They search websites, YouTube, and use AI instead of asking a person for help. | The student conducts online searches, watches videos, and supplements the answer with AI tools.                                       | He prefers autonomy, has had previous negative experiences with monitors, and feels he gets answers faster on his own.                        | Students                |
+| Confusion about how to find official help   |The process for locating and contacting teachers or monitors is perceived as unclear or difficult.                       |The student checks the professor's office hours, schedules appointments, or investigates who might be able to help.                                        | Lack of clear channels of contact and a feeling that the process may be inefficient.                                        | Students, teachers and monitors.                |
+| Barriers to contact due to bad experiences with monitors    | He has had bad experiences with tutors, which makes him less likely to ask for academic help.    | Avoid contacting monitors and use alternative resources (web, AI) instead of trying again with a monitor.                                   | Negative past experiences reduce confidence; he fears wasting time or receiving low-quality help.                                   | Monitors and Students|
+| Lack of a support network for consulting on class topics | He acknowledges that it would be quite valuable to contact students in higher semesters, but currently he has no one to turn to.  | There's no direct channel. Ideally, he'd look for students who have already passed the course and have time to help. | Older students contribute practical experience and course knowledge. However, the lack of a network prevents access to that support. | Students in higher semesters, the student himself.   |
 
 ## Who
 
