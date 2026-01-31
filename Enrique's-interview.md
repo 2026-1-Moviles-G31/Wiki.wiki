@@ -2,10 +2,17 @@
 
 |**Pregunta**|**Propósito de la pregunta**|
 |---|---|
-|¿Qué edad tienes y a qué te dedicas actualmente?|Establecer el perfil demográfico y contexto del entrevistado|
-|¿Cómo es tu proceso habitual desde que decides que ya no quieres una prenda hasta que sale de tu casa?|Entender la rutina y el comportamiento natural del usuario sin sesgos.|
-|¿Qué es lo más difícil o molesto de intentar donar o vender ropa usada en Bogotá?|Extraer "Insights" sobre las barreras reales que enfrenta el ciudadano|
-|¿Qué señales o información te darían la seguridad de que la ropa que entregaste llego a un lugar que cumpla tus expectativas?|Identificar los criterios de confianza y las necesidades de transparencia del usuario para validar si la desconfianza es un factor que impide la reutilización|
+|¿Qué edad tienes y a qué te dedicas actualmente?|Establecer el perfil demográfico y el contexto académico/laboral del entrevistado.|
+|¿En qué situaciones sueles necesitar ayuda académica y qué haces normalmente hoy en día?|Entender los detonantes de búsqueda y soluciones actuales (monitores, amigos, etc.).|
+|Cuando necesitas ayuda para una materia o tema, ¿qué haces normalmente hoy en día?|Identificar comportamientos actuales y soluciones alternativas (YouTube, amigos, clases presenciales, etc.).|
+|¿Qué es lo más difícil o frustrante de conseguir tutorías actualmente?|Detectar puntos de dolor, barreras y fricciones reales en la experiencia actual.|
+|¿Has usado alguna plataforma de tutorías en línea? Si sí, ¿qué te gustó y qué no?|Extraer aprendizajes de experiencias previas y oportunidades de mejora.|
+|¿Qué factores te harían confiar en un tutor en línea (perfil, calificaciones, precio, certificaciones, otros)?|Identificar criterios de confianza y credibilidad clave para el diseño de la app.|
+|¿Qué tan importante es para ti la flexibilidad de horarios y la inmediatez al solicitar una tutoría?|Validar necesidades de disponibilidad, urgencia y uso en tiempo real.|
+|¿Prefieres tutorías en video, chat, pizarra compartida o una combinación? ¿Por qué?|Entender preferencias de interacción y formato para decisiones de diseño UX/UI.|
+|¿Qué te haría volver a usar una aplicación de tutorías en línea de manera frecuente? ¿Por qué?|Identificar factores de retención y valor percibido por el usuario.|
+|Si pudieras cambiar una sola cosa de las tutorías en línea actuales, ¿cuál sería? ¿Por qué?|Obtener un insight directo sobre la principal oportunidad de mejora desde la voz del usuario.|
+
 
 # Inverview Evidence
 
