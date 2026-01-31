@@ -29,7 +29,7 @@ For the Journey maps, we have selected to do the **Student Housing Trust Bridge*
 ### The experience of a foreign student looking for housing
 
 
-<img width="1920" height="1080" alt="JourneyMap-Housing" src="https://github.com/user-attachments/assets/298ba8bd-6381-4b15-bacf-0ef2de923180" />
+<img width="70%" alt="JourneyMap-Housing" src="https://github.com/user-attachments/assets/298ba8bd-6381-4b15-bacf-0ef2de923180" />
 
 
 
