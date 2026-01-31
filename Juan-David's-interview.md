@@ -18,10 +18,14 @@
 
 | Situation | What? | How? | Why? | Who? |
 |----------|------|-----|-----|-----|
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| Periodic closet clean-out | The student periodically decides to stop using certain clothes and remove them from the closet. | He reviews his closet, identifies unused or worn-out garments, and separates them. | Accumulation of unused and end-of-year habit of organizing. | Student |
+| Donating usable clothing | The student donates clothes that still in good condition | He inspects clothes, repair minor issues, washes them, and delivers them to a foundation. | He feels good giving clothes a second life and avoiding waste. | Student, foundations |
+| Lack of friction due to prior knowledge | The student finds the donation process easy. | He already knows where to donate and how the process works. | A direct connection to a foundation (through his mother). | Student |
+| Value of donation platform | A platform connecting students and foundations could improve the process. | The platform would show where to donate, what type of clothing is needed and how to prepare it. | It reduces uncertainty, saves time, and increases social impact. | Student |
 
 
 ## # Insights
+1. Low emotional attachment to clothing make the donation process easier.
+2. Access to clear info and known donation channels significantly lowers perceived effort.
+3. Donation feels less as a burden when tasks are shared with family or others.
+4. Practical tips and preparation guidelines are key drivers for adopting a donation platform.
