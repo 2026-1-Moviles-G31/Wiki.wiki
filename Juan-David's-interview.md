@@ -1,18 +1,22 @@
 # Interview Structure
 | **Question** | **Purpose of the Question** |
 |---|---|
-| | |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-
+| Are you currently a student? Do you live in Bogota during the semester? How would you describe your routine | The purpose is to get to know the person, and to understand their context / time management. |
+| What is the usual situation when you decide to stop using some clothes? 
+What did you do the last time you disposed of clothes?
+What drives you to take that decision? | These questions are looking to understand how the person manage the disposal of clothing. Helping to understand if their main flow of disposing is aimed at reusing or throwing them away. |
+| How did you feel during the process of disposal?
+What did you feel while doing it? | These questions help to understand the relation between the person and their belongings. It helps to know if the person would feel better or worse donating. |
+| What motivates you to donate clothes?
+What prevents you from do it more frequently?
+What happens usually when you do not know what to do with the clothes? | These questions help to understand the frequency which the person realize the donating process and some first obstacles the person could face while doing it. Understand the frequency could help to know if the solution is worthy. |
+| Which steps would you have to follow if you had to donate clothes right now? | This question helps to understand how easy/hard would be the donating process for the person. |
+| Which step do you think an app focused on connecting students and donation foundations would help you? | Testing the approval from the person on an app to solve the problem. |
+| Do you think an app like the one described before would have changed the process of your last donating experience? | This question analyze the real change an app like that could take. |
+| What should happen for you to actually use it? | Understand the real use of it from part of the person. |
 
 # Inverview Evidence
+- [Interviewing a student](https://youtu.be/mebYyXutJNM?si=HJ8q1DlQYXOtFh4e)
 
 # Situations presented in the interview
 
