@@ -45,5 +45,5 @@ For instance, for divergence each of us tried to come up with a different idea f
 
 
 ## The prototype of our solution
-
+The video and prototype are available on this [link]()
 
