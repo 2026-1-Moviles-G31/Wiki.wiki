@@ -1,1 +1,13 @@
 This is our work of the week!
+
+
+# Empathy maps
+
+| # |              Prospective user             | Link |    Author    |
+|:-:|:-----------------------------------------:|:----:|:------------:|
+| 1 | Good at one thing, not so much for others | link | Miguel Reina |
+| 2 |                                           |      |              |
+| 3 |                                           |      |              |
+| 4 |                                           |      |              |
+| 5 |                                           |      |              |
+| 6 |                                           |      |              |
