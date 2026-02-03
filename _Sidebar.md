@@ -5,3 +5,6 @@
 * [Journey Maps](https://github.com/2026-1-Moviles-G31/G23-MobileDevelopment/wiki/Micro-Sprint-2#Our-two-Journey-maps)
 * [Brainstorming process](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#brainstorming-process)
 * [Our prototype](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#the-prototype-of-our-solution)
+
+**Micro Sprint 3**
+* [Empathy Maps]
