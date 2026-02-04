@@ -3,7 +3,7 @@ This is our work of the week!
 
 # Empathy maps
 
-| # |              Prospective user                     |     Link - Author        |
+| # |              User                                 |     Link - Author        | 
 |:-:|:-------------------------------------------------:|:------------------------:|
 | 1 | Andrés: Good at one thing, not so much for others | [[Miguel's empathy map]] |
 | 2 | Tomás:                                            | [[Juan Esteban's empathy map]] |
