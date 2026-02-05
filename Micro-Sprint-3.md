@@ -17,9 +17,8 @@ Later we made a convergence board whose aim is to:
 # 3. Empathy maps
 
 | # |              User                                 |     Link - Author        |   Description      |
-|:-:|:-------------------------------------------------:|:------------------------:|:------------------:|
-| 1 | Andrés: Good at one thing, not so much for others | [[Miguel's empathy map]] | This empathy map is based on a real user, Andrés, who is a friend of mine who constantly complains about calculus II (Integral) with me when we go out. He has seen the course three times including this semester.
-You can also access directly in the platform in this [link](https://app.mural.co/t/memessssss6202/m/memessssss6202/1770145898209/b16274b45eae834e6e5ab4c37958cf863c52cc8c?sender=u043aa205cf6f9a8aed5d4699) |
+|:-:|:-------------------------------------------------:|:------------------------:|:------------------|
+| 1 | Andrés: Good at one thing, not so much for others | [[Miguel's empathy map]] | This empathy map is based on a real user, Andrés, who is a friend of mine who constantly complains about calculus II (Integral) with me when we go out. He has seen the course three times including this semester. You can also access directly in the platform in this [link](https://app.mural.co/t/memessssss6202/m/memessssss6202/1770145898209/b16274b45eae834e6e5ab4c37958cf863c52cc8c?sender=u043aa205cf6f9a8aed5d4699) |
 | 2 | Tomás:                                            | [[Juan Esteban's empathy map]] | | 
 | 3 | Daniel:                                           | [[Jessica's empathy map]] | |
 | 4 | Juan:                                             | [[Enrique's empathy map]] | |
