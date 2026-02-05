@@ -5,6 +5,10 @@ We decided as as group to follow with the **tutoring problem**. From now on this
 # 1. Brainstorming 
 To start the brainstorming process, we made a **divergence board** where each of us proposed several ideas about what the solution could have. 
 
+The idea in this step is to generate as much ideas as possible to later classify them.
+
+
+
 
 # 2. Decision process
 # 3. Empathy maps
