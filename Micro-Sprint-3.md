@@ -12,3 +12,7 @@ This is our work of the week!
 | 4 | Juan:                                             | [[Enrique's empathy map]]                          |
 | 5 |                                                   |                          |
 | 6 |                                                   |                          |
+
+# 4. Personas identification
+
+# 5. Description of our solution
