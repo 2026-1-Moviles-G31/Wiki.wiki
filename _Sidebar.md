@@ -10,4 +10,6 @@
 1. [Brainstorming](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#1-brainstorming)
 2. [Decision process](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#2-decision-process)
 3. [Empathy Maps](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#empathy-maps)
+4. [Personas identification](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#4-personas-identification)
+5. [Description of our solution]()
 
