@@ -5,6 +5,9 @@ To start the brainstorming process, we made a **divergence board** where each of
 
 The idea in this step is to generate as much ideas as possible to later classify them.
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e25b2437-42d0-4294-b36e-b1a27fc00209" />
+
+
 
 
 
