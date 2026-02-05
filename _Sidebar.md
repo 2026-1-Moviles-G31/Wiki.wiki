@@ -7,5 +7,7 @@
 * [Our prototype](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#the-prototype-of-our-solution)
 
 **Micro Sprint 3**
-* [Empathy Maps](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#empathy-maps)
+1. [Brainstorming]()
+2. [Decision process]()
+3. [Empathy Maps](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#empathy-maps)
 
