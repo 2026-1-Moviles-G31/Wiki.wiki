@@ -9,6 +9,7 @@ The idea in this step is to generate as much ideas as possible to later classify
 
 
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2be4c246-f00c-476d-94d3-619eae718d21" />
 
 
 # 2. Decision process
