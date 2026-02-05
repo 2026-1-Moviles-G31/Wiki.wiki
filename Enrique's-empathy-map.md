@@ -1,1 +1,3 @@
-![empathy_map](https://github.com/user-attachments/assets/1f8ab7d4-c8d7-47f6-8036-3bc97e381c1e)
+
+![empathy_map](https://github.com/user-attachments/assets/4d7b5932-fe16-4529-9114-19945f9c6495)
+
