@@ -1,6 +1,6 @@
 This is our work of the week!
 
-We decided as as group to follow with the tutoring problem. From now on this will be the problem that is being actively worken on.
+We decided as as group to follow with the **tutoring problem**. From now on this will be the problem that is being actively worken on.
 
 # 1. Brainstorming 
 To start the brainstorming process, we made a **divergence board** where each of us proposed several ideas about what the solution could have. 
