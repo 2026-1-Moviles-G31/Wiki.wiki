@@ -3,7 +3,7 @@ This corresponds with the work for week 2 of the course!
 ## Problems selected 
 We have chosen the following four problems:
 | **Problem** | **Description** |
-|:---|---|
+|---|---|
 | Recyclable and Reusable Materials at the University | Universities produce substantial waste, much of which consists of recyclable or reusable materials that contribute to climate change when improperly discarded. A user-friendly platform could enable students and faculty to identify, dispose of, or repurpose these items while linking them to local circular economy businesses. |
 | Clothes in Bogotá (Reuse) | The fashion industry ranks as the second-most polluting globally, with most used clothes ending up in landfills despite being reusable, exacerbating contamination. Donating clean, good-condition items (no underwear) to charities extends their life and cuts waste—connecting donors via platforms or direct drop-offs boosts participation |
 | Student Housing Trust Bridge | Many Bogotá university students urgently need affordable housing near campus but must rely on informal channels like WhatsApp and Facebook, where scams and hidden property issues are frequent. A dedicated mobile platform for verified students and landlords could reduce fraud, improve match quality, and make renting safer for both sides |
