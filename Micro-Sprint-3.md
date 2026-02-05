@@ -1,7 +1,8 @@
 This is our work of the week!
 
-
-# Empathy maps
+# 1. Brainstorming 
+# 2. Decision process
+# 3. Empathy maps
 
 | # |              User                                 |     Link - Author        | 
 |:-:|:-------------------------------------------------:|:------------------------:|
