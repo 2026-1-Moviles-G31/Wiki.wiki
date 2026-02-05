@@ -8,6 +8,7 @@ The idea in this step is to generate as much ideas as possible to later classify
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e25b2437-42d0-4294-b36e-b1a27fc00209" />
 
 
+Later we made a convergence board whose aim is to: 
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2be4c246-f00c-476d-94d3-619eae718d21" />
 
