@@ -1,10 +1,14 @@
-**Micro Sprint 2**
+<details open>
+<summary> <strong> <a href="Micro_Sprint_2"> Micro Sprint 2 </a> </strong> </summary> <br>
 
-1. [Problems selected](https://github.com/2026-1-Moviles-G31/G23-MobileDevelopment/wiki/Micro-Sprint-2#problems-selected)
-2. [Interviews' structure, evidence and insights](https://github.com/2026-1-Moviles-G31/G23-MobileDevelopment/wiki/Micro-Sprint-2#interviews-structure-evidence-and-insight-by-person)
-3. [Journey Maps](https://github.com/2026-1-Moviles-G31/G23-MobileDevelopment/wiki/Micro-Sprint-2#Our-two-Journey-maps)
-4. [Brainstorming process](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#brainstorming-process)
-5. [Our prototype](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#the-prototype-of-our-solution)
+1. [Problems selected](Micro-Sprint-2#problems-selected)
+2. [Interviews' structure, evidence and insights](Micro-Sprint-2#interviews-structure-evidence-and-insight-by-person)
+3. [Journey Maps](Micro-Sprint-2#Our-two-Journey-maps)
+4. [Brainstorming process](Micro-Sprint-2#brainstorming-process)
+5. [Our prototype](Micro-Sprint-2#the-prototype-of-our-solution)
+
+</details>
+
 
 
 <details open>
