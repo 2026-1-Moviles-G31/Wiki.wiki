@@ -1,6 +1,6 @@
 As a group, we decided to tackle the **tutoring problem**. From now on, this will be the problem we actively work on. 
 
-As a reminder, the problem consists of two groups: students who are struggling in various subjects and tutors, who are people who have excelled in university classes and are looking for a way to capitalize on their knowledge. 
+As a reminder, the problem consists of two groups: students who are struggling in various subjects and tutors, who are people who have excelled in university classes and are looking for a way to capitalize on their knowledge. This is the description from [MS2](Micro-Sprint-2).
 
 | **Problem** | **Description** |
 |---|---|
