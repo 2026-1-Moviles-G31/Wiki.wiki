@@ -1,3 +1,5 @@
+# Navigation bar
+
 <details open>
 <summary> <strong> Sprint 1 </strong> </summary> <br>
 
