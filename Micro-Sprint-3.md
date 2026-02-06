@@ -8,15 +8,20 @@ As a reminder, the problem consists of two groups: students who are struggling i
 
 
 # 1. Brainstorming 
-To start the brainstorming, we used the **divergence and convergence**. 
+To start the brainstorming, we used the **divergence-and-convergence process**. 
 
-First, we created a **divergence board** where each of us several potential solutions and characteristics (functionalities) that it should have. The goal of this step is to generate as many ideas, which will then be classified and analized.
+
+### 1.1. The divergence phase
+First, we created a **divergence board** where each of us several potential solutions and characteristics (functionalities) that it should have. The goal of this step is to generate as many ideas with no filter, which will be then classified and analyzed.
+
+> When you are being creative, nothing is wrong  &nbsp;&nbsp; -John Cleese 
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e25b2437-42d0-4294-b36e-b1a27fc00209" />
 
-
-
-Later we made a convergence board whose aim is to: 
+From this phase we had a few insights:
+* Most of us made reference to a functionality of searching tutors based on reviews, schedule or topic but filtering the tutor was a common idea
+* Most of us focused on the student part of the solution, but the tutor is just as important to take into account, Jessica made sure that the tutor's functionalities were taken into account. 
+* Ideas that we hadn't considered as a group such as emergency sessions, practice exercises or quizzes were brought up. 
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2be4c246-f00c-476d-94d3-619eae718d21" />
 
