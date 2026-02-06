@@ -21,7 +21,7 @@ First, we created a **divergence board** where each of us several potential solu
 
 > When you are being creative, nothing is wrong  &nbsp;&nbsp; -John Cleese 
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/921feb2b-1da0-41ec-b7bf-6b693e9bb74e" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ea1e8b73-bc24-4d2c-8de9-994ca6ce29c3" />
 
 
 We used the platform [Miro](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) to make the board since its easy to use and with a few tweaks we made it work in the freemium version.
