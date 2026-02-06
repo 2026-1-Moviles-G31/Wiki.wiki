@@ -1,3 +1,5 @@
+For this week, the task is to select 
+
 
 # 1. Brainstorming 
 To start the brainstorming, we used the **divergence-and-convergence process**. 
