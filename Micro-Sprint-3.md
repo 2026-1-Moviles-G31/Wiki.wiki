@@ -9,7 +9,7 @@ To recap, here are the four problems and their descriptions:
 | Student Housing Trust Bridge | Many Bogotá university students urgently need affordable housing near campus but they must rely on informal channels like WhatsApp and Facebook, where scams and hidden property issues are common. A dedicated mobile platform for verified students and landlords could reduce fraud, improve match quality, and make renting safer for both parties |
 | Tutoring Problem | University students acquire specialized academic skills through projects and tools. However, peers with that knowledge are difficult to find, even when they are nearby. Students in specific classes suffer due to the difficulty curve required to pass the course. A peer-to-peer app could address this issue this by allowing students to list their areas of expertise, browse profiles to find matches, and schedule mentoring sessions to promote collaborative learning. |
 
-For choosing **one specific solution** for one problem, we begin with a **brainstorming process** of all of the possible solutions.
+To choose **one specific solution** for one problem, we begin with a **brainstorming process** to come up with multiple possible solutions.
 
 # 1. Brainstorming 
 To start the brainstorming, we used the **divergence-and-convergence process**. 
