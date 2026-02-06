@@ -32,8 +32,15 @@ We used the platform [Miro](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBT
 # 2. Decision process
 ### 2.1 The convergence phase (decisions and selections need to be made)
 
-To decide which idea we choose from. We applied both the **voting system** and the classification based on feasibility and impact.
+To decide which idea we choose from. We applied both the **voting system** and **classification based on feasibility and impact**.
 
+* The **voting system** consists of letting each person vote only three times per topic. This lets us see which ideas we as a group think are relevant for each problem.
+
+* The **classification by categories** consists of puting a category on each of the ideas based on **feasibility and impact** for each problem. The categories include: 
+ * **The rational choice:** Ideas that are practical and achievable.
+ * **The most likely to delight:** Ideas that would engage users the most.
+ * **The darling:** The team's favorite ideas.
+ * **The long shot:** High-risk, high-reward ideas
 
 
 
