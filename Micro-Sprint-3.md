@@ -1,13 +1,15 @@
-For this week, the task is to select one solution for one of the problems proposed in [MS2](Micro-Sprint-2), create empathy maps and profile persona for it. 
+This week, the task is to select one solution for one of the problems proposed in [MS2](Micro-Sprint-2), create empathy maps and persona profiles for it. 
 
-To recap, these were the four problems and their descriptions:
+To recap, here are the four problems and their descriptions:
 
 | **Problem** | **Description** |
 |---|---|
-| Recyclable and Reusable Materials at the University | Universities produce substantial waste, much of which consists of recyclable or reusable materials that contribute to climate change when improperly discarded which happens too much at the University. A user-friendly platform could enable students and faculty to identify, dispose of, or repurpose these items while linking them to local circular economy businesses. |
-| Clothes in Bogotá (Reuse) | The fashion industry ranks as the second-most polluting globally, with most used clothes ending up in landfills despite being reusable, exacerbating contamination. Finding connections between people who have plenty of clothes to dispose and the people that need it could be an alternative for this problem |
-| Student Housing Trust Bridge | Many Bogotá university students urgently need affordable housing near campus but must rely on informal channels like WhatsApp and Facebook, where scams and hidden property issues are frequent. A dedicated mobile platform for verified students and landlords could reduce fraud, improve match quality, and make renting safer for both sides |
-| Tutoring Problem | University students acquire specialized academic skills through projects and tools, yet peers with that knowledge are hard to find despite being nearby. Whereas students during specific classes suffer due to the difficulty curve required to pass the course. A peer-to-peer app could bridge this by letting students list their expertise, browse profiles for matches, and book mentoring sessions to promote collaborative learning. |
+| Recyclable and Reusable Materials at the University | Universities produce substantial waste, much of which consists of recyclable or reusable materials. Improperly discarding these materials contributes to climate change, and this happens too often at the university. A user-friendly platform could enable students and faculty to identify, dispose of, or repurpose these items while linking them to local circular economy businesses. |
+| Clothes in Bogotá (Reuse) | The fashion industry is the second-most polluting globally. Most used clothes ending up in landfills despite being reusable, exacerbating contamination. Finding connections between people with plenty of clothes to dispose of and the people who need it could be an alternative for this problem |
+| Student Housing Trust Bridge | Many Bogotá university students urgently need affordable housing near campus but they must rely on informal channels like WhatsApp and Facebook, where scams and hidden property issues are common. A dedicated mobile platform for verified students and landlords could reduce fraud, improve match quality, and make renting safer for both parties |
+| Tutoring Problem | University students acquire specialized academic skills through projects and tools. However, peers with that knowledge are difficult to find, even when they are nearby. Students in specific classes suffer due to the difficulty curve required to pass the course. A peer-to-peer app could address this issue this by allowing students to list their areas of expertise, browse profiles to find matches, and schedule mentoring sessions to promote collaborative learning. |
+
+For choosing one specific solution for one problem, we begin with a brainstorm of all of the possible solutions:
 
 # 1. Brainstorming 
 To start the brainstorming, we used the **divergence-and-convergence process**. 
