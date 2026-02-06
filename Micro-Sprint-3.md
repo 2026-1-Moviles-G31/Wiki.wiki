@@ -35,7 +35,7 @@ From this phase we had a few insights:
 | 2 | Tomás:                                            | [[Juan Esteban's empathy map]] | | 
 | 3 | Daniel:                                           | [[Jessica's empathy map]] | |
 | 4 | Juan:                                             | [[Enrique's empathy map]] | |
-| 5 | Andreas:                                          | [[Juan David P's empathy map]] | |
+| 5 | Pam:                                              | [[Juan David P's empathy map]] | |
 | 6 |                                                   |                          | |
 
 # 4. Personas identification
