@@ -4,7 +4,7 @@
 |----------------|---------------|----------------------------|
 | Reina Rocabado | Miguel Arturo | m.reina@uniandes.edu.co    |
 | Gomez Gonzalez | Enrique       | e.gomezg@uniandes.edu.co   |
-| Roa Uribe      | Daniel Steven | d.roau@uniandes.edu.co     |
+| Roa Uribe      | Daniel Stiven | d.roau@uniandes.edu.co     |
 | Garay Acosta   | Jessica Sofia | js.garay@uniandes.edu.co   |
 | Lopez Torres   | Juan Esteban  | j.lopezt@uniandes.edu.co   |
 | Perez Diaz     | Juan David    | jd.perezd1@uniandes.edu.co |
