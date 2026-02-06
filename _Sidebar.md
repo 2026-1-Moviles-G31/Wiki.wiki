@@ -1,4 +1,8 @@
 <details open>
+<summary> <strong> Sprint 1 </strong> </summary> <br>
+
+
+<details open>
 <summary> <strong> Micro Sprint 2 </strong> </summary> <br>
 
 1. [Problems selected](Micro-Sprint-2#problems-selected)
@@ -19,6 +23,8 @@
 3. [Empathy Maps](Micro-Sprint-3#empathy-maps)<br>
 4. [Personas identification](Micro-Sprint-3#4-personas-identification)<br>
 5. [Description of our solution](Micro-Sprint-3#4-personas-identification)<br>
+
+</details>
 
 </details>
 
