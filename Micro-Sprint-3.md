@@ -8,11 +8,12 @@ As a reminder, the problem consists of two groups: students who are struggling i
 
 
 # 1. Brainstorming 
-To start the brainstorming process, we created a **divergence board** where each of us several potential solutions and characteristics (functionalities) that it should have. 
+To start the brainstorming, we used the **divergence and convergence**. 
 
-The goal of this step is to generate as many ideas, which will then be classified and analized.
+First, we created a **divergence board** where each of us several potential solutions and characteristics (functionalities) that it should have. The goal of this step is to generate as many ideas, which will then be classified and analized.
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e25b2437-42d0-4294-b36e-b1a27fc00209" />
+
 
 
 Later we made a convergence board whose aim is to: 
