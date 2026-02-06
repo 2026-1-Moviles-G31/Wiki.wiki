@@ -7,9 +7,9 @@
 5. [Our prototype](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#the-prototype-of-our-solution)
 
 &hairsp;**[Micro Sprint 3](Micro_Sprint_3)**
-&nbsp;[Brainstorming](Micro_Sprint_3#Brainstorming)
-&nbsp;[Decision process](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#2-decision-process)
-&nbsp;[Empathy Maps](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#empathy-maps)
-&nbsp;[Personas identification](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#4-personas-identification)
-&nbsp;[Description of our solution](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#4-personas-identification)
+&nbsp;[Brainstorming](Micro_Sprint_3#Brainstorming) <br>
+&nbsp;[Decision process](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#2-decision-process) <br>
+&nbsp;[Empathy Maps](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#empathy-maps) <br>
+&nbsp;[Personas identification](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#4-personas-identification) <br>
+&nbsp;[Description of our solution](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#4-personas-identification) <br>
 
