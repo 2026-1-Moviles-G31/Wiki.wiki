@@ -16,7 +16,7 @@ To choose **one specific solution** for one problem, we begin with a **brainstor
 # 1. Brainstorming 
 We started the brainstorming process with the **divergence-and-convergence method**. This process begins with a divergence phase, during which all ideas are valid. 
 
-### 1.1. The divergence phase
+### 1.1. The Divergence Phase
 First, we created a **divergence board** where each of us several potential solutions. The goal of this step is to generate as many ideas with no filter, which will be then classified and analyzed.
 
 > When you are being creative, nothing is wrong  &nbsp;&nbsp; -John Cleese 
@@ -26,21 +26,23 @@ First, we created a **divergence board** where each of us several potential solu
 
 We used the platform [Miro](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) to make the board since its easy to use and with a few tweaks we made it work in the freemium version.
 
-* The ideas ranged from applied apps with AI to garage sale, since in this step the focus is on finding useful solutions to the problems, not focus on our background or even the course content. 
+* The ideas ranged from applied apps with AI to a garage sale, since in this step the focus is on finding useful solutions to the problems, not focus on our background or even the course content. 
 
 
 # 2. Decision process
-### 2.1 The convergence phase (decisions and selections need to be made)
+### 2.1 The Convergence Phase (decisions and selections need to be made)
 
-To decide which idea we choose from. We applied both the **voting system** and **classification based on feasibility and impact**.
+To decide which idea we choose from. We applied a **voting system** and a **classification based on feasibility and impact**.
 
-* The **voting system** consists of letting each person vote only three times per topic. This lets us see which ideas we as a group think are relevant for each problem.
+* The **voting system** consists of letting each person voting only three times per topic. This lets us see which ideas our group deems relevant for each problem.
 
-* The **classification by categories** consists of puting a category on each of the ideas based on **feasibility and impact** for each problem. The categories include: 
- * **The rational choice:** Ideas that are practical and achievable.
- * **The most likely to delight:** Ideas that would engage users the most.
- * **The darling:** The team's favorite ideas.
- * **The long shot:** High-risk, high-reward ideas
+* The **classification by categories** consists of putting a category on each idea based on **feasibility and impact** for each problem. The categories include: 
+  * **The rational choice:** Ideas that are practical and achievable.
+  * **The most likely to delight:** Ideas that would engage users the most.
+  * **The darling:** The team's favorite ideas.
+  * **The long shot:** High-risk, high-reward ideas
+
+The **convergence board** created is as follows:
 
 
 
