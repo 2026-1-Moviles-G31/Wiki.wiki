@@ -39,10 +39,10 @@ To decide which idea we choose from. We applied
 |:-:|:-------------------------------------------------:|:--------------------------:|:----------------|
 | 1 | Andrés: Good at one thing, not so much for others | [[Miguel's empathy map]] | This empathy map is based on a real user, Andrés, who is a friend of mine who constantly complains about calculus II (Integral) with me when we go out. He has seen the course three times including this semester. You can also access directly in the platform in this [link](https://app.mural.co/t/memessssss6202/m/memessssss6202/1770145898209/b16274b45eae834e6e5ab4c37958cf863c52cc8c?sender=u043aa205cf6f9a8aed5d4699) |
 | 2 | Tomás:                                            | [[Juan Esteban's empathy map]] | | 
-| 3 | Daniel:                                           | [[Jessica's empathy map]] | |
+| 3 | Jessica:                                           | [[Jessica's empathy map]] | |
 | 4 | Juan:                                             | [[Enrique's empathy map]] | |
 | 5 | Pam                                               | [[Juan David P's empathy map]] | Pam is a biomedical engineering student currently taking physics for the first time.  |
-| 6 |                                                   |                          | |
+| 6 |  Daniel                                                 |                          | |
 
 # 4. Personas identification
 
