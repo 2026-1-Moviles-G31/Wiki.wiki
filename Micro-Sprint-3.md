@@ -1,4 +1,4 @@
-For this week, the task is to select 
+For this week, the task is to select a solution for one of the problems proposed in [MS2](Micro-Sprint-2)
 
 
 # 1. Brainstorming 
