@@ -1,4 +1,5 @@
 This corresponds with the work for week 2 of the course!
+
 For this week, the idea was to practice our **design thinking** skills by doing the following:
 
 ## Problems selected 
