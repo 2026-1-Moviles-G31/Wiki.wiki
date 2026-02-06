@@ -26,6 +26,7 @@ First, we created a **divergence board** where each of us several potential solu
 
 We used the platform [Miro](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) to make the board since its easy to use and with a few tweaks we made it work in the freemium version.
 
+* The ideas ranged from applied apps with AI to garage sale, since in this step the focus is on finding useful solutions to the problems, not focus on our background or even the course content. 
 
 
 # 2. Decision process
