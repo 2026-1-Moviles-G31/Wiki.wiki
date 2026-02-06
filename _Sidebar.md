@@ -1,5 +1,5 @@
 <details open>
-<summary> <strong> <a href="Micro_Sprint_2"> Micro Sprint 2 </a> </strong> </summary> <br>
+<summary> <strong> <a href="Micro-Sprint-2"> Micro Sprint 2 </a> </strong> </summary> <br>
 
 1. [Problems selected](Micro-Sprint-2#problems-selected)
 2. [Interviews' structure, evidence and insights](Micro-Sprint-2#interviews-structure-evidence-and-insight-by-person)
@@ -12,9 +12,9 @@
 
 
 <details open>
-<summary> <strong> <a href="Micro_Sprint_3"> Micro Sprint 3 </a> </strong> </summary> <br>
+<summary> <strong> <a href="Micro-Sprint-3"> Micro Sprint 3 </a> </strong> </summary> <br>
 
-1. [Brainstorming](Micro_Sprint_3#Brainstorming)<br>
+1. [Brainstorming](Micro-Sprint-3#Brainstorming)<br>
 2. [Decision process](Micro-Sprint-3#2-decision-process)<br>
 3. [Empathy Maps](Micro-Sprint-3#empathy-maps)<br>
 4. [Personas identification](Micro-Sprint-3#4-personas-identification)<br>
