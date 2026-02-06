@@ -1,4 +1,4 @@
-For this week, the task is to select a solution for one of the problems proposed in [MS2](Micro-Sprint-2)
+For this week, the task is to select one solution for one of the problems proposed in [MS2](Micro-Sprint-2), create empathy maps and profile persona for it. To recap, this were the four problems and their descriptions:
 
 
 # 1. Brainstorming 
