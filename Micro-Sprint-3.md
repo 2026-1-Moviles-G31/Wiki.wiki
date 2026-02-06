@@ -2,6 +2,9 @@ As a group, we decided to tackle the **tutoring problem**. From now on, this wil
 
 As a reminder, the problem consists of two groups: students who are struggling in various subjects and tutors, who are people who have excelled in university classes and are looking for a way to capitalize on their knowledge. 
 
+| Tutoring Problem | University students acquire specialized academic skills through projects and tools, yet peers with that knowledge are hard to find despite being nearby. A peer-to-peer app could bridge this by letting students list their expertise, browse profiles for matches, and book mentoring sessions to promote collaborative learning. |
+
+
 # 1. Brainstorming 
 To start the brainstorming process, we made a **divergence board** where each of us proposed several ideas about what the solution could have. 
 
