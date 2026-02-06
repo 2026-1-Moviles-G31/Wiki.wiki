@@ -1,5 +1,17 @@
 Check out the custom side bar for relevant pages and down below for a complete index.
 
+# Members
+
+| Last Name      | First Name    | Email                      |
+|----------------|---------------|----------------------------|
+| Reina Rocabado | Miguel Arturo | m.reina@uniandes.edu.co    |
+| Gomez Gonzalez | Enrique       | e.gomezg@uniandes.edu.co   |
+| Roa Uribe      | Daniel Steven | d.roau@uniandes.edu.co     |
+| Garay Acosta   | Jessica Sofia | js.garay@uniandes.edu.co   |
+| Lopez Torres   | Juan Esteban  | j.lopezt@uniandes.edu.co   |
+| Perez Diaz     | Juan David    | jd.perezd1@uniandes.edu.co |
+
+# Sprints
 * Sprint 1
   * [[Micro Sprint 1]]
   * [[Micro Sprint 2]]
