@@ -1,5 +1,3 @@
-Check out the custom side bar for relevant pages and down below for a complete index.
-
 # Members
 
 | Last Name      | First Name    | Email                      |
@@ -12,6 +10,7 @@ Check out the custom side bar for relevant pages and down below for a complete i
 | Perez Diaz     | Juan David    | jd.perezd1@uniandes.edu.co |
 
 # Sprints
+Check out the custom side bar for relevant pages and down below for a complete index.
 * Sprint 1
   * [[Micro Sprint 1]]
   * [[Micro Sprint 2]]
