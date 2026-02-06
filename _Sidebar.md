@@ -6,7 +6,7 @@
 4. [Brainstorming process](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#brainstorming-process)
 5. [Our prototype](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#the-prototype-of-our-solution)
 
-**[Micro Sprint 3](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3)**
+&ensp;&thinsp;&hairsp;**[Micro Sprint 3](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3)**
 [Brainstorming](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#1-brainstorming)
 [Decision process](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#2-decision-process)
 [Empathy Maps](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#empathy-maps)
