@@ -16,7 +16,7 @@
 
 
 <details open>
-<summary> <strong> Micro Sprint 3 </strong> </summary> <br>
+<summary> <strong> &nbsp;&Micro Sprint 3 </strong> </summary> <br>
 
 1. [Brainstorming](Micro-Sprint-3#Brainstorming)<br>
 2. [Decision process](Micro-Sprint-3#2-decision-process)<br>
