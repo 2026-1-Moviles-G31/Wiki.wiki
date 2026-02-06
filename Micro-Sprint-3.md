@@ -11,9 +11,10 @@ To recap, here are the four problems and their descriptions:
 
 To choose **one specific solution** for one problem, we begin with a **brainstorming process** to come up with multiple possible solutions.
 
+
+
 # 1. Brainstorming 
 We started the brainstorming process with the **divergence-and-convergence method**. This process begins with a divergence phase, during which all ideas are valid. 
-
 
 ### 1.1. The divergence phase
 First, we created a **divergence board** where each of us several potential solutions. The goal of this step is to generate as many ideas with no filter, which will be then classified and analyzed.
@@ -21,10 +22,13 @@ First, we created a **divergence board** where each of us several potential solu
 > When you are being creative, nothing is wrong  &nbsp;&nbsp; -John Cleese 
 
 
+
 We used the platform Miro to make the board since its easy to use and with a few tweaks we made it work in the freemium version.
 
 
+
 # 2. Decision process
+
 
 To decide which idea we choose from. We applied 
 
