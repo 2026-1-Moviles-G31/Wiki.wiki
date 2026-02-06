@@ -12,7 +12,7 @@ To recap, here are the four problems and their descriptions:
 To choose **one specific solution** for one problem, we begin with a **brainstorming process** to come up with multiple possible solutions.
 
 # 1. Brainstorming 
-To start the brainstorming, we used the **divergence-and-convergence process**. 
+We started the brainstorming process with the **divergence-and-convergence method**. This process begins with a divergence phase, during which all ideas are valid. 
 
 
 ### 1.1. The divergence phase
