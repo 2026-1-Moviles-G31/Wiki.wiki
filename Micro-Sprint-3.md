@@ -12,21 +12,19 @@ To start the brainstorming, we used the **divergence-and-convergence process**.
 
 
 ### 1.1. The divergence phase
-First, we created a **divergence board** where each of us several potential solutions and characteristics (functionalities) that it should have. The goal of this step is to generate as many ideas with no filter, which will be then classified and analyzed.
+First, we created a **divergence board** where each of us several potential solutions. The goal of this step is to generate as many ideas with no filter, which will be then classified and analyzed.
 
 > When you are being creative, nothing is wrong  &nbsp;&nbsp; -John Cleese 
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e25b2437-42d0-4294-b36e-b1a27fc00209" />
 
-From this phase we had a few insights:
-* Most of us made reference to a functionality of searching tutors based on reviews, schedule or topic but filtering the tutor was a common idea
-* Most of us focused on the student part of the solution, but the tutor is just as important to take into account, Jessica made sure that the tutor's functionalities were taken into account. 
-* Ideas that we hadn't considered as a group such as emergency sessions, practice exercises or quizzes were brought up. 
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2be4c246-f00c-476d-94d3-619eae718d21" />
+We used the platform Miro to make the board since its easy to use and with a few tweaks we made it work in the freemium version.
 
 
 # 2. Decision process
+
+To decide which idea we choose from. We applied 
+
+
 # 3. Empathy maps
 
 | # |              User                                 |     Link - Author        |   Description      |
@@ -41,3 +39,21 @@ From this phase we had a few insights:
 # 4. Personas identification
 
 # 5. Description of our solution
+
+To properly describe the solution, we need to define the functionalities it should have **based on the interviews, empathy maps and personas identified.**
+
+### 5.1 Brainstorming of functionalities
+
+For this we made another brainstorming process focusing on the functionaties or features then classified them based on relevance for the user and viability (**convergence and divergence process**)
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e25b2437-42d0-4294-b36e-b1a27fc00209" />
+
+We had a few insights:
+* Most of us made reference to a functionality of searching tutors based on reviews, schedule or topic but filtering the tutor was a common idea
+* Most of us focused on the student part of the solution, but the tutor is just as important to take into account, Jessica made sure that the tutor's functionalities were taken into account. 
+* Ideas that we hadn't considered as a group such as emergency sessions, practice exercises or quizzes were brought up. 
+
+### 5.2 Classification of functionalities (ideas)
+
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2be4c246-f00c-476d-94d3-619eae718d21" />
