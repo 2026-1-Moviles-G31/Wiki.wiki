@@ -58,9 +58,28 @@ Taking the classification and the votes into consideration, we realized that dev
 | 3 | Jessica                                           | [[Jessica's empathy map]] | |
 | 4 | Juan                                             | [[Enrique's empathy map]] | | Juan is a last-semester student of systems engineering
 | 5 | Pam                                               | [[Juan David P's empathy map]] | Pam is a biomedical engineering student currently taking physics for the first time.  |
-| 6 |  Santi                                            |   [[Daniel's empathy map]]                        | Santi is a Systems Engineering student. He is taking difficult core courses (Algorithms, Databases, Calculus) and needs help to keep up with the academic load.|
+| 6 |  Santi                                            |   [[Daniel's empathy map]]                        | Santi is a Systems Engineering student. He is taking difficult core courses (Algorithms, Databases, Calculus) and needs help to keep up with the academic load. You can also access directly in the platform in this [link](https://app.mural.co/t/danielroa4310/m/danielroa4310/1770423948710/473cbc2fb41e7ae119c6882776636569f26a1ec9)|
 
 # 4. Personas identification
+
+Since we are a group of 6, we were asked to do 3 different persona profiles. 
+
+After reviewing all the information we gathered thus far (interviews, empathy maps, observational practices, etc). We identified three relevant persona profiles, which are:
+
+1. In high need student
+2. Classical tutor
+3. Specific subject student
+
+Next, we present the profile persona artifacts for each one:
+
+### 4.1 In high need student persona profile
+<img width="100%" alt="profilepersona drawio" src="https://github.com/user-attachments/assets/88b6f51a-1f01-474f-8f88-5bea15129358" />
+
+
+
+### 4.2 Classical tutor
+
+### 4.3 Specific subject student
 
 # 5. Description of our solution
 
