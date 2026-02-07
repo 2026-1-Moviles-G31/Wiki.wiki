@@ -90,9 +90,9 @@ From the tutor’s perspective, the application provides essential information a
 
 > _This general description is based on all of information gathered so far thanks to the design thinking process. These two paragraphs embody the recommendation of our professor Mario._
 
----
-
 > _We wanted to complement this item with the following brainstorming process to identify key features_
+
+---
 
 To properly describe the solution, we need to define the functionalities it should have **based on the interviews, empathy maps and personas identified.**
 
