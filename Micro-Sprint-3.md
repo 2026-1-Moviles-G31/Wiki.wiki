@@ -109,5 +109,19 @@ We had a few insights:
 
 ### 5.2 Classification of functionalities (ideas)
 
-
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2be4c246-f00c-476d-94d3-619eae718d21" />
+
+
+### 5.3 Key features identified so far
+
+After this process, we realized that the most important features our solution should have are: 
+
+* **Tutor search and filtering**: Students can search for tutors by subject and filter results based on availability, hourly rate, and ratings.
+* **Tutor profiles**: Each tutor has a detailed profile including name, qualifications, teaching experience, user ratings, and available time slots.
+* **Session scheduling system**: Students can book tutoring sessions directly through the app according to tutor availability.
+* **Session management** dashboard: Tutors can view upcoming sessions, including subject details, student name, and rating.
+* **Notifications and reminders**: Automated alerts are sent to both students and tutors before a scheduled session.
+* **Rating and feedback system**: Students and tutors can rate each other after each session to maintain trust and quality.
+* **User authentication and profiles**: Secure login and personalized dashboards for students and tutors.
+
+> _This list represents a non-comprehensive list of features and may be subject for change_
