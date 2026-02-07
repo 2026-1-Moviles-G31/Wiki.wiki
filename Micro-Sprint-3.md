@@ -23,7 +23,7 @@ First, we created a **divergence board** where each of us several potential solu
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/4cf70f2a-4ae3-4a80-a33f-911d2651f2e5" />
 
-We used the platform [Miro](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) to make the board since its easy to use and with a few tweaks we made it work in the freemium version.
+We used the platform [Miro](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) to make the board since its easy to use and with a few tweaks we made it work in the freemium version. We highly recommend you to check it out for full resolution display.
 
 * The ideas ranged from applied apps with AI to a garage sale, since in this step the focus is on finding useful solutions to the problems, not focus on our background or even the course content. 
 
@@ -45,9 +45,9 @@ The **convergence board** is as follows:
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/5cb2e23b-893f-4fc8-8a64-71ac9d542b15" />
 
+The [Miro link](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) is the same and the board can be found directly right from the divergence board. Again, we highly recommend you to check it out for full resolution display.
 
-
-The [Miro link](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) is the same and the board can be found directly right from the divergence board. 
+Taking into consideration the classification and the votes, we realized that developing an app that solves the tutoring problem was a favorite among the team, has real impact on our academic impact and could be done within the semester. So, as a team we decided on a mobile app that enables students to recieve tutoring in the spaces convinient to them and tutors to capitalize on their adquired skills and knowledge. 
 
 # 3. Empathy maps
 
