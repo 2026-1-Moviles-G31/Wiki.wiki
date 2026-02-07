@@ -91,7 +91,11 @@ This P.P identifies the gap between the strong academic knowledge of Uniandes tu
 ![PP_Tutor](https://github.com/user-attachments/assets/189ca931-1835-492b-bf19-63ceb6b12aa9)
 
 ### 4.3 Specific subject student
+
+This Persona Profile identifies the tension between the high academic demands and the mental health of the Uniandino student. The main issue is that the technical difficulty of STEM courses, combined with inadequate support systems and fast-paced instruction, leads to paralyzing anxiety and burnout cycles for undergraduates. The pain points demonstrate that traditional self-study is inadequate when dealing with complex topics and broad bibliographies, highlighting a critical need for tools that bridge the gap between lecture content and student comprehension to turn academic frustration into independence and efficiency.
+
 <img width="100%" alt="profilepersona drawio" src="https://github.com/user-attachments/assets/88b6f51a-1f01-474f-8f88-5bea15129358" />
+
 
 # 5. Description of our solution
 **General description:** The proposed solution is a mobile application designed to connect students with tutors based on specific academic subjects. The platform allows students to browse a catalog of tutors, compare their hourly rates, availability, and qualifications, and schedule sessions according to their preferences. Each tutor’s profile includes details such as teaching experience, ratings, and available time slots to facilitate informed decision-making and ensure a seamless booking experience.
