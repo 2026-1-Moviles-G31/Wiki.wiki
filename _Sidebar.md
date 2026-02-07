@@ -22,7 +22,7 @@
 
 1. [Brainstorming](Micro-Sprint-3#Brainstorming)<br>
 2. [Decision process](Micro-Sprint-3#2-decision-process)<br>
-3. [Empathy Maps](Micro-Sprint-3#empathy-maps)<br>
+3. [Empathy Maps](Micro-Sprint-3#3-empathy-maps)<br>
 4. [Personas identification](Micro-Sprint-3#4-personas-identification)<br>
 5. [Description of our solution](Micro-Sprint-3#4-personas-identification)<br>
 
