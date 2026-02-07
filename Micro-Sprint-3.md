@@ -43,7 +43,7 @@ To decide which idea we choose from. We applied a **voting system** and a **clas
 
 The **convergence board** is as follows:
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ef08c8b3-0c1d-42e5-9693-a879f66470b8" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5cb2e23b-893f-4fc8-8a64-71ac9d542b15" />
 
 
 
