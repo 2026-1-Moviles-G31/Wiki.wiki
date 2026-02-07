@@ -91,6 +91,7 @@ Next, we present the profile persona artifacts for each one:
 This Person Profile identifies the tension between the high academic demands and the mental health of the Uniandino student. The main issue is that the technical difficulty of the courses, when combined with a reactive time management (last minute), leads to paralyzing anxiety cycles and agonizing (burnout) cycles. The pain points demonstrate that traditional autoestudy is inadequate when dealing with complex topics, highlighting the need for tools that turn frustration into independence and academic efficiency
 ### 4.2 Common tutor
 
+This P.P identifies the gap between the strong academic knowledge of Uniandes tutors and their difficulty in communicating it effectively. The main issue is that, without proper tools, tutoring sessions become unstructured and less engaging, limiting both learning outcomes and income opportunities. The pain points show the need for simple tools that help tutors explain complex topics clearly and communicate better with students
 ![PP_Tutor](https://github.com/user-attachments/assets/189ca931-1835-492b-bf19-63ceb6b12aa9)
 
 ### 4.3 Specific subject student
