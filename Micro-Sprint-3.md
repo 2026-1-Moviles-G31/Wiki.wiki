@@ -52,6 +52,7 @@ The [Miro link](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21X
 Taking the classification and the votes into consideration, we realized that developing a mobile app that solves the tutoring problem was a favorite among the team, has real impact on our academic impact and could be done within the semester. So, as a team we decided on a **mobile app that solves the tutoring problem** at the University. In particular it could enable students to recieve tutoring in the spaces convenient to them and allow tutors to capitalize on their acquired skills and knowledge. 
 
 # 3. Empathy maps
+We were asked to create "At least 5 empathy maps in total for the groups of 5 or 6". Since we are a group of 6, we decided that each of us should do an empathy map to have the same amount of work. The empathy maps are presented in the following table:
 
 | # |              User                                 |     Link - Author        |   Description      |
 |:-:|:-------------------------------------------------:|:--------------------------:|:----------------|
