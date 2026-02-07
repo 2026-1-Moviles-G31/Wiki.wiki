@@ -58,8 +58,7 @@ Taking the classification and the votes into consideration, we realized that dev
 | 3 | Jessica                                           | [[Jessica's empathy map]] | |
 | 4 | Juan                                             | [[Enrique's empathy map]] | | Juan is a last-semester student of systems engineering
 | 5 | Pam                                               | [[Juan David P's empathy map]] | Pam is a biomedical engineering student currently taking physics for the first time.  |
-| 6 |  Santi                                            |   [[]]                        | Santi is a Systems Engineering student.
-He is taking difficult core courses (Algorithms, Databases, Calculus) and needs help to keep up with the academic load.|
+| 6 |  Santi                                            |   [[Daniel's empathy map]]                        | Santi is a Systems Engineering student. He is taking difficult core courses (Algorithms, Databases, Calculus) and needs help to keep up with the academic load.|
 
 # 4. Personas identification
 
