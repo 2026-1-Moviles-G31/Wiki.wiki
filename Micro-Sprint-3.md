@@ -21,8 +21,7 @@ First, we created a **divergence board** where each of us several potential solu
 
 > When you are being creative, nothing is wrong  &nbsp;&nbsp; -John Cleese 
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ea1e8b73-bc24-4d2c-8de9-994ca6ce29c3" />
-
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e6859ea4-cfa4-4fdc-bebf-eeac8d3d2694"/>
 
 We used the platform [Miro](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) to make the board since its easy to use and with a few tweaks we made it work in the freemium version.
 
@@ -42,9 +41,12 @@ To decide which idea we choose from. We applied a **voting system** and a **clas
   * **The darling:** The team's favorite ideas.
   * **The long shot:** High-risk, high-reward ideas
 
-The **convergence board** created is as follows:
+The **convergence board** is as follows:
+
+<img width="100%" height="820" alt="image" src="https://github.com/user-attachments/assets/3f69f293-693e-4fff-abe7-15221794f0d9" />
 
 
+The [Miro link](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) is the same and the board can be found directly right from the divergence board. 
 
 # 3. Empathy maps
 
