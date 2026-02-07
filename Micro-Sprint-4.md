@@ -1,4 +1,5 @@
 # 1. Descriptions of the problem and the proposed solution
+--- Miguel
 As a group, we decided to tackle the **tutoring problem** based on the process made in [MS3](Micro-Sprint-3).
 
 As a reminder, the problem consists of two groups: students who are struggling in various subjects and tutors, who are people who have excelled in university classes and are looking for a way to capitalize on their knowledge. This is the problem description from [MS2](Micro-Sprint-2) and the solution description based on [MS3](Micro-Sprint-3).
