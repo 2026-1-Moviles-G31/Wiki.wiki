@@ -47,7 +47,7 @@ The **convergence board** is as follows:
 
 The [Miro link](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) is the same and the board can be found directly right from the divergence board. Again, we highly recommend you to check it out for full resolution display.
 
-Taking into consideration the classification and the votes, we realized that developing an app that solves the tutoring problem was a favorite among the team, has real impact on our academic impact and could be done within the semester. So, as a team we decided on a mobile app that enables students to recieve tutoring in the spaces convinient to them and tutors to capitalize on their adquired skills and knowledge. 
+Taking the classification and the votes into consideration, we realized that developing a mobile app that solves the tutoring problem was a favorite among the team, has real impact on our academic impact and could be done within the semester. So, as a team we decided on a **mobile app** that solves the tutoring problem at the University. In particular it could enable students to recieve tutoring in the spaces convenient to them and allow tutors to capitalize on their acquired skills and knowledge. 
 
 # 3. Empathy maps
 
