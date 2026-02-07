@@ -87,13 +87,14 @@ After reviewing all the information we gathered thus far (interviews, empathy ma
 Next, we present the profile persona artifacts for each one:
 
 ### 4.1 In high need student persona profile
-<img width="100%" alt="profilepersona drawio" src="https://github.com/user-attachments/assets/88b6f51a-1f01-474f-8f88-5bea15129358" />
 
+This Person Profile identifies the tension between the high academic demands and the mental health of the Uniandino student. The main issue is that the technical difficulty of the courses, when combined with a reactive time management (last minute), leads to paralyzing anxiety cycles and agonizing (burnout) cycles. The pain points demonstrate that traditional autoestudy is inadequate when dealing with complex topics, highlighting the need for tools that turn frustration into independence and academic efficiency
 ### 4.2 Common tutor
 
 ![PP_Tutor](https://github.com/user-attachments/assets/189ca931-1835-492b-bf19-63ceb6b12aa9)
 
 ### 4.3 Specific subject student
+<img width="100%" alt="profilepersona drawio" src="https://github.com/user-attachments/assets/88b6f51a-1f01-474f-8f88-5bea15129358" />
 
 # 5. Description of our solution
 **General description:** The proposed solution is a mobile application designed to connect students with tutors based on specific academic subjects. The platform allows students to browse a catalog of tutors, compare their hourly rates, availability, and qualifications, and schedule sessions according to their preferences. Each tutor’s profile includes details such as teaching experience, ratings, and available time slots to facilitate informed decision-making and ensure a seamless booking experience.
