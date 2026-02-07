@@ -81,7 +81,7 @@ Since we are a group of 6, we were asked to do 3 different persona profiles.
 After reviewing all the information we gathered thus far (interviews, empathy maps, observational practices, etc). We identified three relevant persona profiles, which are:
 
 1. In high need student
-2. Classical tutor
+2. Common tutor
 3. Specific subject student
 
 Next, we present the profile persona artifacts for each one:
@@ -89,9 +89,9 @@ Next, we present the profile persona artifacts for each one:
 ### 4.1 In high need student persona profile
 <img width="100%" alt="profilepersona drawio" src="https://github.com/user-attachments/assets/88b6f51a-1f01-474f-8f88-5bea15129358" />
 
+### 4.2 Common tutor
 
-
-### 4.2 Classical tutor
+![PP_Tutor](https://github.com/user-attachments/assets/189ca931-1835-492b-bf19-63ceb6b12aa9)
 
 ### 4.3 Specific subject student
 
