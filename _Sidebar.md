@@ -28,5 +28,22 @@
 
 </details>
 
+<details open>
+<summary> <strong> Micro Sprint 4 </strong> </summary> <br>
+
+1. [Descriptions]()
+2. [Analytics Persona]()
+3. [PAS diagrams]()
+4. [Context Canvas]()
+5. [Business questions]()
+6. [VD Map]()
+
 </details>
+
+
+</details>
+
+
+
+
 
