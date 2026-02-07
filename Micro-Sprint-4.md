@@ -11,11 +11,43 @@ As a reminder, the problem consists of two groups: students who are struggling i
 # 2. Analytics persona
 ### 2.1 The fourth persona: the analytics persona
 
-# 3. PAS diagrams
+--- Miguel
 
+# 3. PAS list
+
+|  # | Member       | Problem | Alternatives | Solution |
+|:--:|--------------|:-------:|--------------|----------|
+|  1 | Daniel       |         |              |          |
+|  2 | Daniel       |         |              |          |
+|  3 | Daniel       |         |              |          |
+|  4 | Juan David   |         |              |          |
+|  5 | Juan David   |         |              |          |
+|  6 | Juan David   |         |              |          |
+|  7 | Juan Esteban |         |              |          |
+|  8 | Juan Esteban |         |              |          |
+|  9 | Juan Esteban |         |              |          |
+| 10 | Enrique      |         |              |          |
+| 11 | Enrique      |         |              |          |
+| 12 | Enrique      |         |              |          |
 
 # 4. Context Canvas
+--- Jessica
 
 # 5. Business questions
 
+|  # | Type of BQ | Member       | Alternatives | Solution |
+|:--:|:----------:|--------------|--------------|----------|
+|  1 |     T1     | Miguel       |              |          |
+|  2 |     T2     | Miguel       |              |          |
+|  3 |     T2     | Daniel       |              |          |
+|  4 |     T2     | Daniel       |              |          |
+|  5 |     T2     | Juan David   |              |          |
+|  6 |     T3     | Juan David   |              |          |
+|  7 |     T3     | Juan Esteban |              |          |
+|  8 |     T3     | Juan Esteban |              |          |
+|  9 |     T4     | Enrique      |              |          |
+| 10 |     T4     | Enrique      |              |          |
+
+
 # 6. VD Map
+--- Todos
