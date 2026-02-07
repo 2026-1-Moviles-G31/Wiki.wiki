@@ -21,7 +21,8 @@ First, we created a **divergence board** where each of us several potential solu
 
 > When you are being creative, nothing is wrong  &nbsp;&nbsp; -John Cleese 
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4cf70f2a-4ae3-4a80-a33f-911d2651f2e5" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/613a2438-372f-4b8a-8129-826176cb36f5" />
+
 
 We used the platform [Miro](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) to make the board since its easy to use and with a few tweaks we made it work in the freemium version. We highly recommend you to check it out for full resolution display.
 
@@ -43,7 +44,8 @@ To decide which idea we choose from. We applied a **voting system** and a **clas
 
 The **convergence board** is as follows:
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5cb2e23b-893f-4fc8-8a64-71ac9d542b15" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4e928e4c-ed5d-4a62-ae54-43995769f4c8" />
+
 
 The [Miro link](https://miro.com/welcomeonboard/ZkhobWlhZFFCTDBMSlBTNFlCZEVEM21Xd215OU9lSmxpdzQxNXhsYVZzZk1OZHBPekFuWWdjcWl2aDNDNUNOSld0Z2FNSXdGc0dHQmdhcUtOUnh2azVCTElQd2JOalNVdkNEeWhwZHV1dXRXcFEvc01HQWdvcDA3Z25QTGRsVGtNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=347403545318) is the same and the board can be found directly right from the divergence board. Again, we highly recommend you to check it out for full resolution display.
 
