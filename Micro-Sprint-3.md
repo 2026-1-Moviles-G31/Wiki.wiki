@@ -82,6 +82,17 @@ Next, we present the profile persona artifacts for each one:
 ### 4.3 Specific subject student
 
 # 5. Description of our solution
+**General description:** The proposed solution is a mobile application designed to connect students with tutors based on specific academic subjects. The platform allows students to browse a catalog of tutors, compare their hourly rates, availability, and qualifications, and schedule sessions according to their preferences. Each tutor’s profile includes details such as teaching experience, ratings, and available time slots to facilitate informed decision-making and ensure a seamless booking experience.
+
+From the tutor’s perspective, the application provides essential information about the upcoming session, including the subject to be taught, the student’s name, and their performance rating. Both tutors and students receive automatic reminders prior to each session, ensuring punctuality and engagement. Additionally, the system clearly indicates whether the session will be conducted online or face-to-face, allowing users to plan accordingly and enhance their overall experience.
+
+<br>
+
+_This general description is based on all of information gathered so far thanks to the design thinking process. These two paragraphs embody the recommendation of our professor Mario._
+
+_We wanted to complement this item with the following brainstorming process to identify key features_
+
+---
 
 To properly describe the solution, we need to define the functionalities it should have **based on the interviews, empathy maps and personas identified.**
 
