@@ -31,12 +31,12 @@
 <details open>
 <summary> <strong> Micro Sprint 4 </strong> </summary> <br>
 
-1. [Descriptions]()
-2. [Analytics Persona]()
-3. [PAS diagrams]()
-4. [Context Canvas]()
-5. [Business questions]()
-6. [VD Map]()
+1. [Descriptions](Micro-Sprint-4#1-descriptions-of-the-problem-and-the-proposed-solution)
+2. [Analytics Persona](Micro-Sprint-4#2-analytics-persona)
+3. [PAS diagrams](Micro-Sprint-4#3-pas-list)
+4. [Context Canvas](Micro-Sprint-4#4-context-canvas)
+5. [Business questions](Micro-Sprint-4#5-business-questions)
+6. [VD Map](Micro-Sprint-4#6-vd-map)
 
 </details>
 
