@@ -36,18 +36,18 @@ As a reminder, the problem consists of two groups: students who are struggling i
 
 # 5. Business questions
 
-|  # | Type of BQ | Member       | Alternatives | Solution |
-|:--:|:----------:|--------------|--------------|----------|
-|  1 |     T1     | Miguel       |              |          |
-|  2 |     T2     | Miguel       |              |          |
-|  3 |     T2     | Daniel       |              |          |
-|  4 |     T2     | Daniel       |              |          |
-|  5 |     T2     | Juan David   |              |          |
-|  6 |     T3     | Juan David   |              |          |
-|  7 |     T3     | Juan Esteban |              |          |
-|  8 |     T3     | Juan Esteban |              |          |
-|  9 |     T4     | Enrique      |              |          |
-| 10 |     T4     | Enrique      |              |          |
+|  # | Type of BQ | Member       | Question |
+|:--:|:----------:|--------------|----------|
+|  1 |     T1     | Miguel       |          |
+|  2 |     T2     | Miguel       |          |
+|  3 |     T2     | Daniel       |          |
+|  4 |     T2     | Daniel       |          |
+|  5 |     T2     | Juan David   |          |
+|  6 |     T3     | Juan David   |          |
+|  7 |     T3     | Juan Esteban |          |
+|  8 |     T3     | Juan Esteban |          |
+|  9 |     T4     | Enrique      |          |
+| 10 |     T4     | Enrique      |          |
 
 
 # 6. VD Map
