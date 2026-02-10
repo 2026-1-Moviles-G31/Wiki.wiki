@@ -24,8 +24,8 @@ As a reminder, the problem consists of two groups: students who are struggling i
 |  4 | Juan David   |         |              |          |
 |  5 | Juan David   |         |              |          |
 |  6 | Juan David   |         |              |          |
-|  7 | Juan Esteban |         |              |          |
-|  8 | Juan Esteban |         |              |          |
+|  7 | Juan Esteban |Tutors waste significant academic time manually coordinating schedules through fragmented messaging apps, managing insecure/informal payments, and promoting their services across multiple social media channels.|Using WhatsApp groups or social media to find students, maintaining manual spreadsheets for tracking sessions, and handling payments via informal bank transfers or cash.|An integrated Tutor Management Dashboard that automates scheduling availability, centralizes student communication, and provides a secure, built-in payment gateway to eliminate the risks of informal financial transactions.|
+|  8 | Juan Esteban |Students experience excessive stress and burnout from "all-nighters" and haphazard study plans because traditional self-study is insufficient for grasping complex theoretical concepts before high-stakes exams.|Last-minute cramming, using basic self-study resources that lack clarity, or struggling with difficult concepts alone for long hours without making progress.|A Structured Mentoring Pipeline within the app that allows students to purchase "Asynchronous Content" (like simplified guides or recorded explanations) for quick review, or book "Targeted Deep-Dive" sessions to resolve specific theoretical roadblocks before they lead to physical and mental exhaustion.|
 |  9 | Juan Esteban |         |              |          |
 | 10 | Enrique      |         |              |          |
 | 11 | Enrique      |         |              |          |
