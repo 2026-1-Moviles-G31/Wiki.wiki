@@ -17,7 +17,7 @@ As a reminder, the problem consists of two groups: students who are struggling i
 # 3. PAS list
 
 |  # | Member       | Problem | Alternatives | Solution |
-|:--:|--------------|:-------:|--------------|----------|
+|:--:|--------------|:-------:|:-------------|:---------|
 |  1 | Daniel       |         |              |          |
 |  2 | Daniel       |         |              |          |
 |  3 | Daniel       |         |              |          |
