@@ -36,19 +36,18 @@ As a reminder, the problem consists of two groups: students who are struggling i
 
 # 5. Business questions
 
-|  # | Type of BQ | Member       | Question |
-|:--:|:----------:|--------------|----------|
-|  1 |     T1     | Miguel       |          |
-|  2 |     T2     | Miguel       |          |
-|  3 |     T2     | Daniel       |          |
-|  4 |     T2     | Daniel       |          |
-|  5 |     T2     | Juan David   |          |
-|  6 |     T3     | Juan David   |          |
-|  7 |     T3     | Juan Esteban |What is the difference in the volume and variety of peer-published skills between a monetary reward model versus a reputation-based (rankings) model, and which one leads to more successful session bookings?|
-|  8 |     T3     | Juan Esteban |Which specific academic topics or tools show a higher rate of successful resolution through uploaded documentation compared to live tutoring sessions, and should the app prioritize automated resource sharing for those categories?|
-|  9 |     T4     | Enrique      |          |
-| 10 |     T4     | Enrique      |          |
-
+|  # | Type of BQ | Member       | Question                                                                                                                                                                                                                              |
+|:--:|:----------:|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|  1 |     T1     | Miguel       | Which is the code location where the app frequently crashes?                                                                                                                                                                          |
+|  2 |     T2     | Miguel       | Which could be my ideal tutor based on my previous requests?                                                                                                                                                                          |
+|  3 |     T2     | Daniel       |                                                                                                                                                                                                                                       |
+|  4 |     T2     | Daniel       |                                                                                                                                                                                                                                       |
+|  5 |     T2     | Juan David   |                                                                                                                                                                                                                                       |
+|  6 |     T3     | Juan David   |                                                                                                                                                                                                                                       |
+|  7 |     T3     | Juan Esteban | What is the difference in the volume and variety of peer-published skills between a monetary reward model versus a reputation-based (rankings) model, and which one leads to more successful session bookings?                        |
+|  8 |     T3     | Juan Esteban | Which specific academic topics or tools show a higher rate of successful resolution through uploaded documentation compared to live tutoring sessions, and should the app prioritize automated resource sharing for those categories? |
+|  9 |     T4     | Enrique      |                                                                                                                                                                                                                                       |
+| 10 |     T4     | Enrique      |                                                                                                                                                                                                                                       |
 
 # 6. VD Map
 --- Todos
