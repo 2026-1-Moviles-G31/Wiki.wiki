@@ -11,8 +11,10 @@ As a reminder, the problem consists of two groups: students who are struggling i
 
 # 2. Analytics persona
 ### 2.1 The fourth persona: the analytics persona
+This persona represents an external stakeholder who has interest in the student's demand in tutoring within the app. They may have this interest because they form part of an external organization (such as the University of the Andes) who wants to gather data and understand academic performance of their students. This way they can implement better tactics to improve the overall grades of the current students.
 
---- Miguel
+
+
 
 # 3. PAS list
 
