@@ -53,4 +53,4 @@ This persona represents an external stakeholder who has interest in the student'
 | 10 |     T5     | G*           | Which tutoring-subject has increased the most in demand in the last week?                                                                                          |             |
 
 # 6. VD Map
---- Todos
+<img width="2334" height="auto" alt="VD map" src="https://github.com/user-attachments/assets/b497be0d-89fc-4d1a-9253-792b80221c07" />
