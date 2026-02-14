@@ -11,13 +11,18 @@ As a reminder, the problem consists of two groups: students who are struggling i
 
 # 2. Analytics persona
 ### 2.1 The fourth persona: the analytics persona
-This persona represents an external stakeholder who has interest in the student's demand in tutoring within the app. They may have this interest because they form part of an external organization (such as the University of the Andes) who wants to gather data and understand which topics and tutoring demands students requests. This way, the organization can make a better decision making related to their academic strategies for their students. 
+This persona represents an external stakeholder who has interest in the student's tutoring demand within the app. They may have this interest because they form part of an external organization (such as the University of the Andes) who wants to gather data and understand which topics and tutoring demands students require. This way, the organization can make a better decision making related to their academic strategies for their students. 
 
 
 <img width="1000" height="auto" alt="Analytics P P" src="https://github.com/user-attachments/assets/f1eeb34a-6158-406e-864f-04a00a99b61d" />
 
 
 # 3. PAS list
+> _Based on our professor Mario, we made an organized table for describing the PAS list, each row representing a PAS. He said it could be a diagram or an organized table, as long as it was quality content for an expected PAS_
+
+Since we are a group of six, made 12 individual PAS to check this requirement. The aim of this exercise is to identify product/service opportunities and uncover users pain points by defining problem hypothesis, the current alternatives the users have and the solutions we propose.
+
+The following table shows our twelve proposed PAS:
 
 |  # | Member       | Problem | Alternatives | Solution |
 |:--:|--------------|:--------|:-------------|:---------|
@@ -35,11 +40,18 @@ This persona represents an external stakeholder who has interest in the student'
 | 12 | Enrique      |         |              |          |
 
 # 4. Context Canvas
---- Jessica
+### 4.1 The design tool tailored to model the context of an app in mobile development
+The context canvas enables us as a development team and design thinkers to have a high overview on the information, stakeholders, personas, backend services, constrains (technical and non technical), etc. around our solution. In other words, it enables us to view the context in which our solution would be deployed. In this regard, here we present our proposed context canvas:
+
+
+
+
+
+This can also be found in this [link]()
 
 # 5. Business questions
 
-Here we propose the 10 Business Questions for our app. The type of questions follows the distribution provided in the deliverable document. A brief descripction of each question is provided in the description 
+Here we propose the 10 Business Questions for our app. The type of questions follows the distribution provided in the deliverable document. A brief descripction of each question is provided in the description:
 
 |  # | Type of BQ | Member                      | Business Question                                                                                                                                                  | Description                                                                                                                                                                                                                                                                                                                                                                                                                     |
 |:--:|:----------:|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
