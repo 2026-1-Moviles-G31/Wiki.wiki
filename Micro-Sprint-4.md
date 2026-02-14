@@ -50,8 +50,11 @@ The context canvas enables us as a development team and design thinkers to have 
 This can also be found in this [link]()
 
 # 5. Business questions
+### 5.1 The questions that should be answered with the analytics engine
 
-Here we propose the 10 Business Questions for our app. The type of questions follows the distribution provided in the deliverable document. A brief descripction of each question is provided in the description:
+Business Questions or BQ for short are formally defined as "the list of questions that should be answered with the analytics engine. But they also represent important questions all of the stakeholders have, from the development team to the final users. In the course we consider five main types. 
+
+Here we present the 10 Business Questions for our app. The type of questions follows the distribution provided in the deliverable document. A brief descripction of each question is provided in the description:
 
 |  # | Type of BQ | Member                      | Business Question                                                                                                                                                  | Description                                                                                                                                                                                                                                                                                                                                                                                                                     |
 |:--:|:----------:|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
