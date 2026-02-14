@@ -48,7 +48,8 @@ The context canvas enables us as a development team and design thinkers to have 
 
 
 
-<img width="2315" height="auto" alt="ContextCanvas" src="https://github.com/user-attachments/assets/407e0e7e-aea2-44e7-82a6-ce17c80780b2" />
+<img width="2315" height="auto" alt="CC drawio (1)" src="https://github.com/user-attachments/assets/f90df978-390a-48f6-badd-99deaa099c26" />
+
 
 
 
