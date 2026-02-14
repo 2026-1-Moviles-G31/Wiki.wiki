@@ -39,6 +39,8 @@ This persona represents an external stakeholder who has interest in the student'
 
 # 5. Business questions
 
+Here we propose the 10 Business Questions for our app. The type of questions follows the distribution provided in the deliverable document. A brief descripction of each question is provided in the description 
+
 |  # | Type of BQ | Member       | Question                                                                                                                                                           | Description |
 |:--:|:----------:|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|
 |  1 |     T1     | Miguel       | Which are the top 10 code locations where the app frequently crashed in the last week?                                                                             |             |
@@ -53,4 +55,7 @@ This persona represents an external stakeholder who has interest in the student'
 | 10 |     T5     | G*           | Which tutoring-subject has increased the most in demand in the last week?                                                                                          |             |
 
 # 6. VD Map
+
+The following figure shows the VD map proposed for our application. It is based on the 10 Business Questions proposed on last section. A full version on draw.io can be accessed via this [link.](https://drive.google.com/file/d/1pyzKOPbnsQ39mtNis1wemIZ4Ulntt6LJ/view?usp=sharing)
+
 <img width="2334" height="auto" alt="VD map" src="https://github.com/user-attachments/assets/b497be0d-89fc-4d1a-9253-792b80221c07" />
