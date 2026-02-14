@@ -53,7 +53,7 @@ The context canvas enables us as a development team and design thinkers to have 
 
 
 
-This can also be found in this [link]()
+This can also be found in this [link](https://drive.google.com/file/d/1kJbYwErxtiQsYrqohTz1tchI0o5DFpN5/view?usp=sharing)
 
 # 5. Business questions
 ### 5.1 The questions that should be answered with the analytics engine
