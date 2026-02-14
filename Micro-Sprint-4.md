@@ -55,8 +55,8 @@ Here we propose the 10 Business Questions for our app. The type of questions fol
 | 10 |     T5     | Juan David, Daniel y Miguel | Which tutoring-subject has increased the most in demand in the last week?                                                                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 
 # 6. VD Map
-
-The following figure shows the VD map proposed for our application. It is based on the 10 Business Questions proposed on last section. A full version on draw.io can be accessed via this [link.](https://drive.google.com/file/d/1pyzKOPbnsQ39mtNis1wemIZ4Ulntt6LJ/view?usp=sharing)
+## 6.1 The Visualization-data map
+To make the VD Map artifact, we made a top-to-bottom process since we had already made the Business Questions we thaught and designed how the data-flow could be to respond to each of the BQ proposed. The following figure shows the VD map proposed for our application. It is based on the 10 Business Questions proposed on last section. A full version on draw.io can be accessed via this [link.](https://drive.google.com/file/d/1pyzKOPbnsQ39mtNis1wemIZ4Ulntt6LJ/view?usp=sharing)
 
 <img width="2334" height="auto" alt="VD map" src="https://github.com/user-attachments/assets/b497be0d-89fc-4d1a-9253-792b80221c07" />
 
