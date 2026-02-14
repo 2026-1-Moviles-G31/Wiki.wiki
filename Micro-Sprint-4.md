@@ -48,6 +48,8 @@ The context canvas enables us as a development team and design thinkers to have 
 
 
 
+<img width="2315" height="auto" alt="ContextCanvas" src="https://github.com/user-attachments/assets/407e0e7e-aea2-44e7-82a6-ce17c80780b2" />
+
 
 
 This can also be found in this [link]()
