@@ -3,6 +3,7 @@
 <details open>
 <summary> <strong> Sprint 1 </strong> </summary> <br>
 
+* [Sprint 1](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Sprint-1)
 
 <details open>
 <summary> <strong> Micro Sprint 2 </strong> </summary> <br>
