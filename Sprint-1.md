@@ -1,0 +1,1 @@
+Here we present the word we made for the Sprint 1 deliverable
