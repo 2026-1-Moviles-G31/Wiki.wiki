@@ -3,7 +3,7 @@
 <details open>
 <summary> <strong> Sprint 1 </strong> </summary> <br>
 
-* [Complete Sprint 1 Page](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Sprint-1)
+* [Sprint 1 deliverable](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Sprint-1)
 
 <details open>
 <summary> <strong> Micro Sprint 2 </strong> </summary> <br>
