@@ -55,7 +55,7 @@ This persona profile represents an undergraduate STEM student at Uniandes in Bog
 
 
 
-8. Functional Scenarios
+# 8. Functional Scenarios
 
 | # |    Scenario Name     | Persona |      Execution Context      |           User Action          |          System Reaction          |
 |:-:|:--------------------:|:-------:|:----------------------------|:-------------------------------|:----------------------------------|
