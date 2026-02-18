@@ -2,6 +2,26 @@ Here we present the word we made for the Sprint 1 deliverable
 
 # 4. Personas:
 
+Since we are a group of 6, we were asked to do 3 different persona profiles. 
+
+After reviewing all the information we gathered thus far (interviews, empathy maps, observational practices, etc). We identified three relevant persona profiles, which are:
+
+1. In high need student
+2. Common tutor
+3. Specific subject student
+
+Next, we present the profile persona artifacts for each one:
+
+## 4.1 In high need student persona profile
+
+This Person Profile identifies the tension between the high academic demands and the mental health of the Uniandino student. The main issue is that the technical difficulty of the courses, when combined with a reactive time management (last minute), leads to paralyzing anxiety cycles and agonizing (burnout) cycles. The pain points demonstrate that traditional autoestudy is inadequate when dealing with complex topics, highlighting the need for tools that turn frustration into independence and academic efficiency.
+
+<img width="100%" alt="P P- estudiantes" src="https://github.com/user-attachments/assets/69a51a0e-29d2-4c3c-bc1d-149656d96e6b" />
+
+## 4.2 Common tutor
+
+This P.P identifies the gap between the strong academic knowledge of Uniandes tutors and their difficulty in communicating it effectively. The main issue is that, without proper tools, tutoring sessions become unstructured and less engaging, limiting both learning outcomes and income opportunities. The pain points show the need for simple tools that help tutors explain complex topics clearly and communicate better with students.
+
 
 ---
 
