@@ -1,6 +1,9 @@
 Here we present the word we made for the Sprint 1 deliverable
 
+# 4. Personas:
 
+
+---
 
 # 5. Empathy maps:
 
@@ -12,3 +15,5 @@ Here we present the word we made for the Sprint 1 deliverable
 | 4 | Juan                                             | [[Enrique's empathy map]] |  Juan is a last-semester student of systems engineering who tends to have trouble getting in touch with the classes' TA because he usually has a busy schedule, especially in normal office hours. | 
 | 5 | Pam                                               | [[Juan David P's empathy map]] | Pam is a biomedical engineering student who is currently taking physics for the first time. She has taken the initiative to look for online materials to study such as books and YouTube videos but to no avail since they are not specific to her course requirements.  |
 | 6 |  Santi                                            |   [[Daniel's empathy map]]                        | Santi is a Systems Engineering student. He is taking difficult core courses (Algorithms, Databases, Calculus) and he needs help to keep up with the academic load. You can also access directly in the platform in this [link](https://app.mural.co/t/danielroa4310/m/danielroa4310/1770423948710/473cbc2fb41e7ae119c6882776636569f26a1ec9)|
+
+---
