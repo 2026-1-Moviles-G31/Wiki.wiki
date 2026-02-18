@@ -22,6 +22,7 @@ This Person Profile identifies the tension between the high academic demands and
 
 This P.P identifies the gap between the strong academic knowledge of Uniandes tutors and their difficulty in communicating it effectively. The main issue is that, without proper tools, tutoring sessions become unstructured and less engaging, limiting both learning outcomes and income opportunities. The pain points show the need for simple tools that help tutors explain complex topics clearly and communicate better with students.
 
+<img width="100%" alt="Tutor_PP" src="https://github.com/user-attachments/assets/ce6a4b24-b2be-4cef-9a4b-a284d0ed9d27" />
 
 ---
 
