@@ -48,3 +48,26 @@ This persona profile represents an undergraduate STEM student at Uniandes in Bog
 | 6 |  Santi                                            |   [[Daniel's updated empathy map]]                        | Santi is a Systems Engineering student facing difficult core courses like Algorithms on a strict budget. He treats paid tutoring as a strategic investment, exhausting all free resources first and only spending money when the risk of failing outweighs the cost.|
 
 ---
+
+
+
+
+
+
+
+8. Functional Scenarios
+
+| # |    Scenario Name     | Persona |      Execution Context      |           User Action          |          System Reaction          |
+|:-:|:--------------------:|:-------:|:---------------------------:|:------------------------------:|:---------------------------------:|
+| 1 |                      |         |                             |                                |                                   |
+| 2 |                      |         |                             |                                |                                   |
+| 3 |                      |         |                             |                                |                                   |
+| 4 |                      |         |                             |                                |                                   |
+| 5 |                      |         |                             |                                |                                   |
+| 6 |                      |         |                             |                                |                                   |
+| 7 |                      |         |                             |                                |                                   |
+| 8 |                      |         |                             |                                |                                   |
+| 9 |                      |         |                             |                                |                                   |
+| 10 |                      |         |                             |                                |                                   |
+| 11 |                      |         |                             |                                |                                   |
+| 12 |                      |         |                             |                                |                                   |
