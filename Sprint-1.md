@@ -1,4 +1,4 @@
-Here we present the word we made for the Sprint 1 deliverable
+> Here we present the word we made for the Sprint 1 deliverable
 
 # 4. Personas:
 
