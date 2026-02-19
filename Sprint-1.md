@@ -25,6 +25,7 @@ The following table shows our twelve proposed PAS:
 | 12 | Enrique      | Tutors and students often face "no-shows" or last-minute cancellations, leading to wasted preparation time for tutors and missed study opportunities for students right before critical deadlines.                                                                                                                                                                           | Relying on "honor system" verbal agreements via WhatsApp, which results in no compensation for the tutor's lost time and no penalty for the student.                                                                      | A dynamic escrow and cancellation policy system that requires pre-payment to hold a slot and applies a tiered refund/penalty fee for last-minute cancellations, protecting both parties' time and commitment. 
 
 
+
 # 3. Context Canvas:
 ### 3.1. The design tool tailored to model the context of an app in mobile development
 The context canvas enables us as a development team and design thinkers to have a high overview on the information, stakeholders, personas, backend services, constrains (technical and non technical), etc. around our solution. In other words, it enables us to view the context in which our solution would be deployed. In this regard, here we present our proposed context canvas:
