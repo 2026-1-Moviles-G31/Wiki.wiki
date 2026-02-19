@@ -2,6 +2,7 @@
 
 # 1. Problem and solution descriptions, revenue model and value proposal
 
+### 1.1. Problem and solutions descriptions
 As a group, we decided to tackle the **tutoring problem** based on the process made in [MS3](Micro-Sprint-3).
 
 As a reminder, the problem consists of two groups: students who are struggling in various classes and tutors, who are people who have excelled in university classes and are looking for a way to capitalize on their knowledge. The subsequent table represents the _description of the problem_ based on [MS2](Micro-Sprint-2) and the _solution description_ based on [MS3](Micro-Sprint-3).
@@ -10,6 +11,14 @@ As a reminder, the problem consists of two groups: students who are struggling i
 |---|---|
 | Tutoring Problem | University students often develop highly specialized skills and knowledge through courses, projects, and intensive use of academic tools, yet struggle to find someone who can clearly answer their questions when they get stuck. Even though there are advanced students nearby who understand exactly those topics and could effectively support their peers, there is no easy, structured way for both sides to find each other. As a result, many students waste time searching for help on generic forums, waiting for office hours, or relying on friends who may not fully grasp the subject, while experienced students miss out on opportunities to share their expertise and earn extra income. This disconnect creates frustration, slows down learning, and leaves a significant amount of peer knowledge underutilized within the university environment. |
 | Our proposed solution | We propose a mobile application that aims to link students with suitable tutors for various academic subjects. It enables students to explore a directory of tutors, evaluate their hourly fees, schedules, and credentials, and arrange sessions that fit their needs. Each tutor's profile offers information like teaching background, reviews, and open time slots, helping students make informed choices and book easily. Tutors, in turn, receive crucial details about upcoming sessions, such as the subject, student's name, and their performance assessment. Both participants get automated reminders before each session to ensure they are on time and engaged. The system also specifies if sessions are online or in-person, allowing for better planning and an improved overall user experience. |
+
+### 1.2. Revenue model
+
+Our app operates on a hybrid revenue model built around community sustainability and platform growth. First, we collect a commission on each tutoring session booked through the platform — a small percentage of the tutor's hourly fee — which aligns our incentives directly with successful connections and active usage. Second, we welcome voluntary donations from users, institutions, or academic partners who believe in the mission of making peer knowledge accessible and affordable within university communities. This combination keeps the platform low-barrier for students and tutors while generating consistent revenue as session volume grows, without compromising the collaborative spirit that makes the community valuable in the first place.
+
+### 1.3. Value proposal
+For university students who get stuck on complex, specialized coursework and can't find timely, relevant help, our app connects them directly with high-performing peers who have mastered those exact subjects — right within their own university. Unlike generic forums, YouTube tutorials, or overloaded office hours, our platform matches students with vetted, reviewed tutors from their academic environment who truly understand the material, offering flexible scheduling, transparent pricing, and both online and in-person sessions. Experienced students, in turn, gain a structured way to monetize their knowledge and build a teaching reputation among their peers
+
 
 # 2. PAS list
 ### 2.1. Our proposed PAS table 
