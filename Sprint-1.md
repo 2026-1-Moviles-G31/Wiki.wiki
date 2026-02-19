@@ -113,8 +113,6 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | Changes in the context | The student increases the system font size to 50% and activates a screen reader. They then attempt to open a tutor profile and continue to the booking flow. |
 | System reaction | The app scales text and interface elements correctly without clipping, truncation, or overlapping. All buttons, images, rating components, and tutor cards provide clear accessibility labels. The student can navigate and complete a booking using only the screen reader. |
 
----
-
 - Scenario 2 — Poor connectivity during session booking
 
 | Scenario name | Poor connectivity during session booking |
@@ -124,8 +122,6 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | Changes in the context | During the booking process, the student moves into an area with weak signal and the network connection drops before the reservation is confirmed. |
 | System reaction | The app detects the connectivity issue, saves the booking request locally, and informs the student that the booking is pending confirmation. When the connection is restored, the app automatically retries the request using a unique identifier to prevent duplicate reservations. |
 
----
-
 - Scenario 3 — Large amount of tutors loaded simultaneously
 
 | Scenario name | Large amount of tutors loaded simultaneously |
@@ -134,7 +130,7 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | App status and context | At the beginning of a new semester, a student opens the tutor catalog without applying filters. A large number of tutor profiles are available on the server. |
 | Changes in the context | The app must fetch and display hundreds of tutor profiles, each including a photo, rating, subject tags, and hourly rate. The student scrolls quickly through the list. |
 | System reaction | The app loads tutor profiles in small batches using pagination or infinite scrolling. Additional profiles are fetched in advance as the user scrolls. Off-screen items are recycled to reduce memory usage and maintain smooth scrolling. |
----
+
 
 - Scenario 4 — Simultaneous booking requests for the same tutor slot
 
@@ -145,7 +141,6 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | Changes in the context | Two students attempt to book the same time slot almost at the same moment, creating a potential race condition on the server. |
 | System reaction | The server handles each booking request as a single, indivisible operation using database transactions, so only one request can successfully reserve the time slot. The first valid request successfully reserves the slot. The second student immediately receives a message explaining that the slot is no longer available and is offered alternative time options. |
 
----
 
 - Scenario 5 — Non-native English speaker switches the app language to Spanish
 
@@ -156,8 +151,6 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | Changes in the context | The student switches the language from English to Spanish and continues browsing tutors and completing a booking. |
 | System reaction | The app updates all visible text, labels, buttons, notifications, and error messages to Spanish without requiring a restart. Dates, currency, and number formats adapt to the selected language. All features remain fully functional. |
 
-
----
 
 - Scenario 6 — Tutor receives last-minute session details on a slow network
 
