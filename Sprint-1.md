@@ -102,10 +102,8 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | 11 |                      |         |                             |                                |                                   |
 | 12 |                      |         |                             |                                |                                   |
 
-# 8. Quality Scenarios
+# 9. Quality Scenarios
 
-| Field | Description |
-|---|---|
 | **Scenario name** | Low-vision student browsing tutor profiles |
 | **Quality attributes** | Accessibility, Usability |
 | **App status and context** | A student with low vision is using the app to browse tutor profiles and compare hourly rates and qualifications. The app is in the foreground and displaying the tutor catalog. |
