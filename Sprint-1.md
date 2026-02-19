@@ -114,3 +114,48 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | System reaction | The app scales all text and UI elements proportionally without clipping or overlapping. All images, rating components, and action buttons expose descriptive accessibility labels, allowing full navigation and booking via screen reader. |
 | Response measure | 100% of interactive elements are accessible via screen reader. No UI overlap at 200% font scaling. |
 
+- Scenario 2 - Session reminder arrives in a no-signal area
+
+| Scenario name | Session reminder arrives in a no-signal area |
+|---------------|----------------------------------------------|
+| Quality attributes | Eventual connectivity, resilience |
+| App status and context | A student has a tutoring session scheduled in 30 minutes. The app is running in the background and a push notification reminder is about to be triggered. The student is commuting on the subway. |
+| Changes in the context | The phone enters a tunnel and loses all network connectivity just before the reminder is sent by the server. |
+| System reaction | The app queues the reminder locally and displays it as a local notification when connectivity is restored. If the session starts before reconnection, the app still shows the last cached session details (tutor name, subject, time, and modality) so the student can act without internet access. |
+
+- Scenario 3 — Memory pressure during image-heavy tutor catalog browsing
+
+| Scenario name | Memory pressure during image-heavy tutor catalog browsing |
+|---------------|------------------------------------------------------------|
+| Quality attributes | Performance, resilience |
+| App status and context | A student is scrolling through the tutor catalog, which loads profile photos and rating widgets for each tutor. Several other apps are open in the background on a low-end device with limited RAM. |
+| Changes in the context | The Android OS triggers a low-memory warning (onTrimMemory / onLowMemory). The system starts reclaiming memory from background apps. |
+| System reaction | The app releases non-visible image bitmaps from memory and switches to lazy-loading placeholders for off-screen tutor cards. The app saves the current scroll position and filters applied so that if it is killed and relaunched, the student is returned to the same state without data loss. |
+
+- Scenario 4 — Simultaneous booking requests for the same tutor slot
+
+| Scenario name | Simultaneous booking requests for the same tutor slot |
+|---------------|--------------------------------------------------------|
+| Quality attributes | Scalability, availability, resilience |
+| App status and context | A popular tutor has one remaining time slot that is visible to multiple students at the same time. The server is handling a peak traffic load (e.g., start of semester). |
+| Changes in the context | Two students tap "Book session" for the same time slot within milliseconds of each other, creating a potential race condition on the backend. |
+| System reaction | The server applies optimistic locking on the time slot. Only the first confirmed request books the slot; the second student immediately receives an in-app message stating the slot is no longer available and is shown the tutor's next available time slots, preventing double-booking and data inconsistency. |
+
+- Scenario 5 — International student using the app in a different locale
+
+| Scenario name | International student using the app in a different locale |
+|---------------|------------------------------------------------------------|
+| Quality attributes | Internationalization, usability |
+| App status and context | An international student whose device is set to a non-English locale (e.g., Spanish) and uses a 24-hour clock opens the app to schedule a session with a tutor. |
+| Changes in the context | The student navigates to the session booking screen to select a date and time slot. The device locale is es-CO with a 24-hour format and DD/MM/YYYY date format. |
+| System reaction | The app displays all dates, times, and currency values according to the device locale settings. Session times are shown in 24-hour format, dates in DD/MM/YYYY, and any prices in the local currency format. No text is truncated or overlapping due to string length differences between languages. |
+
+
+- Scenario 6 — Tutor receives last-minute session details on a slow network
+
+| Scenario name | Tutor receives last-minute session details on a slow network |
+|---------------|---------------------------------------------------------------|
+| Quality attributes | GUI responsiveness, performance, usability |
+| App status and context | A tutor is away from Wi-Fi and opens the app 10 minutes before a session starts to review the student's name, subject, and performance rating. The device is connected via a 2G/Edge network with high latency. |
+| Changes in the context | The tutor taps on the upcoming session card. The network round-trip time is over 3 seconds and packet loss is occurring. |
+| System reaction | The app immediately displays cached session data (student name, subject, session type) from the last successful sync, clearly indicating the last update time. A background refresh is triggered and a loading indicator is shown for live data (e.g., updated rating). The UI remains fully interactive and does not block the tutor from viewing available information while waiting for the network response. |
