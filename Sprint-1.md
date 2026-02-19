@@ -1,5 +1,19 @@
 > Here we present the word we made for the Sprint 1 deliverable
 
+# 1. Problem and solution descriptions, revenue model and value proposal
+
+# 2. PAS list
+
+# 3. Context Canvas:
+### 3.1. The design tool tailored to model the context of an app in mobile development
+The context canvas enables us as a development team and design thinkers to have a high overview on the information, stakeholders, personas, backend services, constrains (technical and non technical), etc. around our solution. In other words, it enables us to view the context in which our solution would be deployed. In this regard, here we present our proposed context canvas:
+
+
+<img width="2315" height="auto" alt="CC drawio (1)" src="https://github.com/user-attachments/assets/f90df978-390a-48f6-badd-99deaa099c26" />
+
+
+This can also be found in this [link](https://drive.google.com/file/d/1kJbYwErxtiQsYrqohTz1tchI0o5DFpN5/view?usp=sharing)
+
 # 4. Personas:
 
 Since we are a group of 6, we were asked to do 3 different persona profiles. 
