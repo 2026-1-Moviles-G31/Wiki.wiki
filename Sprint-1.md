@@ -104,8 +104,11 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 
 # 9. Quality Scenarios
 
-| **Scenario name** | Low-vision student browsing tutor profiles| 
-|**Quality attributes** | Accessibility, Usability | 
-|**App status and context** | A student with low vision is using the app to browse tutor profiles and compare hourly rates and qualifications. The app is in the foreground and displaying the tutor catalog. |
-| **Changes in the context** | The student increases the system font size to the maximum level and enables the screen reader (TalkBack/VoiceOver). The persona is trying to tap on a tutor card to see their availability. |
-| **System reaction** | The app scales all text and UI elements proportionally without clipping or overlapping. All tutor profile images, rating stars, and action buttons expose accessible labels to the screen reader so the persona can navigate and book a session without visual barriers. |
+| Scenario name | Accessibility under maximum font scaling and screen reader activation |
+|---------------|------------------------------------------------------------------------|
+| Quality attributes | Accessibility, Usability |
+| App status and context | A student with low vision is using the app to browse tutor profiles and compare hourly rates and qualifications. The app is in the foreground displaying the tutor catalog. |
+| Changes in the context | The student increases the system font size to the maximum level and enables the screen reader (TalkBack/VoiceOver). The student attempts to tap a tutor card to view availability. |
+| System reaction | The app scales all text and UI elements proportionally without clipping or overlapping. All images, rating components, and action buttons expose descriptive accessibility labels, allowing full navigation and booking via screen reader. |
+| Response measure | 100% of interactive elements are accessible via screen reader. No UI overlap at 200% font scaling. |
+
