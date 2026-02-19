@@ -104,6 +104,8 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 
 # 9. Quality Scenarios
 
+- Scenario 1 — Low-vision student browsing tutor profiles
+
 | Scenario name | Accessibility under maximum font scaling and screen reader activation |
 |---------------|------------------------------------------------------------------------|
 | Quality attributes | Accessibility, Usability |
