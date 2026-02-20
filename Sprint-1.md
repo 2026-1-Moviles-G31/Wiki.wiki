@@ -214,3 +214,66 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | App status and context | A tutor opens the app shortly before a scheduled session while connected to a slow mobile network with high latency. |
 | Changes in the context | The tutor taps on the upcoming session to review the student’s details while the network response is delayed. |
 | System reaction | The app immediately displays the most recently cached session information and clearly shows when it was last updated. A background refresh is triggered, and the interface remains responsive while waiting for updated data. |
+
+- Scenario 7 — Data Privacy and GDPR Compliance
+
+| Scenario name | Student requests complete deletion of personal data. |
+|---------------|---------------------------------------------------------------|
+| Quality attributes | Privacy, Modifiability, Data Integrity. |
+| App status and context | A former student decides to stop using the platform and requests that all their personal information, including chat logs and payment history, be removed according to GDPR/CCPA regulations. |
+| Changes in the context | The user navigates to the privacy settings and triggers the "Delete My Account" flow. |
+| System reaction | The system identifies all distributed data across databases (tutor logs, payment gateways, and analytics). It performs a "soft delete" for legal financial records (anonymizing them) and a permanent "hard delete" for identifying profile data. The user receives a confirmation once the process is complete, ensuring no orphaned data remains. |
+
+- Scenario 8 — Data Privacy and GDPR Compliance
+
+| Scenario name |Mitigation of unauthorized login attempts. |
+|---------------|---------------------------------------------------------------|
+| Quality attributes | Security, Availability. |
+| App status and context | The app's login API is targeted by a botnet attempting to guess a tutor’s password using a list of common credentials. |
+| Changes in the context | The system detects 50 failed login attempts from a single IP address within 60 seconds. |
+| System reaction | The system triggers an automatic rate-limit on the IP address and temporarily locks the targeted account. It sends an automated security alert to the account owner and requires a Multi-Factor Authentication (MFA) or a password reset link sent via email to regain access, preventing the breach. |
+
+- Scenario 9 — Sudden Traffic Spike (Flash Crowd)
+
+| Scenario name |Performance during a national exam results day. |
+|---------------|---------------------------------------------------------------|
+| Quality attributes | Elasticity, Availability, Performance. |
+| App status and context | On the day national SAT/ACT results are released, there is a 500% increase in concurrent users looking for immediate "cram" sessions. |
+| Changes in the context | The load on the web servers and database exceeds the standard operating threshold (e.g., CPU usage > 80%). |
+| System reaction | The cloud infrastructure automatically triggers "Auto-scaling," spinning up new container instances to distribute the load. The app maintains a response time of under 2 seconds for search queries, and no users experience "503 Service Unavailable" errors. |
+
+
+- Scenario 10 — Deploying a critical patch without downtime.
+
+| Scenario name |Deploying a critical patch without downtime. |
+|---------------|---------------------------------------------------------------|
+| Quality attributes |Maintainability, Continuous Availability. |
+| App status and context | ODevelopers identify a bug in the payment calculation logic that needs an immediate fix while thousands of users are currently in active tutoring sessions. |
+| Changes in the context | A new version of the backend microservice is deployed to production. |
+| System reaction | The system uses a "Blue-Green" or "Rolling Update" deployment strategy. Active sessions are routed to the old version until they finish, while new sessions are directed to the patched version. The transition happens with zero downtime, and users are never kicked out of their current screens. |
+
+- Scenario 11 — Recovering from Database Corruption
+
+| Scenario name |Restoration of service after a primary database failure. |
+|---------------|---------------------------------------------------------------|
+| Quality attributes |Recoverability, Fault Tolerance. |
+| App status and context | A hardware failure in the primary data center causes the main tutor-availability database to become corrupted or inaccessible. |
+| Changes in the context | The primary database goes offline unexpectedly during business hours. |
+| System reaction | The system's failover mechanism detects the heartbeat loss and automatically promotes a "Read Replica" to become the new "Primary" database. The app remains functional with less than 30 seconds of interruption. Data loss is minimized to near-zero based on the Recovery Point Objective (RPO). |
+
+- Scenario 12 — Input Validation and SQL Injection Prevention
+
+| Scenario name |Malicious actor attempting to bypass filters. |
+|---------------|---------------------------------------------------------------|
+| Quality attributes |Security, Robustness. |
+| App status and context | A user enters a malicious script or SQL command into the "Search by Subject" text field to try and extract the full list of student emails.|
+| Changes in the context | The user submits the string: ' OR 1=1; -- into the search bar. |
+| System reaction | The application layer sanitizes all inputs and uses prepared statements (parameterized queries). The malicious input is treated as a literal string, returning "No tutors found for 'OR 1=1'", and the underlying database structure remains hidden and protected. |
+
+
+
+
+
+
+
+
