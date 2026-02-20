@@ -47,7 +47,7 @@ The following table shows our twelve proposed PAS:
 
 # 3. Context Canvas:
 ### 3.1. The design tool tailored to model the context of an app in mobile development
-The context canvas enables us as a development team and design thinkers to have a high overview on the information, stakeholders, personas, backend services, constrains (technical and non technical), etc. around our solution. In other words, it enables us to view the context in which our solution would be deployed. In this regard, here we present our proposed context canvas:
+The context canvas enables us as a development team and design thinkers to have a high overview on the information, stakeholders, personas, backend services, constrains (technical and non technical) around our solution. In other words, it enables us to view the context in which our solution would be deployed. In this regard, here we present our proposed context canvas:
 
 
 <img width="2315" height="auto" alt="CC drawio (1)" src="https://github.com/user-attachments/assets/f90df978-390a-48f6-badd-99deaa099c26" />
