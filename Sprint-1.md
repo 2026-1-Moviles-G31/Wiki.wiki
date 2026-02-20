@@ -45,7 +45,7 @@ The following table shows our twelve proposed PAS based on [MS4](Micro-Sprint-4)
 
 
 
-# 3. Context Canvas:
+# 3. Context Canvas
 ### 3.1. The design tool tailored to model the context of an app in mobile development
 The context canvas enables us as a development team and design thinkers to have a high overview on the information, stakeholders, personas, backend services, constrains (technical and non technical) around our solution. In other words, it enables us to view the context in which our solution would be deployed. In this regard, here we present our proposed context canvas:
 
@@ -91,7 +91,7 @@ This persona profile represents an undergraduate STEM student at Uniandes in Bog
 
 ---
 
-# 5. Empathy maps:
+# 5. Empathy maps
 
 | # |              User                                 |     Link - Author        |   Description      |
 |:-:|:-------------------------------------------------:|:--------------------------:|:----------------|
@@ -103,7 +103,7 @@ This persona profile represents an undergraduate STEM student at Uniandes in Bog
 | 6 |  Santi                                            |   [[Daniel's updated empathy map]]                        | Santi is a Systems Engineering student facing difficult core courses like Algorithms on a strict budget. He treats paid tutoring as a strategic investment, exhausting all free resources first and only spending money when the risk of failing outweighs the cost.|
 
 ---
-# 5. Business questions
+# 6. Business questions
 ### 5.1 The questions that should be answered with the analytics engine
 
 Business Questions or BQ for short are formally defined as "the list of questions that should be answered with the analytics engine. But they also represent important questions all of the stakeholders have, from the development team to the final users. In the course we consider five main types. 
@@ -132,7 +132,7 @@ Here we present the 10 Business Questions for our app. The type of questions fol
 
 
 ---
-# 6. VD Map
+# 7. VD Map
 ### 6.1 The Visualization-data map
 To make the VD Map artifact, we made a top-to-bottom process since we had already made the Business Questions we thought and designed how the data-flow could be to respond to each of the BQ proposed. The following figure shows the VD map proposed for our application. It is based on the 10 Business Questions proposed on last section. A full version on draw.io can be accessed via this [link.](https://drive.google.com/file/d/1pyzKOPbnsQ39mtNis1wemIZ4Ulntt6LJ/view?usp=sharing)
 
