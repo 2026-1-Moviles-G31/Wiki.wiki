@@ -55,7 +55,7 @@ The context canvas enables us as a development team and design thinkers to have 
 
 This can also be found in this [link](https://drive.google.com/file/d/1kJbYwErxtiQsYrqohTz1tchI0o5DFpN5/view?usp=sharing)
 
-# 4. Personas:
+# 4. Persona Profiles
 
 Since we are a group of 6, we were asked to do 3 different persona profiles. 
 
@@ -67,7 +67,7 @@ After reviewing all the information we gathered thus far (interviews, empathy ma
 4. Analytics persona
 
 
-Next, we present the profile persona artifacts for each one:
+Next, we present the persona profile artifact for each one:
 
 ## 4.1 In high need student persona profile
 
