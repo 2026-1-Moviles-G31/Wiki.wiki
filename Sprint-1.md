@@ -18,7 +18,7 @@ We propose that our app operates on a hybrid revenue model, combining commission
 
 
 ### 1.3. Value proposal
-For university students who get stuck on complex, specialized coursework and can't find timely, relevant help, our app connects them directly with high-performing peers who have mastered those exact subjects — right within their own university. Unlike generic forums, YouTube tutorials, or overloaded office hours, our platform matches students with vetted, reviewed tutors from their academic environment who truly understand the material, offering flexible scheduling, transparent pricing, and both online and in-person sessions. Experienced students, in turn, gain a structured way to monetize their knowledge and build a teaching reputation among their peers
+For university students who get stuck on complex coursework and can't find timely, relevant help our app connects them directly with high-performing peers who have mastered those exact subjects — right within their own university. Unlike generic forums, YouTube tutorials, or overloaded office hours, our platform matches students with vetted, reviewed tutors from their academic environment who truly understand the material, offering flexible scheduling, transparent pricing, and both online and in-person sessions. Experienced students, in turn, gain a structured way to monetize their knowledge and build a teaching reputation among their peers
 
 
 # 2. PAS list
