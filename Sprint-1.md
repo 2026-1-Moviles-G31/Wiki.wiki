@@ -174,7 +174,7 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | Quality attributes | Reliability, Resilience, Offline Capability|
 | App status and context | A student is selecting a tutor and attempts to book a session while the app is actively communicating with the server. |
 | Changes in the context | During the booking process, the student moves into an area with weak signal and the network connection drops before the reservation is confirmed. |
-| System reaction | The app detects the connectivity issue, saves the booking request locally, and informs the student that the booking is pending confirmation. When the connection is restored, the app automatically retries the request using a unique identifier to prevent duplicate reservations. |
+| System reaction | The app detects the connectivity issue, saves the booking request locally and informs the student that the booking is pending confirmation. When the connection is restored, the app automatically retries the request using a unique identifier to prevent duplicate reservations. |
 
 - Scenario 3 — Large amount of tutors loaded simultaneously
 
