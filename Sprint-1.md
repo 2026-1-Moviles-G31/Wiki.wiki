@@ -136,7 +136,10 @@ Here we present the 10 Business Questions for our app. The type of questions fol
 ### 6.1 The Visualization-data map
 To make the VD Map artifact, we made a top-to-bottom process since we had already made the Business Questions we thought and designed how the data-flow could be to respond to each of the BQ proposed. The following figure shows the VD map proposed for our application. It is based on the 10 Business Questions proposed on last section. A full version on draw.io can be accessed via this [link.](https://drive.google.com/file/d/1pyzKOPbnsQ39mtNis1wemIZ4Ulntt6LJ/view?usp=sharing)
 
-<img width="1219" height="943" alt="Captura de pantalla 2026-02-19 081239" src="https://github.com/user-attachments/assets/bbf72f44-aa7a-4005-96c3-e24810d7b85c" />
+
+<img width="100%" height="auto" alt="Full-VDmap" src="https://github.com/user-attachments/assets/e587ea3e-ea41-43fe-9c0c-4a6b1067ac42" />
+
+
 
 ---
 
