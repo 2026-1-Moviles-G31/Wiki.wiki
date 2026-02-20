@@ -25,7 +25,7 @@ For university students who get stuck on complex coursework and can't find timel
 ### 2.1. Our proposed PAS table 
 Since we are a group of six, made 12 individual PAS to check this requirement. The aim of this exercise is to identify product/service opportunities and uncover users pain points by defining problem hypothesis, the current alternatives the users have and the solutions we propose.
 
-The following table shows our twelve proposed PAS:
+The following table shows our twelve proposed PAS based on [MS4](Micro-Sprint-4).
 
 
 |  # | Member       | Problem                                                                                                                                                                                                                                                                                                                                                                            | Alternatives                                                                                                                                                                                                                                    | Solution                                                                                                                                                                                                                                                                                                            |
