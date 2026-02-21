@@ -7,9 +7,15 @@
 * [Work Distribution - Sprint 1](Work-Distribution-%E2%80%90-Sprint-1)
 * [Sprint 1 deliverable](Sprint-1)
 
- * 1. [Problem and solution descriptions, revenue model and value proposal](Sprint-1#1-problem-and-solution-descriptions-revenue-model-and-value-proposal)
-
- * 2. [PAS list](Sprint-1#2-pas-list)
+1. [Problem and solution descriptions, revenue model and value proposal](Sprint-1#1-problem-and-solution-descriptions-revenue-model-and-value-proposal)
+2. [PAS list](Sprint-1#2-pas-list)
+3. [Context Canvas](Sprint-1#3-context-canvas)
+4. [Persona Profiles](Sprint-1#4-persona-profiles)
+5. [Empathy maps](Sprint-1#4-persona-profiles)
+6. [Business Questions](Sprint-1#6-business-questions)
+7. [VD Map](Sprint-1#7-vd-map)
+8. [Functional Scenarios](Sprint-1#8-functional-scenarios)
+9. [Quality Scenarios](Sprint-1#9-quality-scenarios)
 
 
 <details open>
