@@ -6,5 +6,5 @@ For this Sprint 1, we distributed the work as follows:
 | Juan Esteban |                                                                                                                                               |
 |    Daniel    |                                                                                                                                               |
 |    Jessica   |                                                                                                                                               |
-|  Juan David  | Creation of "Specific Subject" persona profile, collaboration on the VD-map creation, 4 business questions, and 8 functional scenarios.                                                                                                                                              |
+|  Juan David  | Creation of "Specific Subject" persona profile, Pam's empathy map, collaboration on the VD-map creation, 4 business questions, and 8 functional scenarios.                                                                                                                                              |
 |    Enrique   |                                                                                                                                               |
