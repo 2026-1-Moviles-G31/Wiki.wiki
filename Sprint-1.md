@@ -117,6 +117,7 @@ This persona profile represents an undergraduate STEM student at Uniandes in Bog
 ---
 # 6. Business questions
 ### 5.1 The questions that should be answered with the analytics engine
+> _Received positive feedback on this point during MS4. Added 4 more BQ since 14 were required for this deliverable._
 
 Business Questions or BQ for short are formally defined as "the list of questions that should be answered with the analytics engine. But they also represent important questions all of the stakeholders have, from the development team to the final users. In the course we consider five main types. 
 
@@ -146,6 +147,8 @@ Here we present the 10 Business Questions for our app. The type of questions fol
 ---
 # 7. VD Map
 ### 6.1 The Visualization-data map
+> _Received positive feedback on this point during MS4. Added the new 4 Business Questions to the VD Map._
+
 To make the VD Map artifact, we made a top-to-bottom process since we had already made the Business Questions we thought and designed how the data-flow could be to respond to each of the BQ proposed. The following figure shows the VD map proposed for our application. It is based on the 10 Business Questions proposed on last section. A full version on draw.io can be accessed via this [link.](https://drive.google.com/file/d/1pyzKOPbnsQ39mtNis1wemIZ4Ulntt6LJ/view?usp=sharing)
 
 
@@ -156,6 +159,7 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 ---
 
 # 8. Functional Scenarios
+> _New for this deliverable._
 
 | # |    Scenario Name     | Persona |      Execution Context      |           User Action          |          System Reaction          |
 |:-:|:--------------------:|:-------:|:----------------------------|:-------------------------------|:----------------------------------|
@@ -173,6 +177,7 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | 12 | Tutor handling a student not attending. | Hailey (tutor) | Thursday, 06:00pm. Hailey is waiting for the student to connect to a schedule online session. The session start time has passed, but the student did not show up and there was not prior cancellation. | Hailey goes to the app and press on her schedule sessions, she press on the session the student did not show and she reports the incident. | The system marks the session as a no-attendance. The system applies the corresponding policy, and notifies both participants. |
 
 # 9. Quality Scenarios
+> _New for this deliverable._
 
 - Scenario 1 — Low-vision student browsing tutor profiles
 
