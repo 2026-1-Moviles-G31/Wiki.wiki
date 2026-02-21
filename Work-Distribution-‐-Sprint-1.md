@@ -2,7 +2,7 @@ For this Sprint 1, we distributed the work as follows:
 
 |    Member    | Work done                                                                                                                                     |
 |:------------:|-----------------------------------------------------------------------------------------------------------------------------------------------|
-|    Miguel    | General coordination and finishing touches. Problem and solution descriptions, revenue model, value proposition, analytics persona, a few PAS. |
+|    Miguel    | General coordination and finishing touches. Problem and solution descriptions, revenue model, value proposition, analytics persona, a few PAS and Andrés' empathy map, a few BQ |
 | Juan Esteban |                                                                                                                                               |
 |    Daniel    |                                                                                                                                               |
 |    Jessica   |                                                                                                                                               |
