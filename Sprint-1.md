@@ -321,19 +321,19 @@ https://youtu.be/q51l8wzVwiQ
 
 # 11. UI prototype Feed back
 
-1. Eliminar el amarillo: Se indica que el color amarillo actual no es estético.
+1. Yellow is ugly: Remove or replace the current yellow color.
 
-2. Unificar con morado: Se solicita poner todos los elementos en la misma tonalidad de morado.
+2. Unified Purple: Make everything the same shade of purple.
 
-3. Variación de brillo: Los colores deben presentar diferentes niveles de brillo para dar dinamismo.
+3. Brightness variation: There should be different levels of brightness within the colors.
 
-4. Contraste ligero: Se pide aplicar un contraste suave o ligero en la composición.
+4. Text Legibility: Do not use grey lettering on a white background.
 
-5. Colores complementarios (Material Design): Utilizar paletas basadas en los principios de Material Design.
+5. Light contrast: Apply a light or soft contrast to the design.
 
-6. Acabado profesional: El objetivo de estos cambios es que el diseño se vea "súper profesional".
+6. Complementary colors: Use a complementary color palette based on Material Design principles.
 
-7. Legibilidad de texto: No utilizar letras grises sobre fondos blancos para asegurar la visibilidad.
+7. Professional Look: The goal is to make the final result look "super professional".
 
 
 
