@@ -319,7 +319,7 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 
 https://youtu.be/q51l8wzVwiQ
 
-#11. UI prototype Feed back
+# 11. UI prototype Feed back
 
 1. Eliminar el amarillo: Se indica que el color amarillo actual no es estético.
 
