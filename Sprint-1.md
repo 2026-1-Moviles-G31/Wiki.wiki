@@ -274,7 +274,7 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | Quality attributes | Security, Availability. |
 | App status and context | The app's login API is targeted by a botnet attempting to guess a tutor’s password using a list of common credentials. |
 | Changes in the context | The system detects 50 failed login attempts from a single IP address within 60 seconds. |
-| System reaction | The system triggers an automatic rate-limit on the IP address and temporarily locks the targeted account. It sends an automated security alert to the account owner and requires a Multi-Factor Authentication (MFA) or a password reset link sent via email to regain access, preventing the breach. |
+| System reaction | The system triggers an automatic rate-limit on the IP address and temporarily locks the targeted account. It sends an automated security alert to the account owner and requires a Multi-Factor Authentication or a password reset link sent via email to regain access, preventing the breach. |
 
 - Scenario 9 — Sudden Traffic Spike (Flash Crowd)
 
@@ -282,7 +282,7 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 |---------------|---------------------------------------------------------------|
 | Quality attributes | Elasticity, Availability, Performance. |
 | App status and context | On the day national SAT/ACT results are released, there is a 500% increase in concurrent users looking for immediate "cram" sessions. |
-| Changes in the context | The load on the web servers and database exceeds the standard operating threshold (e.g., CPU usage > 80%). |
+| Changes in the context | The load on the web servers and database exceeds the standard operating threshold. |
 | System reaction | The cloud infrastructure automatically triggers "Auto-scaling," spinning up new container instances to distribute the load. The app maintains a response time of under 2 seconds for search queries, and no users experience "503 Service Unavailable" errors. |
 
 
@@ -302,7 +302,7 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | Quality attributes |Recoverability, Fault Tolerance. |
 | App status and context | A hardware failure in the primary data center causes the main tutor-availability database to become corrupted or inaccessible. |
 | Changes in the context | The primary database goes offline unexpectedly during business hours. |
-| System reaction | The system's failover mechanism detects the heartbeat loss and automatically promotes a "Read Replica" to become the new "Primary" database. The app remains functional with less than 30 seconds of interruption. Data loss is minimized to near-zero based on the Recovery Point Objective (RPO). |
+| System reaction | The system's failover mechanism detects the heartbeat loss and automatically promotes a "Read Replica" to become the new "Primary" database. The app remains functional with less than 30 seconds of interruption. Data loss is minimized to near-zero based on the Recovery Point Objective. |
 
 - Scenario 12 — Input Validation and SQL Injection Prevention
 
