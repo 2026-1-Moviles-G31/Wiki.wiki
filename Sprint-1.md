@@ -26,6 +26,7 @@ We propose that our app operates on a hybrid revenue model, combining commission
 
 For university students who get stuck on complex coursework and can't find timely, relevant help our app connects them directly with high-performing peers who have mastered those exact subjects — right within their own university. Unlike generic forums, YouTube tutorials, or overloaded office hours, our platform matches students with vetted, reviewed tutors from their academic environment who truly understand the material, offering flexible scheduling, transparent pricing, and both online and in-person sessions. Experienced students, in turn, gain a structured way to monetize their knowledge and build a teaching reputation among their peers
 
+---
 
 # 2. PAS list
 ### 2.1. Our proposed PAS table 
@@ -51,7 +52,7 @@ The following table shows our twelve proposed PAS based on [MS4](Micro-Sprint-4)
 | 11 | Enrique      | Students lack a centralized way to verify that a tutor actually excels in the specific course version or professor's style taught at their campus, leading to generic help that doesn't improve grades.                                                                                                                                                                            | Looking for tutors on global platforms (Wyzant/Fiverr) where tutors are generalists, or guessing quality based on a student's overall GPA rather than specific course performance.                                                              | An academic-verified "Course Badge" system that connects with university-specific course codes, allowing tutors to upload proof of high grades in specific classes to guarantee they have mastered the exact curriculum the student is currently struggling with.                                                   |
 | 12 | Enrique      | Tutors and students often face "no-shows" or last-minute cancellations, leading to wasted preparation time for tutors and missed study opportunities for students right before critical deadlines.                                                                                                                                                                                 | Relying on "honor system" verbal agreements via WhatsApp, which results in no compensation for the tutor's lost time and no penalty for the student.                                                                                            | A dynamic escrow and cancellation policy system that requires pre-payment to hold a slot and applies a tiered refund/penalty fee for last-minute cancellations, protecting both parties' time and commitment.                                                                                                       |
 
-
+---
 
 # 3. Context Canvas
 ### 3.1. The design tool tailored to model the context of an app in mobile development
@@ -64,6 +65,8 @@ The context canvas enables us as a development team (and design thinkers) to hav
 
 
 This can also be found in this [link](https://drive.google.com/file/d/1kJbYwErxtiQsYrqohTz1tchI0o5DFpN5/view?usp=sharing)
+
+---
 
 # 4. Persona Profiles
 > _Received positive feedback on this point during MS3._
@@ -84,27 +87,35 @@ Next, we present the persona profile artifacts for each one:
 
 This Person Profile identifies the tension between the high academic demands and the mental health of the Uniandino student. The main issue is that the technical difficulty of the courses, when combined with a reactive time management (last minute), leads to paralyzing anxiety cycles and agonizing (burnout) cycles. The pain points demonstrate that traditional autoestudy is inadequate when dealing with complex topics, highlighting the need for tools that turn frustration into independence and academic efficiency.
 
+<p align="center">
 <img width="1000" height="auto" alt="P P- estudiantes" src="https://github.com/user-attachments/assets/69a51a0e-29d2-4c3c-bc1d-149656d96e6b" />
+</p>
 
 ## 4.2 Common tutor
 
 This P.P identifies the gap between the strong academic knowledge of Uniandes tutors and their difficulty in communicating it effectively. The main issue is that, without proper tools, tutoring sessions become unstructured and less engaging, limiting both learning outcomes and income opportunities. The pain points show the need for simple tools that help tutors explain complex topics clearly and communicate better with students.
 
+<p align="center">
 <img width="1000" height="auto" alt="Tutor_PP" src="https://github.com/user-attachments/assets/ce6a4b24-b2be-4cef-9a4b-a284d0ed9d27" />
+</p>
 
 ## 4.3 Specific subject student
 
 This persona profile represents an undergraduate STEM student at Uniandes in Bogotá, aged 18–24, who receives an allowance and regularly uses both a computer and mobile devices. The student’s main goals are to pass challenging courses and improve their GPA by clearly understanding course topics and feeling confident before exams and submissions. However, they struggle with certain difficult subjects that significantly lower their overall average. These struggles are linked to several pain points: the course materials are not explained in a simple, accessible way; the official bibliography is too broad; the professor’s teaching pace is too fast; and exam questions can be much harder than what was practiced. In addition, university tutoring services are overcrowded and TAs’ schedules, methods, or level of expertise do not fully match the student’s needs. As a result, this type of persona feels at risk of failing exams, dropping courses, and delaying graduation, and needs more effective academic support to regain control over their performance.
 
+<p align="center">
 <img width="1000" height="auto" alt="profilepersona" src="https://github.com/user-attachments/assets/d715ac54-2581-4916-a7ab-b51e7e492611" />
+</p>
 
 ## 4.4 The fourth persona: the analytics persona
 > _Received positive feedback on this point during MS4._
 
 This persona represents an external stakeholder who has interest in the student's tutoring demand within the app. They may have this interest because they form part of an external organization (such as the University of the Andes) who wants to gather data and understand which topics and tutoring demands students require. This way, the organization can take better decisions related to their academic strategies for their students. 
 
-
+<p align="center">
 <img width="1000" height="auto" alt="Analytics P P" src="https://github.com/user-attachments/assets/f1eeb34a-6158-406e-864f-04a00a99b61d" />
+</p>
+
 ---
 
 # 5. Empathy maps
@@ -119,6 +130,7 @@ This persona represents an external stakeholder who has interest in the student'
 | 6 |  Santi                                            |   [[Daniel's updated empathy map]]                        | Santi is a Systems Engineering student facing difficult core courses like Algorithms on a strict budget. He treats paid tutoring as a strategic investment, exhausting all free resources first and only spending money when the risk of failing outweighs the cost.|
 
 ---
+
 # 6. Business questions
 ### 5.1 The questions that should be answered with the analytics engine
 > _Received positive feedback on this point during MS4. Added 4 more BQ since 14 were required for this deliverable._
@@ -147,8 +159,8 @@ Here we present the 10 Business Questions for our app. The type of questions fol
 
 
 
-
 ---
+
 # 7. VD Map
 ### 6.1 The Visualization-data map
 > _Received positive feedback on this point during MS4. Added the new 4 Business Questions to the VD Map._
@@ -179,6 +191,8 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | 10 | Student applying a waiting list for a tutor's time availability | Carlos (student) | Friday afternoon. Carlos has gotten a couple weeks before his midterms. He enters the app to book a session with a tutor he prefers (since he has taken sessions with them before), but everything is booked or the tutor has not upload their new time slots. | Carlos opens the app and press the "waiting list" button he sees in the schedule tab of the tutor.  | The systems confirms Carlos about he entering the wish list, and keep the solitude to notify Carlos later on. |
 | 11 | Student viewing past session history. | Samuel (student) | Weekend. Samuel reviews previous tutoring sessions. | Samuel open "Session History" and select a past session. | The systems retrieves the stored information about the past sessions, such as topics, tutor information, feedback, and date time. |
 | 12 | Tutor handling a student not attending. | Hailey (tutor) | Thursday, 06:00pm. Hailey is waiting for the student to connect to a schedule online session. The session start time has passed, but the student did not show up and there was not prior cancellation. | Hailey goes to the app and press on her schedule sessions, she press on the session the student did not show and she reports the incident. | The system marks the session as a no-attendance. The system applies the corresponding policy, and notifies both participants. |
+
+---
 
 # 9. Quality Scenarios
 > _New for this deliverable._
