@@ -84,23 +84,27 @@ Next, we present the persona profile artifacts for each one:
 
 This Person Profile identifies the tension between the high academic demands and the mental health of the Uniandino student. The main issue is that the technical difficulty of the courses, when combined with a reactive time management (last minute), leads to paralyzing anxiety cycles and agonizing (burnout) cycles. The pain points demonstrate that traditional autoestudy is inadequate when dealing with complex topics, highlighting the need for tools that turn frustration into independence and academic efficiency.
 
-<img width="100%" alt="P P- estudiantes" src="https://github.com/user-attachments/assets/69a51a0e-29d2-4c3c-bc1d-149656d96e6b" />
+<img width="1000" height="auto" alt="P P- estudiantes" src="https://github.com/user-attachments/assets/69a51a0e-29d2-4c3c-bc1d-149656d96e6b" />
 
 ## 4.2 Common tutor
 
 This P.P identifies the gap between the strong academic knowledge of Uniandes tutors and their difficulty in communicating it effectively. The main issue is that, without proper tools, tutoring sessions become unstructured and less engaging, limiting both learning outcomes and income opportunities. The pain points show the need for simple tools that help tutors explain complex topics clearly and communicate better with students.
 
-<img width="100%" alt="Tutor_PP" src="https://github.com/user-attachments/assets/ce6a4b24-b2be-4cef-9a4b-a284d0ed9d27" />
+<img width="1000" height="auto" alt="Tutor_PP" src="https://github.com/user-attachments/assets/ce6a4b24-b2be-4cef-9a4b-a284d0ed9d27" />
 
 ## 4.3 Specific subject student
 
 This persona profile represents an undergraduate STEM student at Uniandes in Bogotá, aged 18–24, who receives an allowance and regularly uses both a computer and mobile devices. The student’s main goals are to pass challenging courses and improve their GPA by clearly understanding course topics and feeling confident before exams and submissions. However, they struggle with certain difficult subjects that significantly lower their overall average. These struggles are linked to several pain points: the course materials are not explained in a simple, accessible way; the official bibliography is too broad; the professor’s teaching pace is too fast; and exam questions can be much harder than what was practiced. In addition, university tutoring services are overcrowded and TAs’ schedules, methods, or level of expertise do not fully match the student’s needs. As a result, this type of persona feels at risk of failing exams, dropping courses, and delaying graduation, and needs more effective academic support to regain control over their performance.
 
-<img width="100%" alt="profilepersona" src="https://github.com/user-attachments/assets/d715ac54-2581-4916-a7ab-b51e7e492611" />
+<img width="1000" height="auto" alt="profilepersona" src="https://github.com/user-attachments/assets/d715ac54-2581-4916-a7ab-b51e7e492611" />
 
-## 4.4 Analytics persona
+## 4.4 The fourth persona: the analytics persona
 > _Received positive feedback on this point during MS4._
 
+This persona represents an external stakeholder who has interest in the student's tutoring demand within the app. They may have this interest because they form part of an external organization (such as the University of the Andes) who wants to gather data and understand which topics and tutoring demands students require. This way, the organization can take better decisions related to their academic strategies for their students. 
+
+
+<img width="1000" height="auto" alt="Analytics P P" src="https://github.com/user-attachments/assets/f1eeb34a-6158-406e-864f-04a00a99b61d" />
 ---
 
 # 5. Empathy maps
