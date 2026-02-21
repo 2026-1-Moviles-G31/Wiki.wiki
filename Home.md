@@ -10,7 +10,7 @@
 | Perez Diaz     | Juan David    | jd.perezd1@uniandes.edu.co |
 
 # Sprints
-Check out the custom side bar for relevant pages and down below for a complete index.
+Check out the custom side bar for for a complete index and relevant pages and down below.
 * [[Sprint 1]]
   * [[Micro Sprint 1]]
   * [[Micro Sprint 2]]
