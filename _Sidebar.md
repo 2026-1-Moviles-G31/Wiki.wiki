@@ -3,8 +3,8 @@
 <details open>
 <summary> <strong> Sprint 1 </strong> </summary> <br>
 
-* [Sprint 1 deliverable](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Sprint-1)
-* [Work Distribution - Sprint 1](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Work-Distribution-%E2%80%90-Sprint-1)
+* [Sprint 1 deliverable](Sprint-1)
+* [Work Distribution - Sprint 1](Work-Distribution-%E2%80%90-Sprint-1)
 
 <details open>
 <summary> <strong> Micro Sprint 2 </strong> </summary> <br>
@@ -22,11 +22,11 @@
 <details open>
 <summary> <strong> Micro Sprint 3 </strong> </summary> <br>
 
-1. [Brainstorming](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#1-brainstorming)<br>
-2. [Decision process](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#2-decision-process)<br>
-3. [Empathy Maps](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#3-empathy-maps)<br>
-4. [Personas identification](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#4-personas-identification)<br>
-5. [Description of our solution](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-3#5-description-of-our-solution)<br>
+1. [Brainstorming](Micro-Sprint-3#1-brainstorming)<br>
+2. [Decision process](Micro-Sprint-3#2-decision-process)<br>
+3. [Empathy Maps](Micro-Sprint-3#3-empathy-maps)<br>
+4. [Personas identification](Micro-Sprint-3#4-personas-identification)<br>
+5. [Description of our solution](Micro-Sprint-3#5-description-of-our-solution)<br>
 
 </details>
 
