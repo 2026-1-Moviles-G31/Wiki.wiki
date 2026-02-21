@@ -1,0 +1,1 @@
+For this Sprint 1, we distributed the work as follows:
