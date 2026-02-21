@@ -313,6 +313,11 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 | Changes in the context | The user submits the string: ' OR 1=1; -- into the search bar. |
 | System reaction | The application layer sanitizes all inputs and uses prepared statements (parameterized queries). The malicious input is treated as a literal string, returning "No tutors found for 'OR 1=1'", and the underlying database structure remains hidden and protected. |
 
+--- 
+
+# 10. Ethics video
+
+https://youtu.be/q51l8wzVwiQ
 
 
 
