@@ -78,7 +78,7 @@ After reviewing all the information we gathered thus far (interviews, empathy ma
 4. Analytics persona
 
 
-Next, we present the persona profile artifact for each one:
+Next, we present the persona profile artifacts for each one:
 
 ## 4.1 In high need student persona profile
 
