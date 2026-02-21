@@ -119,7 +119,10 @@ This persona represents an external stakeholder who has interest in the student'
 ---
 
 # 5. Empathy maps
+### 5.1. Our proposed empathy maps
 > _Updated a few empathy maps based on MS3 feedback._
+
+The following table contains links to each of the empathy maps developed by the team.
 
 | # |              User                                 |     Link - Author        |   Description      |
 |:-:|:-------------------------------------------------:|:--------------------------:|:----------------|
