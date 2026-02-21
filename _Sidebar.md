@@ -3,17 +3,23 @@
 <details open>
 <summary> <strong> Sprint 1 </strong> </summary> <br>
 
-* [Sprint 1 deliverable](Sprint-1)
+
 * [Work Distribution - Sprint 1](Work-Distribution-%E2%80%90-Sprint-1)
+* [Sprint 1 deliverable](Sprint-1)
+
+ * 1. [Problem and solution descriptions, revenue model and value proposal](Sprint-1#1-problem-and-solution-descriptions-revenue-model-and-value-proposal)
+
+ * 2. [PAS list](Sprint-1#2-pas-list)
+
 
 <details open>
 <summary> <strong> Micro Sprint 2 </strong> </summary> <br>
 
 1. [Problems selected](Micro-Sprint-2#problems-selected)
-2. [Interviews' structure, evidence and insights](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#interviews-structure-evidence-and-insight-by-person)
-3. [Journey Maps](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#our-two-journey-maps)
-4. [Brainstorming process](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#brainstorming-process)
-5. [Our prototype](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-2#the-prototype-of-our-solution)
+2. [Interviews' structure, evidence and insights](Micro-Sprint-2#interviews-structure-evidence-and-insight-by-person)
+3. [Journey Maps](Micro-Sprint-2#our-two-journey-maps)
+4. [Brainstorming process](Micro-Sprint-2#brainstorming-process)
+5. [Our prototype](Micro-Sprint-2#the-prototype-of-our-solution)
 
 </details>
 
