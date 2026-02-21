@@ -319,6 +319,22 @@ To make the VD Map artifact, we made a top-to-bottom process since we had alread
 
 https://youtu.be/q51l8wzVwiQ
 
+#11. UI prototype Feed back
+
+1. Eliminar el amarillo: Se indica que el color amarillo actual no es estético.
+
+2. Unificar con morado: Se solicita poner todos los elementos en la misma tonalidad de morado.
+
+3. Variación de brillo: Los colores deben presentar diferentes niveles de brillo para dar dinamismo.
+
+4. Contraste ligero: Se pide aplicar un contraste suave o ligero en la composición.
+
+5. Colores complementarios (Material Design): Utilizar paletas basadas en los principios de Material Design.
+
+6. Acabado profesional: El objetivo de estos cambios es que el diseño se vea "súper profesional".
+
+7. Legibilidad de texto: No utilizar letras grises sobre fondos blancos para asegurar la visibilidad.
+
 
 
 
