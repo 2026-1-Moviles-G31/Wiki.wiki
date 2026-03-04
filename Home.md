@@ -16,6 +16,6 @@ Check out the custom side bar for for a complete index and relevant pages and do
   * [[Micro Sprint 2]]
   * [[Micro Sprint 3]]
   * [[Micro Sprint 4]]
-* [[Sprint 2]]
+* Sprint 2
   * [[Micro Sprint 7]]
   
