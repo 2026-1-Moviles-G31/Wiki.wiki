@@ -1,18 +1,5 @@
 **Navigation bar**
 
-<details open>
-<summary> <strong> Sprint 2 </strong> </summary> <br>
-
-<details open>
-<summary> <strong> Micro Sprint 7 </strong> </summary> <br>
-
-1. [Value proposition](Micro-Sprint-7)
-
-</details>
-
-</details>
-
-
 
 <details open>
 <summary> <strong> Sprint 1 </strong> </summary> <br>
@@ -32,7 +19,7 @@
 9. [Quality Scenarios](Sprint-1#9-quality-scenarios)
 
 
-<details close>
+<details open>
 <summary> <strong> Micro Sprint 2 </strong> </summary> <br>
 
 1. [Problems selected](Micro-Sprint-2#problems-selected)
@@ -45,7 +32,7 @@
 
 
 
-<details close>
+<details open>
 <summary> <strong> Micro Sprint 3 </strong> </summary> <br>
 
 1. [Brainstorming](Micro-Sprint-3#1-brainstorming)<br>
@@ -56,7 +43,7 @@
 
 </details>
 
-<details close>
+<details open>
 <summary> <strong> Micro Sprint 4 </strong> </summary> <br>
 
 1. [Descriptions](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-4#1-descriptions-of-the-problem-and-the-proposed-solution)
@@ -68,6 +55,19 @@
 
 </details>
 
+
+</details>
+
+
+<details open>
+<summary> <strong> Sprint 2 </strong> </summary> <br>
+
+<details open>
+<summary> <strong> Micro Sprint 7 </strong> </summary> <br>
+
+1. [Value proposition](Micro-Sprint-7)
+
+</details>
 
 </details>
 
