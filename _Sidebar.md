@@ -65,7 +65,13 @@
 <details open>
 <summary> <strong> Micro Sprint 7 </strong> </summary> <br>
 
-1. [Value proposition](Micro-Sprint-7)
+1. [Value proposition](Micro-Sprint-7#1-value-proposition)
+2. [Smart and CAS features to generate value](Micro-Sprint-7#2-smart-and-cas-features-to-generate-value)
+3. [Color pallete](Micro-Sprint-7#31-colour-pallete)
+4. [Fonts](Micro-Sprint-7#32-fonts)
+5. [Icons](Micro-Sprint-7#32-fonts)
+6. [Images and Ilustrations](Micro-Sprint-7#34-images-and-ilustrations)
+7. [Navigational patterns](Micro-Sprint-7#35-navigational-patterns)
 
 </details>
 
