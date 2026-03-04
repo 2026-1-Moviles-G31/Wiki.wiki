@@ -10,9 +10,13 @@ For university students who get stuck on complex coursework and can't find timel
 
 > _New for this deliverable_
 
-The smart features that aim to answer Type 2 BQs are helpful for generating revenue, since these features improve the UX and the quality of our product for our customers. Therefore, we can expect that, with a better product, more people will use our app and actively spend money on it. For example, with the business question "Which is my ideal tutor based on my tutoring records?" we can make it easier for students to schedule a tutoring session and therefore make it easier to receive the tutoring fee.
+That last paragraph was the value proposition for our solution. However, we can complement it with the value that the smart features and CAS features provide to the app.
 
-On the other hand, the smart features that solve Type 4 BQs are useful for understanding how we are generating revenue and for making changes that increase it. For example, the question "Which tutoring topic generates the most revenue in the last week?" is useful for us since, later down the road, we can use advertisement to promote that more tutors of this topic join our app and increase the total number of tutoring sessions per week.
+The smart features that aim to answer Type 2 BQs are helpful for generating value, since these features improve the UX and the quality of our product for our customers. Therefore, we can expect that, with a better product, more people will use our app and actively spend money on it. For example, with the business question "Which is my ideal tutor based on my tutoring records?" we can make it easier for students to schedule a tutoring session and therefore make it easier to receive the tutoring fee.
+
+On the other hand, the smart features that solve Type 4 BQs are useful for understanding how we are generating revenue and for making changes that increase it. For example, the question "Which tutoring topic generated the most revenue in the last week?" is useful for us since, later down the road, we can use advertisement to promote that more tutors of this topic join our app and increase the total number of tutoring sessions per week.
+
+Therefore, many smart features help us to generate value. On the other hand, the CAS features.
 
 # 3. UI/UX aspects
 
