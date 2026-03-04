@@ -6,7 +6,7 @@
 <details open>
 <summary> <strong> Micro Sprint 7 </strong> </summary> <br>
 
-1. [Value proposition]()
+1. [Value proposition](Micro-Sprint-7)
 
 </details>
 
