@@ -61,7 +61,7 @@ We chose this font because it's the standard font for android , what we get with
 
 ## 3.4 Images and Ilustrations
 
-Throughout the mock-up it is possible to observe the use of several images which are used with same purpose. Check the following views:
+Throughout the mock-up, several images can be observed, all serving the same purpose. The following views illustrate this:
 
 <img width="224" height="712" alt="Screenshot 2026-03-05 at 15 18 27" src="https://github.com/user-attachments/assets/a1df3a1b-a51f-45fe-85ff-7747853b646b" />
 <img width="227" height="547" alt="Screenshot 2026-03-05 at 15 18 35" src="https://github.com/user-attachments/assets/a7d90b47-6f61-42f8-8cb0-e28070f73205" />
