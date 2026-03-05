@@ -71,14 +71,14 @@ Throughout the mock-up it is possible to observe the use of several images which
 <img width="225" height="554" alt="Screenshot 2026-03-05 at 15 19 10" src="https://github.com/user-attachments/assets/ce53ba4f-aa7f-4365-a902-70076d1e3d6a" />
 <img width="225" height="551" alt="Screenshot 2026-03-05 at 15 19 17" src="https://github.com/user-attachments/assets/b82a1d3c-c1e0-4777-8839-7de541261063" />
 
-As it was possible to observe the images shown are profile pics of the different tutors and students.
+As can be observed, the images shown are profile pictures of the different tutors and students.
 
 This decision was made because:
-1. It humanizes the experience of the application by letting them watch real people offering and using the services. 
-2. It increases trust by showing to the student that tutors are real people, helping the user to feel comfortable paying for the service.
-3. It allows users to recognize faster other users. Students identifying a tutor from their previous sessions, or from their favorite tutors list. Also, tutors identifying students to remember where they left on their last session.
-4. Since it humanize the experience, it helps the users to text each other before the sessions in case it it needed to organize themselves.
-5. The usage of images in the chat screen helps to differentiate who's sending the message.
+1. It humanizes the app experience by letting users see real people offering and using the service. 
+2. It builds trust by showing students that tutors are real people, which helps them feel more comfortable paying for the service.
+3. It helps users recognize each other faster. For example, students can identify tutors from previous sessions, or from their favorite tutors list; and tutors can recognize students and recall where they left off in the last session.
+4. Because it humanizes the experience, it encourages users to message each other before the sessions when they need to coordinate.
+5. In the chat screen, profile images help differentiate who is sending each message.
 
 ## 3.5 Navigational patterns
 
