@@ -63,29 +63,22 @@ We chose this font because it's the standard font for android , what we get with
 
 Throughout the mock-up it is possible to observe the use of several images which are used with same purpose. Check the following views:
 
-<img width="235" height="625" alt="Screenshot 2026-03-05 at 14 46 02" src="https://github.com/user-attachments/assets/a83ed406-8a4b-4bb3-9b8e-b69fa5438d2b" />
-<hr>
----
-<img width="235" height="735" alt="Screenshot 2026-03-05 at 14 46 12" src="https://github.com/user-attachments/assets/94ff1974-7d00-46c5-bc4f-435abb23369d" />
-<hr>
----
-<img width="237" height="766" alt="Screenshot 2026-03-05 at 14 46 20" src="https://github.com/user-attachments/assets/ac2b89f3-8542-4282-b765-468e829d9cb7" />
-<hr>
----
-<img width="236" height="577" alt="Screenshot 2026-03-05 at 14 46 26" src="https://github.com/user-attachments/assets/b6c5ce52-4282-4959-b120-4df78583091d" />
-<hr>
----
-<img width="235" height="615" alt="Screenshot 2026-03-05 at 14 46 35" src="https://github.com/user-attachments/assets/e754d09d-2fd3-46ce-80ae-7a4b62e3e86c" />
-<hr>
----
-<img width="236" height="625" alt="Screenshot 2026-03-05 at 14 46 45" src="https://github.com/user-attachments/assets/c9fbb27b-2c34-45bb-b916-f5fa27478d33" />
-<hr>
----
-<img width="237" height="538" alt="Screenshot 2026-03-05 at 14 46 52" src="https://github.com/user-attachments/assets/42314674-09c9-46d8-b46b-41e4d6957380" />
-<hr>
----
-<img width="234" height="536" alt="Screenshot 2026-03-05 at 14 46 59" src="https://github.com/user-attachments/assets/d12a197b-095d-4c46-8d95-3b8c06592f31" />
-<hr>
+<img width="224" height="712" alt="Screenshot 2026-03-05 at 15 18 27" src="https://github.com/user-attachments/assets/a1df3a1b-a51f-45fe-85ff-7747853b646b" />
+<img width="227" height="547" alt="Screenshot 2026-03-05 at 15 18 35" src="https://github.com/user-attachments/assets/a7d90b47-6f61-42f8-8cb0-e28070f73205" />
+<img width="224" height="668" alt="Screenshot 2026-03-05 at 15 18 45" src="https://github.com/user-attachments/assets/9ec20d4e-b4f9-4e21-9c2d-8752302b5177" />
+<img width="224" height="514" alt="Screenshot 2026-03-05 at 15 18 52" src="https://github.com/user-attachments/assets/19d3080f-d2b2-47b6-88c3-ec399d3b2542" />
+<img width="223" height="650" alt="Screenshot 2026-03-05 at 15 18 58" src="https://github.com/user-attachments/assets/99fdac06-ce06-46ea-96ba-39832e645d05" />
+<img width="225" height="554" alt="Screenshot 2026-03-05 at 15 19 10" src="https://github.com/user-attachments/assets/ce53ba4f-aa7f-4365-a902-70076d1e3d6a" />
+<img width="225" height="551" alt="Screenshot 2026-03-05 at 15 19 17" src="https://github.com/user-attachments/assets/b82a1d3c-c1e0-4777-8839-7de541261063" />
+
+As it was possible to observe the images shown are profile pics of the different tutors and students.
+
+This decision was made because:
+1. It humanizes the experience of the application by letting them watch real people offering and using the services. 
+2. It increases trust by showing to the student that tutors are real people, helping the user to feel comfortable paying for the service.
+3. It allows users to recognize faster other users. Students identifying a tutor from their previous sessions, or from their favorite tutors list. Also, tutors identifying students to remember where they left on their last session.
+4. Since it humanize the experience, it helps the users to text each other before the sessions in case it it needed to organize themselves.
+5. The usage of images in the chat screen helps to differentiate who's sending the message.
 
 ## 3.5 Navigational patterns
 
