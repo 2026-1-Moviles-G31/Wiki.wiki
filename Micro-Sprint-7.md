@@ -60,7 +60,25 @@ We chose this font because it's the standard font for android , what we get with
 ## 3.3 Icons
 
 ## 3.4 Images and Ilustrations
+Throughout the mock-up it is possible to observe the use of several images which are used with same purpose. Check the following views:
+-----------------------------------
+<img width="235" height="625" alt="Screenshot 2026-03-05 at 14 46 02" src="https://github.com/user-attachments/assets/a83ed406-8a4b-4bb3-9b8e-b69fa5438d2b" />
+-----------------------------------
+<img width="235" height="735" alt="Screenshot 2026-03-05 at 14 46 12" src="https://github.com/user-attachments/assets/94ff1974-7d00-46c5-bc4f-435abb23369d" />
+-----------------------------------
+<img width="237" height="766" alt="Screenshot 2026-03-05 at 14 46 20" src="https://github.com/user-attachments/assets/ac2b89f3-8542-4282-b765-468e829d9cb7" />
+-----------------------------------
+<img width="236" height="577" alt="Screenshot 2026-03-05 at 14 46 26" src="https://github.com/user-attachments/assets/b6c5ce52-4282-4959-b120-4df78583091d" />
+-----------------------------------
+<img width="235" height="615" alt="Screenshot 2026-03-05 at 14 46 35" src="https://github.com/user-attachments/assets/e754d09d-2fd3-46ce-80ae-7a4b62e3e86c" />
+-----------------------------------
+<img width="236" height="625" alt="Screenshot 2026-03-05 at 14 46 45" src="https://github.com/user-attachments/assets/c9fbb27b-2c34-45bb-b916-f5fa27478d33" />
+-----------------------------------
+<img width="237" height="538" alt="Screenshot 2026-03-05 at 14 46 52" src="https://github.com/user-attachments/assets/42314674-09c9-46d8-b46b-41e4d6957380" />
+-----------------------------------
+<img width="234" height="536" alt="Screenshot 2026-03-05 at 14 46 59" src="https://github.com/user-attachments/assets/d12a197b-095d-4c46-8d95-3b8c06592f31" />
 
 ## 3.5 Navigational patterns
+
 
 
