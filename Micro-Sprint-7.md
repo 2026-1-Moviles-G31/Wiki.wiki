@@ -65,13 +65,13 @@ Throughout the mock-up, several images can be observed, all serving the same pur
 
 |  |  |
 |---|---|
-|<img width="224" height="712" alt="Screenshot 2026-03-05 at 15 18 27" src="https://github.com/user-attachments/assets/a1df3a1b-a51f-45fe-85ff-7747853b646b" />|
-|<img width="227" height="547" alt="Screenshot 2026-03-05 at 15 18 35" src="https://github.com/user-attachments/assets/a7d90b47-6f61-42f8-8cb0-e28070f73205" />|
-|<img width="224" height="668" alt="Screenshot 2026-03-05 at 15 18 45" src="https://github.com/user-attachments/assets/9ec20d4e-b4f9-4e21-9c2d-8752302b5177" />|
-|<img width="224" height="514" alt="Screenshot 2026-03-05 at 15 18 52" src="https://github.com/user-attachments/assets/19d3080f-d2b2-47b6-88c3-ec399d3b2542" />|
-|<img width="223" height="650" alt="Screenshot 2026-03-05 at 15 18 58" src="https://github.com/user-attachments/assets/99fdac06-ce06-46ea-96ba-39832e645d05" />|
-|<img width="225" height="554" alt="Screenshot 2026-03-05 at 15 19 10" src="https://github.com/user-attachments/assets/ce53ba4f-aa7f-4365-a902-70076d1e3d6a" />|
-|<img width="225" height="551" alt="Screenshot 2026-03-05 at 15 19 17" src="https://github.com/user-attachments/assets/b82a1d3c-c1e0-4777-8839-7de541261063" />| |
+|<img width="224" height="712" alt="Screenshot 2026-03-05 at 15 18 27" src="https://github.com/user-attachments/assets/a1df3a1b-a51f-45fe-85ff-7747853b646b" />
+|<img width="227" height="547" alt="Screenshot 2026-03-05 at 15 18 35" src="https://github.com/user-attachments/assets/a7d90b47-6f61-42f8-8cb0-e28070f73205" />
+|<img width="224" height="668" alt="Screenshot 2026-03-05 at 15 18 45" src="https://github.com/user-attachments/assets/9ec20d4e-b4f9-4e21-9c2d-8752302b5177" />
+|<img width="224" height="514" alt="Screenshot 2026-03-05 at 15 18 52" src="https://github.com/user-attachments/assets/19d3080f-d2b2-47b6-88c3-ec399d3b2542" />
+|<img width="223" height="650" alt="Screenshot 2026-03-05 at 15 18 58" src="https://github.com/user-attachments/assets/99fdac06-ce06-46ea-96ba-39832e645d05" />
+|<img width="225" height="554" alt="Screenshot 2026-03-05 at 15 19 10" src="https://github.com/user-attachments/assets/ce53ba4f-aa7f-4365-a902-70076d1e3d6a" />
+|<img width="225" height="551" alt="Screenshot 2026-03-05 at 15 19 17" src="https://github.com/user-attachments/assets/b82a1d3c-c1e0-4777-8839-7de541261063" />|
 
 As can be observed, the images shown are profile pictures of the different tutors and students.
 
