@@ -16,11 +16,26 @@ The smart features that aim to answer Type 2 BQs are helpful for generating valu
 
 On the other hand, the smart features that solve Type 4 BQs are useful for understanding how we are generating revenue and for making changes that increase it. For example, the question "Which tutoring topic generated the most revenue in the last week?" is useful for us since, later down the road, we can use advertisement to promote that more tutors of this topic join our app and increase the total number of tutoring sessions per week.
 
-Therefore, many smart features help us to generate value. On the other hand, the CAS features.
+Taken together, both types of smart features create a compounding value loop: better matching and scheduling experiences attract and retain more users, while revenue and behavioral analytics allow the platform to continuously refine its offering and direct supply where demand is highest. This is particularly powerful in the university context, where academic demand is highly predictable and cyclical — tied to course schedules, exam periods, and enrollment patterns — meaning that data-driven decisions can be made with a high degree of reliability. Rather than relying on generic, static tools, the platform becomes a continuously improving, self-optimizing ecosystem that grows smarter the more it is used, which is a core competitive advantage over alternatives like forums, YouTube, or office hours. Therefore, many smart features help us to generate value.
+
+On the other hand, the CAS features.
 
 # 3. UI/UX aspects
 
 ## 3.1 Colour pallete
+
+The chosen palette which has the main colors: ![#1C2340](https://placehold.co/20x20/1C2340/1C2340.png) `#1C2340` Navy Blue, ![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF` White, and ![#FFD952](https://placehold.co/20x20/FFD952/FFD952.png) `#FFD952` Accent Yellow  are aligned with the platform's value proposition of academic trust, peer connection, and opportunity. 
+
+![#1C2340](https://placehold.co/20x20/1C2340/1C2340.png) `#1C2340` Navy Blue serves as the dominant color, conveying the authority, credibility, and intellectual seriousness that students expect from a university-grade platform — it reinforces the idea that tutors are vetted, high-performing peers rather than anonymous strangers, addressing the trust gap that makes generic forums and YouTube tutorials fall short. 
+
+![#FFFFFF](https://placehold.co/20x20/FFFFFF/FFFFFF.png) `#FFFFFF` White provides the clarity and breathing room essential for a tool that students will use under academic pressure, ensuring that tutor profiles, scheduling options, and pricing information are immediately legible and cognitively easy to process. 
+
+![#FFD952](https://placehold.co/20x20/FFD952/FFD952.png) `#FFD952` Accent Yellow introduces the energy, optimism, and approachability that distinguish this platform from cold, institutional alternatives like office hours — it signals opportunity and reward, resonating with both students seeking a breakthrough moment and experienced peers looking to monetize their knowledge and build a reputation. Together, the high-contrast combination of deep navy and white ensures strong accessibility and readability across mobile screens, while the yellow accent draws attention to key actions like booking a session or becoming a tutor, creating a visual hierarchy that supports the platform's dual-sided nature. This palette feels simultaneously academic and approachable, which is precisely the balance needed to build trust with a university audience while standing out from generic, corporate-looking EdTech tools.
+
+An evidence of this color palette in action can be found in the following views of the prototype:
+
+<img width="586" height="auto" alt="image" src="https://github.com/user-attachments/assets/344c7d04-4e38-4d3d-be26-06a9213c9b3e" />
+
 
 ## 3.2 Fonts
 
