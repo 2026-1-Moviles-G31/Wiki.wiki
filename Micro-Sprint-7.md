@@ -41,6 +41,22 @@ An evidence of this color palette in action can be found in the following views 
 
 ## 3.2 Fonts
 
+#### Font 1: Montserrat (Headings)
+
+We chose this font because it conveys technical precision and organization, and for a tutoring app we want it to feel profesional and reliable, and this font with its highly geometric and structural design we can achieve this goal, we are gonna use this structure:
+
+* **App Title and H1**: Montserrat Bold (700). This gives the app a strong, confident brand identity at the very top of the screen.
+* **Headers and H2:** Montserrat SemiBold (600). It clearly separates different sections of a screen without overpowering the main title.
+* **Card Titles:** Montserrat Medium (500)
+
+#### Font 2: Roboto (Body)
+
+We chose this font because it's the standard font for android , what we get with this font is a intuitive feeling, we reduce the cognitive load because our user's eyes are already accustomed to this font. Finally, google specifically engineered this font for max readability on high resolution mobile screens.
+
+* **Buttons and Actions:** Roboto Medium (500). Using a medium weight for buttons ensures they look clickable and stand out from normal text.
+* **Primary Body Text:** Roboto Regular (400). This is the most readable weight for long paragraphs.
+* **Secondary Text and Metadata: Roboto Light (300). This establishes hierarchy by fading less important information slightly into the background.
+
 ## 3.3 Icons
 
 ## 3.4 Images and Ilustrations
