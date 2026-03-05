@@ -60,6 +60,7 @@ We chose this font because it's the standard font for android , what we get with
 ## 3.3 Icons
 
 ## 3.4 Images and Ilustrations
+
 Throughout the mock-up it is possible to observe the use of several images which are used with same purpose. Check the following views:
 -----------------------------------
 <img width="235" height="625" alt="Screenshot 2026-03-05 at 14 46 02" src="https://github.com/user-attachments/assets/a83ed406-8a4b-4bb3-9b8e-b69fa5438d2b" />
