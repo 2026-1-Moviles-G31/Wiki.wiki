@@ -70,7 +70,7 @@ Throughout the mock-up, several images can be observed, all serving the same pur
 
 |<img width="223" height="650" alt="Screenshot 2026-03-05 at 15 18 58" src="https://github.com/user-attachments/assets/99fdac06-ce06-46ea-96ba-39832e645d05" /> |<img width="225" height="554" alt="Screenshot 2026-03-05 at 15 19 10" src="https://github.com/user-attachments/assets/ce53ba4f-aa7f-4365-a902-70076d1e3d6a" />|
 
-|<img width="225" height="551" alt="Screenshot 2026-03-05 at 15 19 17" src="https://github.com/user-attachments/assets/b82a1d3c-c1e0-4777-8839-7de541261063" />| |
+|<img width="225" height="551" alt="Screenshot 2026-03-05 at 15 19 17" src="https://github.com/user-attachments/assets/b82a1d3c-c1e0-4777-8839-7de541261063" />|
 
 As can be observed, the images shown are profile pictures of the different tutors and students.
 
