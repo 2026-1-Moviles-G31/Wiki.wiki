@@ -34,7 +34,9 @@ The chosen palette which has the main colors: ![#1C2340](https://placehold.co/20
 
 An evidence of this color palette in action can be found in the following views of the prototype:
 
+<p align="center">
 <img width="586" height="auto" alt="image" src="https://github.com/user-attachments/assets/344c7d04-4e38-4d3d-be26-06a9213c9b3e" />
+</p>
 
 
 ## 3.2 Fonts
