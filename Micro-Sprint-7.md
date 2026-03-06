@@ -18,7 +18,11 @@ On the other hand, the smart features that solve Type 4 BQs are useful for under
 
 Taken together, both types of smart features create a compounding value loop: better matching and scheduling experiences attract and retain more users, while revenue and behavioral analytics allow the platform to continuously refine its offering and direct supply where demand is highest. This is particularly powerful in the university context, where academic demand is highly predictable and cyclical — tied to course schedules, exam periods, and enrollment patterns — meaning that data-driven decisions can be made with a high degree of reliability. Rather than relying on generic, static tools, the platform becomes a continuously improving, self-optimizing ecosystem that grows smarter the more it is used, which is a core competitive advantage over alternatives like forums, YouTube, or office hours. Therefore, many smart features help us to generate value.
 
-On the other hand, the CAS features.
+On the other hand, Context Aware Systems (CAS) features generate value by allowing the platform to adapt its behavior according to the user's context. Instead of offering the same experience to everyone, the application can provide more relevant recommendations based on factors such as time, location, availability, and academic needs.
+
+For example, the system can suggest tutors who are currently available, near the student’s campus, or specialized in subjects the student is studying. This contextual awareness reduces the effort required to find help and increases the likelihood that students will successfully book tutoring sessions.
+
+Additionally, CAS features enable the platform to provide contextual notifications, such as reminders for upcoming sessions or tutor suggestions during exam periods. By making the experience more personalized and timely, CAS improves usability, increases user engagement, and ultimately leads to more tutoring sessions being scheduled.
 
 # 3. UI/UX aspects
 
@@ -81,5 +85,10 @@ This decision was made because:
 
 ## 3.5 Navigational patterns
 
+The application follows common mobile navigation patterns to ensure a simple and intuitive user experience. The main navigation mechanism is a bottom navigation bar, which allows users to quickly access the core sections of the platform: Explore, Sessions, Messages, and Profile. This pattern is widely used in mobile apps and reduces the learning curve for new users.
 
+Within each section, the app uses hierarchical navigation. For example, a student can move from the tutor list to a tutor profile and then to the booking screen. This structure allows users to progressively access more detailed information without overwhelming them.
 
+The interface also incorporates contextual actions, such as the “Book Session” button in tutor profiles or the “Start Session” button in upcoming sessions. These actions guide users toward the main goal of the platform: scheduling and attending tutoring sessions.
+
+Finally, back navigation and clear visual hierarchy help users easily return to previous screens and understand where they are in the application. Together, these patterns create a predictable and efficient navigation flow that supports the core functionality of the tutoring platform.
