@@ -68,7 +68,9 @@ We chose this font because it's the standard font for android , what we get with
 
 These icons appear at the bottom of almost every screen to help the user switch between core sections of the app:
 
-<img width="102" height="106" alt="image" src="https://github.com/user-attachments/assets/f8b44aaa-a57c-4da5-acd0-88d15694d5ff" />
+<div align="center">
+  <img width="102" height="106" src="https://github.com/user-attachments/assets/f8b44aaa-a57c-4da5-acd0-88d15694d5ff">
+</div>
 
  
 Magnifying Glass (Explore/Search): Find new tutors or subjects.
