@@ -65,6 +65,80 @@ We chose this font because it's the standard font for android , what we get with
 
 ## 3.3 Icons
 
+1.	Primary Bottom Navigation
+These icons appear at the bottom of almost every screen to help the user switch between core sections of the app:
+ 
+Magnifying Glass (Explore/Search): Find new tutors or subjects.
+
+
+Calendar: View upcoming, pending, or past tutoring appointments.
+
+  
+Message Bubble: Access direct chats between students and tutors.
+
+  
+User Silhouette (Profile): Manage personal account details, earnings (for tutors), and settings.
+
+ 
+
+Grid/Squares (Availability): Specifically for tutors to manage their open time slots.
+
+2. Header & Action Icons
+Top-level icons that handle secondary actions or provide quick status updates:
+ 
+Chevron Left (<): The standard "Back" button to return to the previous screen.
+ 
+Bell: Notifications for new messages, booking, confirmations, or reminders.
+ 
+Heart (Outline/Filled): Located on the tutor profile page to "Favorite" or save a specific tutor for later.
+ 
+Video Camera: Found in the chat header to initiate a virtual/video tutoring session.
+ 
+Three Dots (Vertical/Horizontal): "More options" menu for additional settings or reporting.
+
+3. Functional & Information Icons
+
+Icons used within forms and lists to categorize data:
+ 
+Clock: Indicates time-related information, such as session duration or "Recent" history.
+  
+Wallet / Dollar Sign: Represents "Total Earnings" for tutors or "Payment Methods" for students.
+ 
+Star: Represents user ratings and reviews.
+ 
+Location Pin: Used to toggle between "Virtual" or "In-Person" session locations.
+  
+Paperclip/Upload Arrow: Found in the tutor application to indicate where to upload transcripts or documents.
+ 
+Toggle Switches: Used in "Schedule Availability" to turn specific time slots on or off.
+ 
+Plus (+): Used to add a new time slot or a new payment method.
+
+Help:
+
+ 
+Upload: This is a drag-and-drop or clickable zone used for submitting documents, such as transcripts or identification.
+ 
+Log-out: Used to securely exit the current user session and return to the login screen.
+ 
+Tutor degree: Represents academic qualifications, university affiliations, or the "Expertise" section of a tutor's profile.
+ 
+Statistics: Used to display financial data, such as total earnings for a tutor or payment methods for a student.
+ 
+Review Management: Leads to the section where users can view feedback, manage reviews they have received, or write new reviews for others.
+
+4. Special Status Indicators
+These are often smaller icons layered over other elements:
+ 
+Green Checkmark Badge: Located on tutor profile pictures to indicate a tututor status.
+
+Trash Can: Usually found next to scheduled slots to delete or cancel an entry.
+
+Pencil: The universal sign for "Edit Profile" or "Edit Meeting."
+
+
+
+
 ## 3.4 Images and Ilustrations
 
 Throughout the mock-up, several images can be observed, all serving the same purpose. The following views illustrate this:
