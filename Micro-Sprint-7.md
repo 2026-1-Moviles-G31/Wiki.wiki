@@ -75,21 +75,38 @@ These icons appear at the bottom of almost every screen to help the user switch 
  
 Magnifying Glass (Explore/Search): Find new tutors or subjects.
 
+<div align="center">
+<img width="117" height="94" alt="image" src="https://github.com/user-attachments/assets/5891866a-6116-498f-a150-50592d22a085" />
+</div>
+
 
 Calendar: View upcoming, pending, or past tutoring appointments.
+
+<div align="center">
+<img width="130" height="88" alt="image" src="https://github.com/user-attachments/assets/19c5bf3e-2ec6-4632-ba16-6b7238c5402f" />
+</div>
 
   
 Message Bubble: Access direct chats between students and tutors.
 
-  
+<div align="center">
+<img width="128" height="98" alt="image" src="https://github.com/user-attachments/assets/d2a215ea-09fa-4de4-a0e4-bdc7437d482a" />
+</div>
+
 User Silhouette (Profile): Manage personal account details, earnings (for tutors), and settings.
 
- 
+
+<div align="center">
+<img width="145" height="92" alt="image" src="https://github.com/user-attachments/assets/e0464359-62d9-4840-8c14-72b227136e6a" />
+</div>
 
 Grid/Squares (Availability): Specifically for tutors to manage their open time slots.
 
 2. Header & Action Icons
 Top-level icons that handle secondary actions or provide quick status updates:
+<div align="center">
+<img width="67" height="77" alt="image" src="https://github.com/user-attachments/assets/3ae89b28-232f-4ab2-8ac4-f83b54fc386c" />
+</div>
  
 Chevron Left (<): The standard "Back" button to return to the previous screen.
  
