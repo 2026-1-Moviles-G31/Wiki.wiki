@@ -121,22 +121,50 @@ Bell: Notifications for new messages, booking, confirmations, or reminders.
 </div>
  
 Heart (Outline/Filled): Located on the tutor profile page to "Favorite" or save a specific tutor for later.
+
+<div align="center">
+<img width="110" height="103" alt="image" src="https://github.com/user-attachments/assets/fe9cde30-1bca-4dd2-822f-f0fce68f5ab4" />
+</div>
  
 Video Camera: Found in the chat header to initiate a virtual/video tutoring session.
+
+<div align="center">
+<img width="148" height="122" alt="image" src="https://github.com/user-attachments/assets/7f790ad8-59c0-4a17-bd7c-5465cf496099" />
+</div>
  
 Three Dots (Vertical/Horizontal): "More options" menu for additional settings or reporting.
 
 3. Functional & Information Icons
 
 Icons used within forms and lists to categorize data:
+
+<div align="center">
+<img width="179" height="186" alt="image" src="https://github.com/user-attachments/assets/53f9c8ab-5546-43f4-bad0-799d5cf55a3b" />
+</div>
  
 Clock: Indicates time-related information, such as session duration or "Recent" history.
+
+<div align="center">
+<img width="114" height="113" alt="image" src="https://github.com/user-attachments/assets/27ca0a19-0b57-45a7-a3f7-482c7612aad1" />
+</div>
   
 Wallet / Dollar Sign: Represents "Total Earnings" for tutors or "Payment Methods" for students.
+
+<div align="center">
+<img width="174" height="94" alt="image" src="https://github.com/user-attachments/assets/664b74c9-ab08-4231-ad10-d1ea0e8b125a" />
+</div>
  
 Star: Represents user ratings and reviews.
+
+<div align="center">
+<img width="94" height="110" alt="image" src="https://github.com/user-attachments/assets/5aaf9bfe-0a15-4a1e-a03a-8686a167ead9" />
+</div>
  
 Location Pin: Used to toggle between "Virtual" or "In-Person" session locations.
+
+<div align="center">
+<img width="108" height="113" alt="image" src="https://github.com/user-attachments/assets/bbbaa746-948c-4157-aba5-dc9fa7a4772e" />
+</div>
   
 Paperclip/Upload Arrow: Found in the tutor application to indicate where to upload transcripts or documents.
  
