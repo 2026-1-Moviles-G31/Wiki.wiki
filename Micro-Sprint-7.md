@@ -109,8 +109,16 @@ Top-level icons that handle secondary actions or provide quick status updates:
 </div>
  
 Chevron Left (<): The standard "Back" button to return to the previous screen.
+
+<div align="center">
+<img width="110" height="97" alt="image" src="https://github.com/user-attachments/assets/55b7e4cf-91ac-4784-a356-355cc3c7b902" />
+</div>
  
 Bell: Notifications for new messages, booking, confirmations, or reminders.
+
+<div align="center">
+<img width="126" height="100" alt="image" src="https://github.com/user-attachments/assets/ed0a533e-89d8-43bc-8789-9968a2752ad1" />
+</div>
  
 Heart (Outline/Filled): Located on the tutor profile page to "Favorite" or save a specific tutor for later.
  
