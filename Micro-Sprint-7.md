@@ -66,7 +66,11 @@ We chose this font because it's the standard font for android , what we get with
 ## 3.3 Icons
 
 1.	Primary Bottom Navigation
+
 These icons appear at the bottom of almost every screen to help the user switch between core sections of the app:
+
+<img width="102" height="106" alt="image" src="https://github.com/user-attachments/assets/f8b44aaa-a57c-4da5-acd0-88d15694d5ff" />
+
  
 Magnifying Glass (Explore/Search): Find new tutors or subjects.
 
