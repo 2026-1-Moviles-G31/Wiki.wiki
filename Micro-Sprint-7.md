@@ -8,7 +8,6 @@ For university students who get stuck on complex coursework and can't find timel
 
 # 2. Smart and CAS features to generate value
 
-> _New for this deliverable_
 
 That last paragraph was the value proposition for our solution. However, we can complement it with the value that the smart features and CAS features provide to the app.
 
