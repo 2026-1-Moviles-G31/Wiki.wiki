@@ -89,8 +89,9 @@ We chose this font because it's the standard font for android , what we get with
 * **Primary Body Text:** Roboto Regular (400). This is the most readable weight for long paragraphs.
 * **Secondary Text and Metadata: Roboto Light (300). This establishes hierarchy by fading less important information slightly into the background.
 
-<p align="center">
-<img width="223" height="650" alt="Screenshot 2026-03-05 at 15 18 58" src="https://github.com/user-attachments/assets/99fdac06-ce06-46ea-96ba-39832e645d05" /> <img width="224" height="514" alt="Screenshot 2026-03-05 at 15 18 52" src="https://github.com/user-attachments/assets/19d3080f-d2b2-47b6-88c3-ec399d3b2542" /> 
+<img width="278" height="777" alt="image" src="https://github.com/user-attachments/assets/3adbae08-fd46-4c07-8ecb-554d26172185" />
+<img width="279" height="647" alt="image" src="https://github.com/user-attachments/assets/838d9f0e-dec7-4b56-8d07-6712a1327b0f" />
+
 
 </p>
 ## 3.3 Icons
