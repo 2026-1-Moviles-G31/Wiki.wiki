@@ -110,7 +110,7 @@ We chose this font because it's the standard font for android , what we get with
 ##  3.3 Icons
 
 
-We went with this design because we wanted the app to feel professional yet easy to use for both students and tutors. The deep navy and bright gold aren't just for looks; they give the platform a serious, academic feel while making important buttons—like booking a session—really pop. We chose a clean, rounded icon style to make sure the interface feels friendly and welcoming, not stiff or overwhelming. By using plenty of white space and a card-based layout, we’ve made it simple to keep track of busy schedules and stats without the screen feeling cluttered. Everything, right down to the "Verified" badges, was designed to build the kind of trust people need when they're looking for academic help.
+We went with this design because we wanted the app to feel professional yet easy to use for both students and tutors. The deep navy and bright gold aren't just for looks; they give the platform a serious, academic feel while making important buttons like booking a session really pop. We chose a clean, rounded icon style to make sure the interface feels friendly and welcoming, not stiff or overwhelming. By using plenty of white space and a card-based layout, we’ve made it simple to keep track of busy schedules and stats without the screen feeling cluttered. Everything, right down to the "Verified" badges, was designed to build the kind of trust people need when they're looking for academic help.
 
 
 | name | functionality | icon image |
