@@ -207,3 +207,10 @@ Similarly, tutors have their own profile management screen, which allows them to
 Example of the tutor profile management screen, where hierarchical navigation allows tutors to access different management tools such as statistics, reviews, and profile settings.
 
 Finally, back navigation and clear visual hierarchy help users easily return to previous screens and understand where they are in the application. Together, these patterns create a predictable and efficient navigation flow that supports the core functionality of the tutoring platform.
+
+
+# 4. UI views per team member
+
+| name | functionality | icon image |
+| :--- | :--- | :---: |
+| Magnifying Glass (Explore/Search) | Find new tutors or subjects. | <img width="102" height="106" src="https://github.com/user-attachments/assets/f8b44aaa-a57c-4da5-acd0-88d15694d5ff"> |
