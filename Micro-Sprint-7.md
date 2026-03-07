@@ -52,6 +52,10 @@ Additionally, CAS features enable the platform to provide contextual notificatio
 
 By making the experience more personalized, adaptive, and timely, CAS improves usability, increases user engagement, and ultimately leads to more tutoring sessions being scheduled, which directly contributes to the platform's revenue generation.
 
+
+
+
+
 # 3. UI/UX aspects
 
 ## 3.1 Colour pallete
@@ -69,6 +73,11 @@ An evidence of this color palette in action can be found in the following views 
 <p align="center">
 <img width="586" height="auto" alt="image" src="https://github.com/user-attachments/assets/344c7d04-4e38-4d3d-be26-06a9213c9b3e" />
 </p>
+
+
+
+
+
 
 
 ## 3.2 Fonts
@@ -89,8 +98,10 @@ We chose this font because it's the standard font for android , what we get with
 * **Primary Body Text:** Roboto Regular (400). This is the most readable weight for long paragraphs.
 * **Secondary Text and Metadata: Roboto Light (300). This establishes hierarchy by fading less important information slightly into the background.
 
+<div align="center"> 
 <img width="278" height="777" alt="image" src="https://github.com/user-attachments/assets/3adbae08-fd46-4c07-8ecb-554d26172185" />
 <img width="279" height="647" alt="image" src="https://github.com/user-attachments/assets/838d9f0e-dec7-4b56-8d07-6712a1327b0f" />
+</div>
 
 
 </p>
@@ -209,9 +220,13 @@ The tutor experience follows a similar structure but focuses on helping tutors m
 
 Below are some examples of views developed in this case focused on the session history for student and tutor.
 
+<div align="center"> 
 ![Student session history](https://github.com/user-attachments/assets/67a1824f-61c5-4c5a-9484-a3597f3dfb0f)
+</div>
 
+<div align="center"> 
 ![Tutor session history](https://github.com/user-attachments/assets/e80aa50e-6bb6-41df-80ad-4d5440b95c53)
+</div>
 
 In this case, the views allow users to observe the upcoming sessions and the history of sessions completed by a student. The second view, which corresponds to the tutor, presents the tutor with the upcoming sessions they will conduct along with a brief description of each one.
 
