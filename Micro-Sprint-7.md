@@ -232,9 +232,9 @@ Pencil: The universal sign for "Edit Profile" or "Edit Meeting."
 
 Throughout the mock-up, several images can be observed, all serving the same purpose. The following views illustrate this:
 
-
 <p align="center">
-|<img width="224" height="668" alt="Screenshot 2026-03-05 at 15 18 45" src="https://github.com/user-attachments/assets/9ec20d4e-b4f9-4e21-9c2d-8752302b5177" /> <img width="227" height="547" alt="Screenshot 2026-03-05 at 15 18 35" src="https://github.com/user-attachments/assets/a7d90b47-6f61-42f8-8cb0-e28070f73205" />
+<img width="268" height="794" alt="Screenshot 2026-03-06 at 19 12 57" src="https://github.com/user-attachments/assets/9b2ddda9-ea35-422c-aa7a-77153f6a1273" />  <img width="276" height="669" alt="Screenshot 2026-03-06 at 19 13 33" src="https://github.com/user-attachments/assets/eefd8e26-0d7d-486e-b371-55be09334ae7" />
+
 </p>
 
 As can be observed, the images shown are profile pictures of the different tutors and students.
