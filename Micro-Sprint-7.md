@@ -14,7 +14,9 @@ The smart features that aim to answer Type 2 Business Questions (BQs) are helpfu
 
 For example, with the business question “Which is my ideal tutor based on my tutoring records?”, the system can analyze previous tutoring sessions, subjects studied, and tutor ratings to recommend the most suitable tutor for the student. By reducing the effort required to search for a tutor, the application makes it easier for students to schedule a tutoring session and therefore facilitates the payment of the tutoring fee.
 
+<p align="center">
 <img width="265" height="655" alt="image" src="https://github.com/user-attachments/assets/b4e081b8-cede-44c9-bf33-aacfcb782cf3" />
+</p>
 
 Smart feature that recommends an ideal tutor to the student based on previous tutoring activity and subject preferences.
 
@@ -22,7 +24,9 @@ On the other hand, the smart features that solve Type 4 BQs are useful for under
 
 For example, the question “Which tutoring topic generated the most revenue in the last week?” allows the platform to analyze tutoring demand, session frequency, and earnings. This information can then be used to guide platform decisions such as advertising specific subjects, encouraging tutors to offer sessions in high-demand topics, or highlighting those areas to students searching for help.
 
+<p align="center">
 <img width="262" height="738" alt="image" src="https://github.com/user-attachments/assets/b779e383-0fd5-4d62-9a62-5e1bc8a28fab" />
+</p>
 
 This screenshot shows an example of this smart recommendation feature, where the system highlights the student's ideal tutor based on relevant data.
 
@@ -38,7 +42,9 @@ On the other hand, Context Aware Systems (CAS) features generate value by allowi
 
 For example, the system can suggest tutoring opportunities during high-demand periods, highlight tutoring slots where demand is high, and allow tutors to easily configure their availability schedule.
 
+<p align="center">
 <img width="263" height="764" alt="image" src="https://github.com/user-attachments/assets/bb50d06a-a660-41ae-a1c1-ee6365712d20" />
+</p>
 
 This screenshot shows how the system identifies high-demand time slots and encourages tutors to add availability during those periods, which increases the likelihood that students will find help exactly when they need it.
 
