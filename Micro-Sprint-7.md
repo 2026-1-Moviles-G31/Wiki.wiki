@@ -127,6 +127,8 @@ We chose this font because it's the standard font for android , what we get with
 | Location Pin  | Used to toggle between "Virtual" or "In-Person" session locations. |<img width="94" height="110" alt="image" src="https://github.com/user-attachments/assets/530ab62c-6842-496f-9800-6bf7acefeed7" />|
 | Paperclip/Upload Arrow:   | Found in the tutor application to indicate where to upload transcripts or documents. |<img width="108" height="113" alt="image" src="https://github.com/user-attachments/assets/002291b5-1531-411e-900a-6de69dd6443c" />|
 | Plus (+)   | Used to add a new time slot or a new payment method. |<img width="111" height="110" alt="image" src="https://github.com/user-attachments/assets/440a9e99-c4c3-47f3-964f-77e2afa47698" />|
+| Upload   | UThis is a drag-and-drop or clickable zone used for submitting documents, such as transcripts or identification. |<img width="261" height="102" alt="image" src="https://github.com/user-attachments/assets/c4313fb1-d0c4-452d-b380-274094be3070" />|
+
 
 
 
