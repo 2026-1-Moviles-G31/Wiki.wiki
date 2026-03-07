@@ -71,7 +71,8 @@
 4. [Fonts](Micro-Sprint-7#32-fonts)
 5. [Icons](Micro-Sprint-7#32-fonts)
 6. [Images and Ilustrations](Micro-Sprint-7#34-images-and-ilustrations)
-7. [Navigational patterns](Micro-Sprint-7#35-navigational-patterns)
+7. [UI prototype](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-7#35-ui-protype)
+8. [Navigational patterns](Micro-Sprint-7#35-navigational-patterns)
 
 </details>
 
