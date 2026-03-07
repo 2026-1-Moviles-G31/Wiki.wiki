@@ -130,6 +130,10 @@ We chose this font because it's the standard font for android , what we get with
 | Upload   | This is a drag-and-drop or clickable zone used for submitting documents, such as transcripts or identification. |<img width="261" height="102" alt="image" src="https://github.com/user-attachments/assets/c4313fb1-d0c4-452d-b380-274094be3070" />|
 | Log-out   | Used to securely exit the current user session and return to the login screen. |<img width="159" height="56" alt="image" src="https://github.com/user-attachments/assets/bdbd49af-bacb-4768-b250-fbe5b918cfb9" />|
 | Tutor degree   | Represents academic qualifications, university affiliations, or the "Expertise" section of a tutor's profile. |<img width="143" height="144" alt="image" src="https://github.com/user-attachments/assets/74efaf3d-370a-4098-b934-4232e60f42e5" />|
+| Statistics   | Used to display financial data, such as total earnings for a tutor or payment methods for a student. |<img width="150" height="141" alt="image" src="https://github.com/user-attachments/assets/bee1e923-4f56-42db-bc3c-e65f8f11cc95" />|
+| Review Management   | Leads to the section where users can view feedback, manage reviews they have received, or write new reviews for others. |<img width="136" height="140" alt="image" src="https://github.com/user-attachments/assets/732baca7-b644-45fd-870e-334a3f1b9a21" />|
+
+
 
 
 
