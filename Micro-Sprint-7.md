@@ -211,6 +211,11 @@ Finally, back navigation and clear visual hierarchy help users easily return to 
 
 # 4. UI views per team member
 
-| name | functionality | icon image |
-| :--- | :--- | :---: |
-| Magnifying Glass (Explore/Search) | Find new tutors or subjects. | <img width="102" height="106" src="https://github.com/user-attachments/assets/f8b44aaa-a57c-4da5-acd0-88d15694d5ff"> |
+| team member | views |
+| :---| :---: |
+| Miguel | Find new tutors or subjects. |
+| Enrique | Find new tutors or subjects. |
+| Juan Esteban | Find new tutors or subjects. |
+| Jessica | Find new tutors or subjects. |
+|Juan David | Find new tutors or subjects. |
+| Daniel | Find new tutors or subjects. |
