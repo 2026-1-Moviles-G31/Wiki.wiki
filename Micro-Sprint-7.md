@@ -99,9 +99,24 @@ We chose this font because it's the standard font for android , what we get with
 | name | functionality | icon image |
 | :--- | :--- | :---: |
 | Magnifying Glass (Explore/Search) | Find new tutors or subjects. | <img width="102" height="106" src="https://github.com/user-attachments/assets/f8b44aaa-a57c-4da5-acd0-88d15694d5ff"> |
-| Calendar | View upcoming, pending, or past tutoring appointments. | <div align="center">
-<img width="117" height="94" alt="image" src="https://github.com/user-attachments/assets/5891866a-6116-498f-a150-50592d22a085" />
-</div> |
+| Calendar | View upcoming, pending, or past tutoring appointments. | 
+<img width="117" height="94" alt="image" src="https://github.com/user-attachments/assets/5891866a-6116-498f-a150-50592d22a085" /> |
+| Message Bubble| Access direct chats between students and tutors. | 
+<img width="130" height="88" alt="image" src="https://github.com/user-attachments/assets/19c5bf3e-2ec6-4632-ba16-6b7238c5402f" />
+|
+
+| User Silhouette (Profile) | Manage personal account details, earnings (for tutors), and settings. | 
+<img width="128" height="98" alt="image" src="https://github.com/user-attachments/assets/d2a215ea-09fa-4de4-a0e4-bdc7437d482a" />
+ |
+
+| User Silhouette (Profile) | Manage personal account details, earnings (for tutors), and settings. | 
+<img width="128" height="98" alt="image" src="https://github.com/user-attachments/assets/d2a215ea-09fa-4de4-a0e4-bdc7437d482a" />
+ |
+
+| Grid/Squares (Availability) | Manage personal account details, earnings (for tutors), and settings. | 
+<img width="128" height="98" alt="image" src="https://github.com/user-attachments/assets/d2a215ea-09fa-4de4-a0e4-bdc7437d482a" />
+ |
+
 
 
 
