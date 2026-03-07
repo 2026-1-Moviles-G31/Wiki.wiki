@@ -103,14 +103,25 @@ We chose this font because it's the standard font for android , what we get with
 | Magnifying Glass (Explore/Search) | Find new tutors or subjects. | <img width="102" height="106" src="https://github.com/user-attachments/assets/f8b44aaa-a57c-4da5-acd0-88d15694d5ff"> |
 | Calendar | View upcoming, pending, or past tutoring appointments. | <img width="117" height="94" alt="image" src="https://github.com/user-attachments/assets/5891866a-6116-498f-a150-50592d22a085" /> |
 | Message Bubble| Access direct chats between students and tutors. | <img width="130" height="88" alt="image" src="https://github.com/user-attachments/assets/19c5bf3e-2ec6-4632-ba16-6b7238c5402f" />|
+
 | User Silhouette (Profile)| Manage personal account details, earnings (for tutors), and settings. | <img width="128" height="98" alt="image" src="https://github.com/user-attachments/assets/d2a215ea-09fa-4de4-a0e4-bdc7437d482a" />|
+
+
 | Grid/Squares (Availability)| Specifically for tutors to manage their open time slots. | <img width="145" height="92" alt="image" src="https://github.com/user-attachments/assets/e0464359-62d9-4840-8c14-72b227136e6a" />|
+
 | Chevron Left (<)| The standard "Back" button to return to the previous screen. | <img width="145" height="92" alt="image" src="https://github.com/user-attachments/assets/e0464359-62d9-4840-8c14-72b227136e6a" />|
+
+
 | Bell | Notifications for new messages, booking, confirmations, or reminders. | <img width="110" height="97" alt="image" src="https://github.com/user-attachments/assets/55b7e4cf-91ac-4784-a356-355cc3c7b902" />|
+
 | Heart (Outline/Filled) | Located on the tutor profile page to "Favorite" or save a specific tutor for later. | <img width="126" height="100" alt="image" src="https://github.com/user-attachments/assets/ed0a533e-89d8-43bc-8789-9968a2752ad1" />|
+
 | Video Camera | Found in the chat header to initiate a virtual/video tutoring session. |<img width="110" height="103" alt="image" src="https://github.com/user-attachments/assets/fe9cde30-1bca-4dd2-822f-f0fce68f5ab4" />|
+
 | Video Camera | Found in the chat header to initiate a virtual/video tutoring session. |<img width="110" height="103" alt="image" src="https://github.com/user-attachments/assets/fe9cde30-1bca-4dd2-822f-f0fce68f5ab4" />|
+
 | Three Dots (Vertical/Horizontal) | "More options" menu for additional settings or reporting. |<img width="148" height="122" alt="image" src="https://github.com/user-attachments/assets/7f790ad8-59c0-4a17-bd7c-5465cf496099" />|
+
 | Clock | Indicates time-related information, such as session duration or "Recent" history. |<img width="179" height="186" alt="image" src="https://github.com/user-attachments/assets/53f9c8ab-5546-43f4-bad0-799d5cf55a3b" />|
 
 
@@ -188,7 +199,28 @@ This decision was made because:
 2. It builds trust by showing students that tutors are real people, which helps them feel more comfortable paying for the service.
 3. It helps users recognize each other faster. For example, students can identify tutors from previous sessions, or from their favorite tutors list; and tutors can recognize students and recall where they left off in the last session.
 
-## 3.5 Navigational patterns
+## 3.5 UI protype
+
+The prototype was designed to provide a clear and seamless experience for both students and tutors when interacting with the platform. From the moment users open the application, the interface guides them toward the platform's primary goal: connecting students with tutors and allowing them to easily schedule tutoring sessions. The design is structured to simplify the search process, enabling users to explore tutor information, such as subjects, qualifications, and prices, without having to open multiple screens.
+
+Once a student selects a tutor, the prototype presents a detailed profile containing all the information needed to make an informed decision. This includes the tutor's subjects, academic background, previous sessions, and hourly rate. The purpose of this screen is to build trust and help students feel confident before proceeding with the booking. From here, a clear action button allows the student to initiate the booking process. The booking flow is designed as a step-by-step sequence where users choose a date, select an available time slot, and specify whether the session will be virtual or in person. Each step focuses on a single decision so users can move through the process without feeling overwhelmed.
+
+After selecting the session details, the prototype guides users to a payment screen where they can review all the information before confirming the booking. This structured flow, from tutor discovery to booking confirmation, aims to minimize friction and allow users to complete the entire process quickly.
+
+Once sessions are scheduled, students can manage them through the sessions screen, which displays both upcoming and past appointments. The interface also offers actions that adapt to the session's status, allowing users to join a meeting, view more details, or cancel a request when necessary.
+
+The tutor experience follows a similar structure but focuses on helping tutors manage their activity efficiently. After being approved in the application process, tutors access a dashboard that displays their upcoming sessions and schedule. From there, they can manage their availability by activating or deactivating time slots, allowing them to control when students can book sessions. On the day of a tutoring session, tutors can quickly access their scheduled appointments and start the session directly from the interface.
+
+Below are some examples of views developed in this case focused on the session history for student and tutor.
+
+![Student session history](https://github.com/user-attachments/assets/67a1824f-61c5-4c5a-9484-a3597f3dfb0f)
+
+![Tutor session history](https://github.com/user-attachments/assets/e80aa50e-6bb6-41df-80ad-4d5440b95c53)
+
+Below is the link to view the prototype designed for our project: https://www.figma.com/design/LKVOAXgbw6h20Icsxfpng8/Tutoring-App?node-id=0-1&t=jLz2gzvKgy1Oqy8t-0
+
+
+## 3.6 Navigational patterns
 
 The application follows common mobile navigation patterns to ensure a simple and intuitive user experience. The main navigation mechanism is a bottom navigation bar, which allows users to quickly access the core sections of the platform: Explore, Sessions, Messages, and Profile. This pattern is widely used in mobile apps and reduces the learning curve for new users.
 
