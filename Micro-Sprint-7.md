@@ -104,93 +104,31 @@ We chose this font because it's the standard font for android , what we get with
 | Calendar | View upcoming, pending, or past tutoring appointments. | <img width="117" height="94" alt="image" src="https://github.com/user-attachments/assets/5891866a-6116-498f-a150-50592d22a085" /> |
 | Message Bubble| Access direct chats between students and tutors. | <img width="130" height="88" alt="image" src="https://github.com/user-attachments/assets/19c5bf3e-2ec6-4632-ba16-6b7238c5402f" />|
 
-| User Silhouette (Profile) | Manage personal account details, earnings (for tutors), and settings. | 
-<img width="128" height="98" alt="image" src="https://github.com/user-attachments/assets/d2a215ea-09fa-4de4-a0e4-bdc7437d482a" />
- |
-
-| User Silhouette (Profile) | Manage personal account details, earnings (for tutors), and settings. | 
-<img width="128" height="98" alt="image" src="https://github.com/user-attachments/assets/d2a215ea-09fa-4de4-a0e4-bdc7437d482a" />
- |
-
-| Grid/Squares (Availability) | Manage personal account details, earnings (for tutors), and settings. | 
-<img width="128" height="98" alt="image" src="https://github.com/user-attachments/assets/d2a215ea-09fa-4de4-a0e4-bdc7437d482a" />
- |
+| User Silhouette (Profile)| Manage personal account details, earnings (for tutors), and settings. | <img width="128" height="98" alt="image" src="https://github.com/user-attachments/assets/d2a215ea-09fa-4de4-a0e4-bdc7437d482a" />|
 
 
+| Grid/Squares (Availability)| Specifically for tutors to manage their open time slots. | <img width="145" height="92" alt="image" src="https://github.com/user-attachments/assets/e0464359-62d9-4840-8c14-72b227136e6a" />|
+
+| Chevron Left (<)| The standard "Back" button to return to the previous screen. | <img width="145" height="92" alt="image" src="https://github.com/user-attachments/assets/e0464359-62d9-4840-8c14-72b227136e6a" />|
+
+
+| Bell | Notifications for new messages, booking, confirmations, or reminders. | <img width="110" height="97" alt="image" src="https://github.com/user-attachments/assets/55b7e4cf-91ac-4784-a356-355cc3c7b902" />|
+
+| Heart (Outline/Filled) | Located on the tutor profile page to "Favorite" or save a specific tutor for later. | <img width="126" height="100" alt="image" src="https://github.com/user-attachments/assets/ed0a533e-89d8-43bc-8789-9968a2752ad1" />|
+
+| Video Camera | Found in the chat header to initiate a virtual/video tutoring session. |<img width="110" height="103" alt="image" src="https://github.com/user-attachments/assets/fe9cde30-1bca-4dd2-822f-f0fce68f5ab4" />|
+
+| Video Camera | Found in the chat header to initiate a virtual/video tutoring session. |<img width="110" height="103" alt="image" src="https://github.com/user-attachments/assets/fe9cde30-1bca-4dd2-822f-f0fce68f5ab4" />|
+
+| Three Dots (Vertical/Horizontal) | "More options" menu for additional settings or reporting. |<img width="148" height="122" alt="image" src="https://github.com/user-attachments/assets/7f790ad8-59c0-4a17-bd7c-5465cf496099" />|
+
+| Clock | Indicates time-related information, such as session duration or "Recent" history. |<img width="179" height="186" alt="image" src="https://github.com/user-attachments/assets/53f9c8ab-5546-43f4-bad0-799d5cf55a3b" />|
 
 
 
 
 
 
-<div align="center">
-<img width="117" height="94" alt="image" src="https://github.com/user-attachments/assets/5891866a-6116-498f-a150-50592d22a085" />
-</div>
-
-
-Calendar: View upcoming, pending, or past tutoring appointments.
-
-<div align="center">
-<img width="130" height="88" alt="image" src="https://github.com/user-attachments/assets/19c5bf3e-2ec6-4632-ba16-6b7238c5402f" />
-</div>
-
-  
-Message Bubble: Access direct chats between students and tutors.
-
-<div align="center">
-<img width="128" height="98" alt="image" src="https://github.com/user-attachments/assets/d2a215ea-09fa-4de4-a0e4-bdc7437d482a" />
-</div>
-
-User Silhouette (Profile): Manage personal account details, earnings (for tutors), and settings.
-
-
-<div align="center">
-<img width="145" height="92" alt="image" src="https://github.com/user-attachments/assets/e0464359-62d9-4840-8c14-72b227136e6a" />
-</div>
-
-Grid/Squares (Availability): Specifically for tutors to manage their open time slots.
-
-2. Header & Action Icons
-Top-level icons that handle secondary actions or provide quick status updates:
-<div align="center">
-<img width="67" height="77" alt="image" src="https://github.com/user-attachments/assets/3ae89b28-232f-4ab2-8ac4-f83b54fc386c" />
-</div>
- 
-Chevron Left (<): The standard "Back" button to return to the previous screen.
-
-<div align="center">
-<img width="110" height="97" alt="image" src="https://github.com/user-attachments/assets/55b7e4cf-91ac-4784-a356-355cc3c7b902" />
-</div>
- 
-Bell: Notifications for new messages, booking, confirmations, or reminders.
-
-<div align="center">
-<img width="126" height="100" alt="image" src="https://github.com/user-attachments/assets/ed0a533e-89d8-43bc-8789-9968a2752ad1" />
-</div>
- 
-Heart (Outline/Filled): Located on the tutor profile page to "Favorite" or save a specific tutor for later.
-
-<div align="center">
-<img width="110" height="103" alt="image" src="https://github.com/user-attachments/assets/fe9cde30-1bca-4dd2-822f-f0fce68f5ab4" />
-</div>
- 
-Video Camera: Found in the chat header to initiate a virtual/video tutoring session.
-
-<div align="center">
-<img width="148" height="122" alt="image" src="https://github.com/user-attachments/assets/7f790ad8-59c0-4a17-bd7c-5465cf496099" />
-</div>
- 
-Three Dots (Vertical/Horizontal): "More options" menu for additional settings or reporting.
-
-3. Functional & Information Icons
-
-Icons used within forms and lists to categorize data:
-
-<div align="center">
-<img width="179" height="186" alt="image" src="https://github.com/user-attachments/assets/53f9c8ab-5546-43f4-bad0-799d5cf55a3b" />
-</div>
- 
-Clock: Indicates time-related information, such as session duration or "Recent" history.
 
 <div align="center">
 <img width="114" height="113" alt="image" src="https://github.com/user-attachments/assets/27ca0a19-0b57-45a7-a3f7-482c7612aad1" />
