@@ -217,6 +217,8 @@ Below are some examples of views developed in this case focused on the session h
 
 ![Tutor session history](https://github.com/user-attachments/assets/e80aa50e-6bb6-41df-80ad-4d5440b95c53)
 
+In this case, the views allow users to observe the upcoming sessions and the history of sessions completed by a student. The second view, which corresponds to the tutor, presents the tutor with the upcoming sessions they will conduct along with a brief description of each one.
+
 Below is the link to view the prototype designed for our project: https://www.figma.com/design/LKVOAXgbw6h20Icsxfpng8/Tutoring-App?node-id=0-1&t=jLz2gzvKgy1Oqy8t-0
 
 To visualize the flows implemented in the prototype and evaluate the user experience, it is necessary to click the Play button located in the top-right corner. Two flows are available: the first focuses on the student experience, and the second focuses on the tutor experience.
