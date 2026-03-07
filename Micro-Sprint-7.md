@@ -89,8 +89,10 @@ We chose this font because it's the standard font for android , what we get with
 * **Primary Body Text:** Roboto Regular (400). This is the most readable weight for long paragraphs.
 * **Secondary Text and Metadata: Roboto Light (300). This establishes hierarchy by fading less important information slightly into the background.
 
+<p align="center">
 <img width="223" height="650" alt="Screenshot 2026-03-05 at 15 18 58" src="https://github.com/user-attachments/assets/99fdac06-ce06-46ea-96ba-39832e645d05" /> <img width="224" height="514" alt="Screenshot 2026-03-05 at 15 18 52" src="https://github.com/user-attachments/assets/19d3080f-d2b2-47b6-88c3-ec399d3b2542" /> 
 
+</p>
 ## 3.3 Icons
 
 1.	Primary Bottom Navigation
@@ -230,9 +232,10 @@ Pencil: The universal sign for "Edit Profile" or "Edit Meeting."
 
 Throughout the mock-up, several images can be observed, all serving the same purpose. The following views illustrate this:
 
-|  |  |
-|---|---|
-|<img width="224" height="668" alt="Screenshot 2026-03-05 at 15 18 45" src="https://github.com/user-attachments/assets/9ec20d4e-b4f9-4e21-9c2d-8752302b5177" /> |<img width="227" height="547" alt="Screenshot 2026-03-05 at 15 18 35" src="https://github.com/user-attachments/assets/a7d90b47-6f61-42f8-8cb0-e28070f73205" />|
+
+<p align="center">
+|<img width="224" height="668" alt="Screenshot 2026-03-05 at 15 18 45" src="https://github.com/user-attachments/assets/9ec20d4e-b4f9-4e21-9c2d-8752302b5177" /> <img width="227" height="547" alt="Screenshot 2026-03-05 at 15 18 35" src="https://github.com/user-attachments/assets/a7d90b47-6f61-42f8-8cb0-e28070f73205" />
+</p>
 
 As can be observed, the images shown are profile pictures of the different tutors and students.
 
