@@ -213,9 +213,9 @@ Finally, back navigation and clear visual hierarchy help users easily return to 
 
 | team member | views |
 | :---| :---: |
-| Miguel | Find new tutors or subjects. |
-| Enrique | Find new tutors or subjects. |
-| Juan Esteban | Find new tutors or subjects. |
-| Jessica | Find new tutors or subjects. |
-|Juan David | Find new tutors or subjects. |
-| Daniel | Find new tutors or subjects. |
+| Miguel | (student)-signup , (student)-homepage |
+| Enrique | (student)-tutor-profile , (student)-profile |
+| Juan Esteban |(student) book-sessions ,(student) y-sessions |
+| Jessica | (student) Checkout y (student) search |
+|Juan David | (Tutor) application screen , (tutor) home-focused next session |
+| Daniel |(Tutor) schedule availability views (Tutor) My sessions |
