@@ -25,7 +25,7 @@ On the other hand, the smart features that solve Type 4 BQs are useful for under
 For example, the question “Which tutoring topic generated the most revenue in the last week?” allows the platform to analyze tutoring demand, session frequency, and earnings. This information can then be used to guide platform decisions such as advertising specific subjects, encouraging tutors to offer sessions in high-demand topics, or highlighting those areas to students searching for help.
 
 <p align="center">
-<img width="262" height="738" alt="image" src="https://github.com/user-attachments/assets/b779e383-0fd5-4d62-9a62-5e1bc8a28fab" />
+<img width="262" height="auto" alt="image" src="https://github.com/user-attachments/assets/b779e383-0fd5-4d62-9a62-5e1bc8a28fab" />
 </p>
 
 This screenshot shows an example of this smart recommendation feature, where the system highlights the student's ideal tutor based on relevant data.
@@ -221,11 +221,10 @@ The tutor experience follows a similar structure but focuses on helping tutors m
 Below are some examples of views developed in this case focused on the session history for student and tutor.
 
 <div align="center"> 
-![Student session history](https://github.com/user-attachments/assets/67a1824f-61c5-4c5a-9484-a3597f3dfb0f)
-</div>
 
-<div align="center"> 
-![Tutor session history](https://github.com/user-attachments/assets/e80aa50e-6bb6-41df-80ad-4d5440b95c53)
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/67a1824f-61c5-4c5a-9484-a3597f3dfb0f" />
+<img width="25%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e80aa50e-6bb6-41df-80ad-4d5440b95c53" />
+
 </div>
 
 In this case, the views allow users to observe the upcoming sessions and the history of sessions completed by a student. The second view, which corresponds to the tutor, presents the tutor with the upcoming sessions they will conduct along with a brief description of each one.
