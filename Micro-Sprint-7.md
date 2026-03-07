@@ -94,7 +94,9 @@ We chose this font because it's the standard font for android , what we get with
 
 
 </p>
-## 3.3 Icons
+
+
+##  3.3 Icons
 
 | name | functionality | icon image |
 | :--- | :--- | :---: |
