@@ -113,6 +113,10 @@ We chose this font because it's the standard font for android , what we get with
 | Clock | Indicates time-related information, such as session duration or "Recent" history. |<img width="179" height="186" alt="image" src="https://github.com/user-attachments/assets/53f9c8ab-5546-43f4-bad0-799d5cf55a3b" />|
 | Wallet  | Represents "Total Earnings" for tutors or "Payment Methods" for students. |<img width="114" height="113" alt="image" src="https://github.com/user-attachments/assets/4b39f570-a091-4282-b83d-50569f85426c" />|
 | Star  | Represents user ratings and reviews. |<img width="174" height="94" alt="image" src="https://github.com/user-attachments/assets/2b9a003c-8605-4a3e-b73f-1385a5deac52" />|
+| Location Pin  | Used to toggle between "Virtual" or "In-Person" session locations. |<img width="94" height="110" alt="image" src="https://github.com/user-attachments/assets/530ab62c-6842-496f-9800-6bf7acefeed7" />|
+| Paperclip/Upload Arrow:   | Found in the tutor application to indicate where to upload transcripts or documents. |<img width="108" height="113" alt="image" src="https://github.com/user-attachments/assets/002291b5-1531-411e-900a-6de69dd6443c" />|
+
+
 
 
 
