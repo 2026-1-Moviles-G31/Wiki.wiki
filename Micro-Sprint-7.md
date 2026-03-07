@@ -95,9 +95,11 @@ We chose this font because it's the standard font for android , what we get with
 </p>
 ## 3.3 Icons
 
-| Tables   |      Are      |  Cool |
+| name | functionality |  icon image |
 |----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
+| Magnifying Glass (Explore/Search) | Find new tutors or subjects. | <div align="center">
+  <img width="102" height="106" src="https://github.com/user-attachments/assets/f8b44aaa-a57c-4da5-acd0-88d15694d5ff">
+</div> |
 | col 2 is |    centered   |   $12 |
 | col 3 is | right-aligned |    $1 |
 
