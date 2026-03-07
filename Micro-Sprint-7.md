@@ -213,7 +213,7 @@ Finally, back navigation and clear visual hierarchy help users easily return to 
 
 | team member | views |
 | :---| :---: |
-| Miguel | (student)-signup , (student)-homepage |
+| Miguel | (student)-signup , (student)-homepage , (Tutor) - profile management view |
 | Enrique | (student)-tutor-profile , (student)-profile |
 | Juan Esteban |(student) book-sessions ,(student) y-sessions |
 | Jessica | (student) Checkout y (student) search |
