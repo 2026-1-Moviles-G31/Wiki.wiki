@@ -109,9 +109,12 @@ We chose this font because it's the standard font for android , what we get with
 | Bell | Notifications for new messages, booking, confirmations, or reminders. | <img width="110" height="97" alt="image" src="https://github.com/user-attachments/assets/55b7e4cf-91ac-4784-a356-355cc3c7b902" />|
 | Heart (Outline/Filled) | Located on the tutor profile page to "Favorite" or save a specific tutor for later. | <img width="126" height="100" alt="image" src="https://github.com/user-attachments/assets/ed0a533e-89d8-43bc-8789-9968a2752ad1" />|
 | Video Camera | Found in the chat header to initiate a virtual/video tutoring session. |<img width="110" height="103" alt="image" src="https://github.com/user-attachments/assets/fe9cde30-1bca-4dd2-822f-f0fce68f5ab4" />|
-| Video Camera | Found in the chat header to initiate a virtual/video tutoring session. |<img width="110" height="103" alt="image" src="https://github.com/user-attachments/assets/fe9cde30-1bca-4dd2-822f-f0fce68f5ab4" />|
 | Three Dots (Vertical/Horizontal) | "More options" menu for additional settings or reporting. |<img width="148" height="122" alt="image" src="https://github.com/user-attachments/assets/7f790ad8-59c0-4a17-bd7c-5465cf496099" />|
 | Clock | Indicates time-related information, such as session duration or "Recent" history. |<img width="179" height="186" alt="image" src="https://github.com/user-attachments/assets/53f9c8ab-5546-43f4-bad0-799d5cf55a3b" />|
+| Wallet  | Represents "Total Earnings" for tutors or "Payment Methods" for students. |<img width="114" height="113" alt="image" src="https://github.com/user-attachments/assets/4b39f570-a091-4282-b83d-50569f85426c" />|
+| Star  | Represents user ratings and reviews. |<img width="174" height="94" alt="image" src="https://github.com/user-attachments/assets/2b9a003c-8605-4a3e-b73f-1385a5deac52" />|
+
+
 
 
 
