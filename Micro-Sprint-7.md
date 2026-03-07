@@ -135,64 +135,6 @@ We chose this font because it's the standard font for android , what we get with
 | Green Checkmark Badge  | Located on tutor profile pictures to indicate a tutor status. |<img width="308" height="89" alt="image" src="https://github.com/user-attachments/assets/ecbfe7c1-e5e5-4ce2-80df-577ca931e8b4" />|
 | Pencil  | The universal sign for "Edit Profile" or "Edit Meeting." |<img width="73" height="78" alt="image" src="https://github.com/user-attachments/assets/010bae9f-d704-48df-991e-9038355aa29d" />|
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div align="center">
-<img width="114" height="113" alt="image" src="https://github.com/user-attachments/assets/27ca0a19-0b57-45a7-a3f7-482c7612aad1" />
-</div>
-  
-Wallet / Dollar Sign: Represents "Total Earnings" for tutors or "Payment Methods" for students.
-
-<div align="center">
-<img width="174" height="94" alt="image" src="https://github.com/user-attachments/assets/664b74c9-ab08-4231-ad10-d1ea0e8b125a" />
-</div>
- 
-Star: Represents user ratings and reviews.
-
-<div align="center">
-<img width="94" height="110" alt="image" src="https://github.com/user-attachments/assets/5aaf9bfe-0a15-4a1e-a03a-8686a167ead9" />
-</div>
- 
-Location Pin: Used to toggle between "Virtual" or "In-Person" session locations.
-
-<div align="center">
-<img width="108" height="113" alt="image" src="https://github.com/user-attachments/assets/bbbaa746-948c-4157-aba5-dc9fa7a4772e" />
-</div>
-  
-Paperclip/Upload Arrow: Found in the tutor application to indicate where to upload transcripts or documents.
- 
-Toggle Switches: Used in "Schedule Availability" to turn specific time slots on or off.
- 
-Plus (+): Used to add a new time slot or a new payment method.
-
-Help:
-
- 
-Upload: This is a drag-and-drop or clickable zone used for submitting documents, such as transcripts or identification.
- 
-Log-out: Used to securely exit the current user session and return to the login screen.
- 
-Tutor degree: Represents academic qualifications, university affiliations, or the "Expertise" section of a tutor's profile.
- 
-Statistics: Used to display financial data, such as total earnings for a tutor or payment methods for a student.
- 
-Review Management: Leads to the section where users can view feedback, manage reviews they have received, or write new reviews for others.
-
 4. Special Status Indicators
 These are often smaller icons layered over other elements:
  
