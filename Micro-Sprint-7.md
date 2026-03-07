@@ -98,19 +98,15 @@ We chose this font because it's the standard font for android , what we get with
 | name | functionality | icon image |
 | :--- | :--- | :---: |
 | Magnifying Glass (Explore/Search) | Find new tutors or subjects. | <img width="102" height="106" src="https://github.com/user-attachments/assets/f8b44aaa-a57c-4da5-acd0-88d15694d5ff"> |
-| col 2 is | centered | $12 |
+| Calendar | View upcoming, pending, or past tutoring appointments. | <div align="center">
+<img width="117" height="94" alt="image" src="https://github.com/user-attachments/assets/5891866a-6116-498f-a150-50592d22a085" />
+</div> |
 
 
-1.	Primary Bottom Navigation
 
-These icons appear at the bottom of almost every screen to help the user switch between core sections of the app:
 
-<div align="center">
-  <img width="102" height="106" src="https://github.com/user-attachments/assets/f8b44aaa-a57c-4da5-acd0-88d15694d5ff">
-</div>
 
- 
-Magnifying Glass (Explore/Search): Find new tutors or subjects.
+
 
 <div align="center">
 <img width="117" height="94" alt="image" src="https://github.com/user-attachments/assets/5891866a-6116-498f-a150-50592d22a085" />
