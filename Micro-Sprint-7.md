@@ -8,20 +8,43 @@ For university students who get stuck on complex coursework and can't find timel
 
 # 2. Smart and CAS features to generate value
 
-
 That last paragraph was the value proposition for our solution. However, we can complement it with the value that the smart features and CAS features provide to the app.
 
-The smart features that aim to answer Type 2 BQs are helpful for generating value, since these features improve the UX and the quality of our product for our customers. Therefore, we can expect that, with a better product, more people will use our app and actively spend money on it. For example, with the business question "Which is my ideal tutor based on my tutoring records?" we can make it easier for students to schedule a tutoring session and therefore make it easier to receive the tutoring fee.
+The smart features that aim to answer Type 2 Business Questions (BQs) are helpful for generating value, since these features improve the user experience (UX) and the quality of our product for our customers. Therefore, we can expect that, with a better product, more people will use our app and actively spend money on it.
 
-On the other hand, the smart features that solve Type 4 BQs are useful for understanding how we are generating revenue and for making changes that increase it. For example, the question "Which tutoring topic generated the most revenue in the last week?" is useful for us since, later down the road, we can use advertisement to promote that more tutors of this topic join our app and increase the total number of tutoring sessions per week.
+For example, with the business question “Which is my ideal tutor based on my tutoring records?”, the system can analyze previous tutoring sessions, subjects studied, and tutor ratings to recommend the most suitable tutor for the student. By reducing the effort required to search for a tutor, the application makes it easier for students to schedule a tutoring session and therefore facilitates the payment of the tutoring fee.
 
-Taken together, both types of smart features create a compounding value loop: better matching and scheduling experiences attract and retain more users, while revenue and behavioral analytics allow the platform to continuously refine its offering and direct supply where demand is highest. This is particularly powerful in the university context, where academic demand is highly predictable and cyclical — tied to course schedules, exam periods, and enrollment patterns — meaning that data-driven decisions can be made with a high degree of reliability. Rather than relying on generic, static tools, the platform becomes a continuously improving, self-optimizing ecosystem that grows smarter the more it is used, which is a core competitive advantage over alternatives like forums, YouTube, or office hours. Therefore, many smart features help us to generate value.
+<img width="265" height="655" alt="image" src="https://github.com/user-attachments/assets/b4e081b8-cede-44c9-bf33-aacfcb782cf3" />
 
-On the other hand, Context Aware Systems (CAS) features generate value by allowing the platform to adapt its behavior according to the user's context. Instead of offering the same experience to everyone, the application can provide more relevant recommendations based on factors such as time, location, availability, and academic needs.
+Smart feature that recommends an ideal tutor to the student based on previous tutoring activity and subject preferences.
 
-For example, the system can suggest tutors who are currently available, near the student’s campus, or specialized in subjects the student is studying. This contextual awareness reduces the effort required to find help and increases the likelihood that students will successfully book tutoring sessions.
+On the other hand, the smart features that solve Type 4 BQs are useful for understanding how the platform generates revenue and for making strategic decisions that increase it.
 
-Additionally, CAS features enable the platform to provide contextual notifications, such as reminders for upcoming sessions or tutor suggestions during exam periods. By making the experience more personalized and timely, CAS improves usability, increases user engagement, and ultimately leads to more tutoring sessions being scheduled.
+For example, the question “Which tutoring topic generated the most revenue in the last week?” allows the platform to analyze tutoring demand, session frequency, and earnings. This information can then be used to guide platform decisions such as advertising specific subjects, encouraging tutors to offer sessions in high-demand topics, or highlighting those areas to students searching for help.
+
+<img width="262" height="738" alt="image" src="https://github.com/user-attachments/assets/b779e383-0fd5-4d62-9a62-5e1bc8a28fab" />
+
+This screenshot shows an example of this smart recommendation feature, where the system highlights the student's ideal tutor based on relevant data.
+
+Taken together, both types of smart features create a compounding value loop: better matching and scheduling experiences attract and retain more users, while revenue and behavioral analytics allow the platform to continuously refine its offering and direct supply where demand is highest.
+
+This is particularly powerful in the university context, where academic demand is highly predictable and cyclical — tied to course schedules, exam periods, and enrollment patterns. Because of this, data-driven decisions can be made with a relatively high degree of reliability.
+
+Rather than relying on generic, static tools, the platform becomes a continuously improving and self-optimizing ecosystem that grows smarter the more it is used. This represents a strong competitive advantage compared to alternatives such as discussion forums, YouTube videos, or traditional office hours.
+
+Context Aware System (CAS) features
+
+On the other hand, Context Aware Systems (CAS) features generate value by allowing the platform to adapt its behavior according to the user's context. Instead of offering the same experience to everyone, the application can provide more relevant recommendations based on factors such as time, availability, location, and academic needs.
+
+For example, the system can suggest tutoring opportunities during high-demand periods, highlight tutoring slots where demand is high, and allow tutors to easily configure their availability schedule.
+
+<img width="263" height="764" alt="image" src="https://github.com/user-attachments/assets/bb50d06a-a660-41ae-a1c1-ee6365712d20" />
+
+This screenshot shows how the system identifies high-demand time slots and encourages tutors to add availability during those periods, which increases the likelihood that students will find help exactly when they need it.
+
+Additionally, CAS features enable the platform to provide contextual notifications, such as reminders for upcoming sessions or suggestions to open tutoring slots during peak academic demand (for example, before exams).
+
+By making the experience more personalized, adaptive, and timely, CAS improves usability, increases user engagement, and ultimately leads to more tutoring sessions being scheduled, which directly contributes to the platform's revenue generation.
 
 # 3. UI/UX aspects
 
@@ -221,5 +244,20 @@ The application follows common mobile navigation patterns to ensure a simple and
 Within each section, the app uses hierarchical navigation. For example, a student can move from the tutor list to a tutor profile and then to the booking screen. This structure allows users to progressively access more detailed information without overwhelming them.
 
 The interface also incorporates contextual actions, such as the “Book Session” button in tutor profiles or the “Start Session” button in upcoming sessions. These actions guide users toward the main goal of the platform: scheduling and attending tutoring sessions.
+
+The Profile section is an example of how hierarchical navigation and contextual actions are combined. From this screen, users can access several sub-sections such as account information, payment methods, notification settings, and help options. Each option leads to a more specific configuration page, allowing users to manage their personal information and preferences without cluttering the main interface.
+
+<div align="center"> <img width="380" height="833" alt="image" src="https://github.com/user-attachments/assets/9ba98df4-1a00-47d3-b4f8-6b2234abdb3a" />
+ </div>
+
+Example of the student profile screen, where the bottom navigation bar provides access to the main sections of the platform while the list items enable hierarchical navigation to account-related settings.
+
+Similarly, tutors have their own profile management screen, which allows them to manage their tutoring activity, including editing their profile, reviewing statistics, managing reviews, and adjusting payment settings. This screen illustrates how navigation elements are adapted depending on the user role while maintaining the same structural pattern.
+
+<div align="center"> 
+<img width="265" height="752" alt="image" src="https://github.com/user-attachments/assets/690c91dd-a3f1-4731-94ca-4032f5bcc6ab" />
+ </div>
+
+Example of the tutor profile management screen, where hierarchical navigation allows tutors to access different management tools such as statistics, reviews, and profile settings.
 
 Finally, back navigation and clear visual hierarchy help users easily return to previous screens and understand where they are in the application. Together, these patterns create a predictable and efficient navigation flow that supports the core functionality of the tutoring platform.
