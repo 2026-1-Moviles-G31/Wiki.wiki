@@ -245,8 +245,6 @@ This decision was made because:
 1. It humanizes the app experience by letting users see real people offering and using the service. 
 2. It builds trust by showing students that tutors are real people, which helps them feel more comfortable paying for the service.
 3. It helps users recognize each other faster. For example, students can identify tutors from previous sessions, or from their favorite tutors list; and tutors can recognize students and recall where they left off in the last session.
-4. Because it humanizes the experience, it encourages users to message each other before the sessions when they need to coordinate.
-5. In the chat screen, profile images help differentiate who is sending each message.
 
 ## 3.5 Navigational patterns
 
