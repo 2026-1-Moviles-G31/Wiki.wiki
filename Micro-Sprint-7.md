@@ -132,6 +132,9 @@ We chose this font because it's the standard font for android , what we get with
 | Tutor degree   | Represents academic qualifications, university affiliations, or the "Expertise" section of a tutor's profile. |<img width="143" height="144" alt="image" src="https://github.com/user-attachments/assets/74efaf3d-370a-4098-b934-4232e60f42e5" />|
 | Statistics   | Used to display financial data, such as total earnings for a tutor or payment methods for a student. |<img width="150" height="141" alt="image" src="https://github.com/user-attachments/assets/bee1e923-4f56-42db-bc3c-e65f8f11cc95" />|
 | Review Management   | Leads to the section where users can view feedback, manage reviews they have received, or write new reviews for others. |<img width="136" height="140" alt="image" src="https://github.com/user-attachments/assets/732baca7-b644-45fd-870e-334a3f1b9a21" />|
+| Green Checkmark Badge  | Located on tutor profile pictures to indicate a tutor status. |<img width="308" height="89" alt="image" src="https://github.com/user-attachments/assets/ecbfe7c1-e5e5-4ce2-80df-577ca931e8b4" />|
+| Pencil  | The universal sign for "Edit Profile" or "Edit Meeting." |<img width="73" height="78" alt="image" src="https://github.com/user-attachments/assets/010bae9f-d704-48df-991e-9038355aa29d" />|
+
 
 
 
