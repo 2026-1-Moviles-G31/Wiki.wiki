@@ -95,6 +95,13 @@ We chose this font because it's the standard font for android , what we get with
 </p>
 ## 3.3 Icons
 
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+
+
 1.	Primary Bottom Navigation
 
 These icons appear at the bottom of almost every screen to help the user switch between core sections of the app:
