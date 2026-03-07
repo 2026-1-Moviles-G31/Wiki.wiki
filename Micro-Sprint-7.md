@@ -135,17 +135,6 @@ We chose this font because it's the standard font for android , what we get with
 | Green Checkmark Badge  | Located on tutor profile pictures to indicate a tutor status. |<img width="308" height="89" alt="image" src="https://github.com/user-attachments/assets/ecbfe7c1-e5e5-4ce2-80df-577ca931e8b4" />|
 | Pencil  | The universal sign for "Edit Profile" or "Edit Meeting." |<img width="73" height="78" alt="image" src="https://github.com/user-attachments/assets/010bae9f-d704-48df-991e-9038355aa29d" />|
 
-4. Special Status Indicators
-These are often smaller icons layered over other elements:
- 
-Green Checkmark Badge: Located on tutor profile pictures to indicate a tututor status.
-
-Trash Can: Usually found next to scheduled slots to delete or cancel an entry.
-
-Pencil: The universal sign for "Edit Profile" or "Edit Meeting."
-
-
-
 
 ## 3.4 Images and Ilustrations
 
