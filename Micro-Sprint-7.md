@@ -219,6 +219,7 @@ Below are some examples of views developed in this case focused on the session h
 
 Below is the link to view the prototype designed for our project: https://www.figma.com/design/LKVOAXgbw6h20Icsxfpng8/Tutoring-App?node-id=0-1&t=jLz2gzvKgy1Oqy8t-0
 
+To visualize the flows implemented in the prototype and evaluate the user experience, it is necessary to click the Play button located in the top-right corner. Two flows are available: the first focuses on the student experience, and the second focuses on the tutor experience.
 
 ## 3.6 Navigational patterns
 
