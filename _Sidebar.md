@@ -19,7 +19,7 @@
 9. [Quality Scenarios](Sprint-1#9-quality-scenarios)
 
 
-<details open>
+<details close>
 <summary> <strong> Micro Sprint 2 </strong> </summary> <br>
 
 1. [Problems selected](Micro-Sprint-2#problems-selected)
@@ -32,7 +32,7 @@
 
 
 
-<details open>
+<details close>
 <summary> <strong> Micro Sprint 3 </strong> </summary> <br>
 
 1. [Brainstorming](Micro-Sprint-3#1-brainstorming)<br>
@@ -43,7 +43,7 @@
 
 </details>
 
-<details open>
+<details close>
 <summary> <strong> Micro Sprint 4 </strong> </summary> <br>
 
 1. [Descriptions](https://github.com/2026-1-Moviles-G31/G31-MobileDevelopment/wiki/Micro-Sprint-4#1-descriptions-of-the-problem-and-the-proposed-solution)
