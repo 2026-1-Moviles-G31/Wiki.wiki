@@ -61,6 +61,8 @@
 
 <details open>
 <summary> <strong> Sprint 2 </strong> </summary> <br>
+* [Work Distribution - Sprint 2]()
+* [Sprint 2 deliverable](Sprint-2)
 
 <details open>
 <summary> <strong> Micro Sprint 7 </strong> </summary> <br>
