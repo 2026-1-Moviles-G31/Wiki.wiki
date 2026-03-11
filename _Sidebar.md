@@ -4,9 +4,8 @@
 <details open>
 <summary> <strong> Sprint 1 </strong> </summary> <br>
 
-
-* [Work Distribution - Sprint 1](Work-Distribution-%E2%80%90-Sprint-1)
 * [Sprint 1 deliverable](Sprint-1)
+* [Work Distribution - Sprint 1](Work-Distribution-%E2%80%90-Sprint-1)
 
 1. [Problem and solution descriptions, revenue model and value proposal](Sprint-1#1-problem-and-solution-descriptions-revenue-model-and-value-proposal)
 2. [PAS list](Sprint-1#2-pas-list)
@@ -62,8 +61,9 @@
 <details open>
 <summary> <strong> Sprint 2 </strong> </summary> <br>
 
-* [Work Distribution - Sprint 2]()
 * [Sprint 2 deliverable](Sprint-2)
+* [Work Distribution - Sprint 2]()
+
 
 <details open>
 <summary> <strong> Micro Sprint 7 </strong> </summary> <br>
