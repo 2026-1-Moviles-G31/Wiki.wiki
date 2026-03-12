@@ -16,7 +16,7 @@
 # 4. List of implemented features (IF)
 
 | # |                            Feature                            | Member       | Programming Language |
-|:-:|:-------------------------------------------------------------:|--------------|----------------------|
+|:-:|:--------------------------------------------------------------|--------------|----------------------|
 | 1 | Navigation Bar, allowing the user (student) to navigate different pages | Miguel Reina | Flutter / Dart       |
 | 2 |                                                               |              |                      |
 | 3 |                                                               |              |                      |
