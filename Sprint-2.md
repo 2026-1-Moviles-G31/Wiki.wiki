@@ -18,7 +18,7 @@
 | # |                            Feature                            | Member       | Programming Language |
 |:-:|:--------------------------------------------------------------|--------------|----------------------|
 | 1 | Navigation Bar, allowing the user (student) to navigate different pages | Miguel Reina | Flutter / Dart       |
-| 2 |                                                               |              |                      |
+| 2 |    Sign up and Log in                                                           |       Juan Esteban López       | Kotlin                     |
 | 3 |                                                               |              |                      |
 | 4 |                                                               |              |                      |
 | 5 |                                                               |              |                      |
