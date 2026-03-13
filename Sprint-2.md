@@ -40,7 +40,7 @@
 | # |                 Feature                | Member       | Programming Language |
 |:-:|:--------------------------------------:|--------------|----------------------|
 | 1 | Navigation Bar + main page  | Miguel Reina | Flutter / Dart       |
-| 2 |                                        |              |                      |
+| 2 |  Sign up & Log in                                      | Juan Esteban López  |  Kotlin                    |
 | 3 |                                        |              |                      |
 | 4 |                                        |              |                      |
 | 5 |                                        |              |                      |
