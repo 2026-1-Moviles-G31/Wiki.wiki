@@ -18,8 +18,8 @@
 | # |                            Feature                            | Member       | Programming Language |
 |:-:|:--------------------------------------------------------------|--------------|----------------------|
 | 1 | Navigation Bar, allowing the user (student) to navigate different pages | Miguel Reina | Flutter / Dart       |
-| 2 |    Sign up and Log in                                                           |       Juan Esteban López       | Kotlin                     |
-| 3 |                                                               |              |                      |
+| 2 |    Authentication via Sign up and Login                      |Juan Esteban López|      Kotlin       |
+| 3 |Student's home screen, allowing the user (Student) to see different Tutors to choose from|Juan Esteban López|Kotlin|
 | 4 |                                                               |              |                      |
 | 5 |                                                               |              |                      |
 | 6 |                                                               |              |                      |
@@ -40,8 +40,8 @@
 | # |                 Feature                | Member       | Programming Language |
 |:-:|:--------------------------------------:|--------------|----------------------|
 | 1 | Navigation Bar + main page  | Miguel Reina | Flutter / Dart       |
-| 2 |  Sign up & Log in                                      | Juan Esteban López  |  Kotlin                    |
-| 3 |                                        |              |                      |
+| 2 |  Sign up & Login                       |Juan Esteban López|  Kotlin          |
+| 3 |      Student's Home Screen             |Juan Esteban López|     Kotlin       |
 | 4 |                                        |              |                      |
 | 5 |                                        |              |                      |
 | 6 |                                        |              |                      |
