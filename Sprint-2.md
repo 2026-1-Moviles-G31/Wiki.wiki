@@ -41,7 +41,7 @@
 |:-:|:--------------------------------------:|--------------|----------------------|
 | 1 | Navigation Bar + main page  | Miguel Reina | Flutter / Dart       |
 | 2 |  Sign up & Login                       |Juan Esteban López|  Kotlin          |
-| 3 |      Student's Home Screen             |Juan Esteban López|     Kotlin       |
+| 3 |      Student's Home Screen + navigation bar|Juan Esteban López|     Kotlin       |
 | 4 |                                        |              |                      |
 | 5 |                                        |              |                      |
 | 6 |                                        |              |                      |
