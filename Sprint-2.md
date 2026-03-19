@@ -42,9 +42,9 @@
 | 1 | Navigation Bar + main page  | Miguel Reina | Flutter / Dart       |
 | 2 |  Sign up & Login                       |Juan Esteban López|  Kotlin          |
 | 3 |      Student's Home Screen + navigation bar|Juan Esteban López|     Kotlin       |
-| 4 |                                        |              |                      |
-| 5 |                                        |              |                      |
-| 6 |                                        |              |                      |
+| 4 |             Sign up & Login                   |      Jessica Garay        |       Flutter             |
+| 5 |                   Profile view                     |       Jessica Garay       |      Flutter                |
+| 6 |                        Tutor's Home Screen               |     Jessica Garay         |         Flutter             |
 
 
 
