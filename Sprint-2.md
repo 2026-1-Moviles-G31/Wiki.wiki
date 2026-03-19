@@ -20,7 +20,7 @@
 | 1 | Navigation Bar, allowing the user (student) to navigate different pages | Miguel Reina | Flutter / Dart       |
 | 2 |    Authentication via Sign up and Login                      |Juan Esteban López|      Kotlin       |
 | 3 |Student's home screen, allowing the user (Student) to see different Tutors to choose from|Juan Esteban López|Kotlin|
-| 4 |                                                               |              |                      |
+| 4 |  Listing all of the tutors in the home page                   |        Jessica Garay      |          Flutter            |
 | 5 |                                                               |              |                      |
 | 6 |                                                               |              |                      |
 
