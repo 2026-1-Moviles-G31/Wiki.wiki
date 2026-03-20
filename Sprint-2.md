@@ -13,7 +13,87 @@
 
 # 3. Architectural Design (AD)
 
-## Kotlin
+## Kotlin diagram
+
+This document outlines the end-to-end system architecture and data flow for the Tutoring Application. The system is built using a modern Android Clean Architecture approach, heavily utilizing the Model-View-ViewModel (MVVM) pattern and reactive data streams.
+
+### High-Level Architecture:
+
+```mermaid
+---
+config:
+  layout: dagre
+---
+graph LR
+    subgraph Clients_Layer [1. Clients / UI Layer]
+        UI_Home[HomeScreen]
+        UI_Auth[LoginScreen / SignUpScreen]
+    end
+    
+    subgraph Services_Layer [2. App Services & Adapters]
+        VM_Home["HomeViewModel <br/>(Adapter/Controller)"]
+        VM_Auth["AuthViewModel <br/>(Adapter/Controller)"]
+        
+        Rules["Business Rules <br/>(e.g., Ideal Tutor Filter)"]
+        Entities((Domain Entities <br/>Student, Tutor, Session))
+    end
+    
+    subgraph Repository_Layer [3. Repository Layer]
+        Repo[HomeRepository / AuthRepository]
+        Mapper["Mappers <br/>(Adapter Pattern)"]
+        DTO["Standardized DTOs <br/>(TutorDto, UserDto)"]
+    end
+    
+    subgraph DAO_Layer [4. DAO / Abstract Factory]
+        SDK_Firestore["Firebase Firestore SDK <br/>(NoSQL DAO)"]
+        SDK_Auth["Firebase Auth SDK <br/>(Auth DAO)"]
+    end
+    
+    subgraph DB_Layer [5. Database]
+        DB["Firebase Cloud <br/>(DB Servers)"]
+    end
+    
+    UI_Home -- "Events" --> VM_Home
+    UI_Auth -- "Events" --> VM_Auth
+    
+    VM_Home -- "State Flow" --> UI_Home
+    VM_Auth -- "State Flow" --> UI_Auth
+
+    VM_Home -- "Requests Data" --> Repo
+    VM_Auth -- "Requests Auth" --> Repo
+
+    Repo -- "Converts with" --> Mapper
+    Mapper -.->|"Reads from"| DTO
+    Mapper -.->|"Transforms into"| Entities
+
+    Repo -- "Queries" --> SDK_Firestore
+    Repo -- "Credentials" --> SDK_Auth
+
+    SDK_Firestore -- "Returns Data" --> DTO
+    SDK_Auth -- "Returns Data" --> DTO
+
+    SDK_Firestore ==>|"Network / Sockets"| DB
+    SDK_Auth ==>|"Network / Sockets"| DB
+    
+    classDef ui fill:#e3f2fd,stroke:#1e88e5,stroke-width:2px,color:#000
+    classDef vm fill:#fff3e0,stroke:#fb8c00,stroke-width:2px,color:#000
+    classDef repo fill:#e8f5e9,stroke:#43a047,stroke-width:2px,color:#000
+    classDef dao fill:#fce4ec,stroke:#e53935,stroke-width:2px,color:#000
+    classDef db fill:#eceff1,stroke:#546e7a,stroke-width:2px,color:#000
+
+    class UI_Home,UI_Auth ui
+    class VM_Home,VM_Auth,Rules,Entities vm
+    class Repo,Mapper,DTO repo
+    class SDK_Firestore,SDK_Auth dao
+    class DB db
+```
+
+### Rationale
+
+1. **Separation of Concerns:** Each layer has a single, strictly defined responsibility. The UI (Jetpack Compose) only handles rendering pixels and capturing user input. The Firebase SDK exclusively handles network requests. Because they are decoupled, a change in the UI does not affect the database logic, and vice versa.
+2. **Scalability and Replaceability:** By utilizing the Repository and Adapter patterns, the UI and Domain layers are completely isolated from Firebase. If the project scales and requires a migration from Firebase to a custom REST API, only Layer 4 (the DAO) needs to be rewritten.
+3. **Testability:** ViewModels communicate with a Repository interface rather than calling Firebase directly. This allows the team to inject "Mock" repositories during testing, enabling automated Unit Tests on business rules without requiring a live internet connection or a real database.
+
 
 # 4. List of implemented features (IF)
 
