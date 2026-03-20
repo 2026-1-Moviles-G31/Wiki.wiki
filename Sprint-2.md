@@ -90,9 +90,6 @@ graph LR
 
 ### Rationale
 
-1. **Separation of Concerns:** Each layer has a single, strictly defined responsibility. The UI (Jetpack Compose) only handles rendering pixels and capturing user input. The Firebase SDK exclusively handles network requests. Because they are decoupled, a change in the UI does not affect the database logic, and vice versa.
-2. **Scalability and Replaceability:** By utilizing the Repository and Adapter patterns, the UI and Domain layers are completely isolated from Firebase. If the project scales and requires a migration from Firebase to a custom REST API, only Layer 4 (the DAO) needs to be rewritten.
-3. **Testability:** ViewModels communicate with a Repository interface rather than calling Firebase directly. This allows the team to inject "Mock" repositories during testing, enabling automated Unit Tests on business rules without requiring a live internet connection or a real database.
 
 
 # 4. List of implemented features (IF)
