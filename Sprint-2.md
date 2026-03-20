@@ -23,7 +23,7 @@
 | 2 |    Authentication via Sign up and Login                      |Juan Esteban López|      Kotlin       |
 | 3 |Student's home screen, allowing the user (Student) to see different Tutors to choose from|Juan Esteban López|Kotlin|
 | 4 |  Listing all of the tutors in the home page                   |        Jessica Garay      |          Flutter            |
-| 5 |                                                               |              |                      |
+| 5 | Context aware theme (Light-Dark mode) according to the settings of the device, or to an schedule hour | Juan David Perez | Flutter |
 | 6 |                                                               |              |                      |
 
 # 5. Architectural and design patterns implemented
