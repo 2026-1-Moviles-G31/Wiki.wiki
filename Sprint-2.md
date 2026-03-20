@@ -90,6 +90,34 @@ graph LR
 
 ### Rationale
 
+This application is built strictly upon Clean Architecture principles combined with the Model-View-ViewModel (MVVM) presentation pattern. The primary goal of this design is the Separation of Concerns (SoC): ensuring that core business rules remain entirely decoupled from external frameworks, user interfaces, and databases.
+
+To achieve this highly decoupled flow, the system implements several structural and behavioral design patterns:
+
+#### 1. MVVM & The Controller/Adapter Pattern
+Components: Clients / UI Layer and App Services (ViewModels).
+
+In modern mobile development, the UI must be "dumb" and reactive. By utilizing the MVVM pattern, the UI components only observe state changes. The ViewModels act as Controllers/Adapters that translate user events into domain-level requests. This guarantees that UI redesigns will never break the underlying business logic.
+
+#### 2. The Repository Pattern
+Components: Repository Layer.
+
+The Domain and Service layers must never know that Firebase exists. The Repository pattern establishes a firm boundary between the app's internal logic and the external data source. By doing this, we abstract the origin of the data. If the project scales and requires a migration from Firebase to a custom backend (like a Spring Boot REST API), only the Repository implementation changes. The rest of the application remains completely untouched. Furthermore, this pattern enables robust Unit Testing by allowing us to inject mock repositories.
+
+#### 3. Data Transfer Object (DTO) Pattern
+Components: DTOs within the Repository Layer.
+
+DTOs are standardized, flat objects used strictly to encapsulate the network payload. External databases like NoSQL return raw, unstructured, and often nullable JSON data. We chose the DTO pattern to act as a secure boundary, preventing these fragile network structures from bleeding into our core application. They contain absolutely no business logic or executable methods.
+
+#### 4. The Adapter Pattern
+Components: Mappers within the Repository Layer.
+
+External databases and internal app logic speak different languages. While Firebase returns flexible DTOs, our application's business rules require strict, non-nullable Kotlin Domain Entities (Student, Tutor) to function safely. The Mapper acts as the structural Adapter, taking the DTO as input and translating it into a robust Domain Entity before passing it up to the Services layer.
+
+#### 5. DAO Pattern
+Components: DAO / Abstract Factory Layer (Firebase Firestore SDK & Auth SDK).
+
+Instead of writing manual SQL/NoSQL queries and building a complex Abstract Factory to manage low-level network sockets, we leverage the Firebase SDK as our DAO. It handles the underlying complexity of caching, thread management, and real-time socket connections. It provides a clean, abstract API (like .collection() and .whereEqualTo()) for the Repository to consume, fulfilling the role of the infrastructure layer.
 
 
 # 4. List of implemented features (IF)
