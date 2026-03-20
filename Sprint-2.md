@@ -15,7 +15,7 @@
 
 ## Kotlin diagram
 
-This document outlines the end-to-end system architecture and data flow for the Tutoring Application. The system is built using a modern Android Clean Architecture approach, heavily utilizing the Model-View-ViewModel (MVVM) pattern and reactive data streams.
+This diagram the end-to-end system architecture and data flow for the Tutoring Application. The system is built using a modern Android Clean Architecture approach, heavily utilizing the Model-View-ViewModel (MVVM) pattern and reactive data streams.
 
 ### High-Level Architecture:
 
