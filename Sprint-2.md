@@ -130,7 +130,7 @@ Instead of writing manual SQL/NoSQL queries and building a complex Abstract Fact
 | 4 |  Listing all of the tutors in the home page                   |        Jessica Garay      |          Flutter            |
 | 5 | Context aware theme (Light-Dark mode) according to the settings of the device, or according to time | Juan David Perez | Flutter |
 | 6 | Login using biometrics sensors | Juan David Perez | Flutter |
-| 7 | 3 Time based personalized greeting on the student's home screen, adapting content depending on the time of day Your Name Kotlin | Enrique Gómez Gonzalez | Kotlin  |
+| 7 | Time based personalized greeting on the student's home screen, adapting content depending on the time of day Your Name Kotlin | Enrique Gómez Gonzalez | Kotlin  |
 | 8 | Recommendation system showing tutors based on the user’s last viewed or searched subject Your Name Kotlin | Enrique Gómez Gonzalez | Kotlin  |
 
 
