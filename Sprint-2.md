@@ -156,7 +156,9 @@ Instead of writing manual SQL/NoSQL queries and building a complex Abstract Fact
 | 5 | Profile view                             | Jessica Garay      | Flutter        |
 | 6 | Tutor's Home Screen                      | Jessica Garay      | Flutter        |
 | 7 | "Explore" student view                   | Jessica Garay      | Flutter        |
-| 7 | 'My sessions' student view               | Juan David Perez   | Flutter        |
+| 8 | 'My sessions' student view               | Juan David Perez   | Flutter        |
+| 9 |   "Good Morning/Afternoon user" message welcoming user based on context         | Enrique Gomez Gonzalez   | Kotlin       |
+| 10 | Recomendation of turtors based on last subject viewed            | Enrique Gomez Gonzalez   | Kotlin          |
 
 
 
