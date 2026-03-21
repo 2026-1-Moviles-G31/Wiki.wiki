@@ -140,6 +140,7 @@ Instead of writing manual SQL/NoSQL queries and building a complex Abstract Fact
 | 6 | Login using biometrics sensors                                                                                                                           | Juan David Perez       | Flutter                            |
 | 7 | Time based personalized greeting on the student's home screen, adapting content depending on the time of day Your Name Kotlin                            | Enrique Gómez Gonzalez | Kotlin                             |
 | 8 | Recommendation system showing tutors based on the user’s last viewed or searched subject Your Name Kotlin                                                | Enrique Gómez Gonzalez | Kotlin                             |
+| 9 | geolocalization system for cheaking tutors near by   | daniel Roa | Kotlin                             |
 
 
 # 5. Architectural and design patterns implemented
