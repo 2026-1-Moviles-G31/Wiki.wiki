@@ -152,6 +152,7 @@ Instead of writing manual SQL/NoSQL queries and building a complex Abstract Fact
 | 4 | Sign up & Login                          | Jessica Garay      | Flutter        |
 | 5 | Profile view                             | Jessica Garay      | Flutter        |
 | 6 | Tutor's Home Screen                      | Jessica Garay      | Flutter        |
+| 7 | "Explore" student view                   | Jessica Garay      | Flutter        |
 | 7 | 'My sessions' student view               | Juan David Perez   | Flutter        |
 
 
