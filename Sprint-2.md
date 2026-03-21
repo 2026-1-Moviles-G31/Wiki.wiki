@@ -146,14 +146,14 @@ Instead of writing manual SQL/NoSQL queries and building a complex Abstract Fact
 
 # 5. Architectural and design patterns implemented
 
-| # | Architectural/Design pattern implemented | Member | Rationale |
-|:-:|:----------------------------------------:|--------|-----------|
-| 1 |                                          |        |           |
-| 2 |                                          |        |           |
-| 3 |                                          |        |           |
-| 4 |                                          |        |           |
-| 5 |                                          |        |           |
-| 6 |                                          |        |           |
+| # |  Architectural/Design Pattern Implemented |                       Member                      |                                                       Rationale                                                       |
+|:-:|:-----------------------------------------:|:-------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------:|
+| 1 | MVVM (Model-View-ViewModel)               | LoginViewModel, SignUpViewModel, ProfileViewModel | The UI observes state from the ViewModels and delegates authentication and profile loading logic to them.             |
+| 2 | Repository Pattern                        | AuthRepository, FirebaseAuthRepositoryImpl        | Access to Firebase is abstracted behind an interface, decoupling the business logic from the data source.             |
+| 3 | Dependency Injection                      | Hilt modules in AppModule.kt                      | FirebaseAuth, FirebaseFirestore, and the repository are injected, improving testability and reducing coupling.        |
+| 4 | Unidirectional Data Flow / State Hoisting | StateFlow + collectAsState in Compose screens     | State flows from the ViewModel to the UI, and user events return to the ViewModel through callbacks.                  |
+| 5 | Navigation Pattern                        | NavHost + composable routes in MainActivity.kt    | Navigation between login, signup, home, and profile screens is centralized and separated from each individual screen. |
+| 6 | Helper/Service Abstraction                | LocationHelper                                    | GPS and geocoding logic is separated from the UI to keep ProfileScreen cleaner and more modular.                      |
 
 # 6. GUI views implemented
 
