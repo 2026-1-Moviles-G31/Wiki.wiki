@@ -17,6 +17,7 @@ For the usage tracking system, we built an analytics pipeline that collects and 
 
 We decided to structure the architecture this way because having a standalone backend with a REST API means it can serve both interfaces independently. The Front app uses it to send data, while the React dashboard uses it to read and display that same data. Neither GUI is tied to the other, so we could swap out or update one without affecting the other at all. It also means that if we ever needed to add a third interface down the line, it would just be a matter of connecting it to the same API.
 
+<img width="1440" height="auto" alt="image" src="https://github.com/user-attachments/assets/05ce9766-0be3-4f74-a010-3dda815a42ef" />
 
 
 
