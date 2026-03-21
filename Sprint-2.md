@@ -169,7 +169,7 @@ Instead of writing manual SQL/NoSQL queries and building a complex Abstract Fact
 | 8 | 'My sessions' student view               | Juan David Perez   | Flutter        |
 | 9 |   "Good Morning/Afternoon user" message welcoming user based on context         | Enrique Gomez Gonzalez   | Kotlin       |
 | 10 | Recomendation panel based on tutors of the last subject viewed            | Enrique Gomez Gonzalez   | Kotlin          |
-
+| 11 | Profile view with user information and current location | Daniel Roa Uribe | Kotlin |
 
 
 
