@@ -1,3 +1,5 @@
+> _Ethics video [link](https://youtu.be/4pdrXzEEYLw)_
+
 # 1. Business Questions Implemented
 
 | # | Type of BQ | Member        | Question                                                                | Rationale                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
