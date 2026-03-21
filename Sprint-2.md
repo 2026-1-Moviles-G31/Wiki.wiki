@@ -13,6 +13,10 @@
 
 # 2. Analytics Pipeline (AP)
 
+For the usage tracking system, we built an analytics pipeline that collects and visualizes how users interact with the app. On the Flutter/Kotlin side, events are queued locally and sent in batches via HTTP POST to a FastAPI backend we deployed on Railway. Each event captures information like the page visited, the feature used, how long the user spent there, and a session ID. The backend then stores all of this in a PostgreSQL database, also hosted on Railway. To actually see the data, we built a small React dashboard that fetches all the events from the backend and uses D3.js to render bar charts showing average time spent per page and per feature. We also added a dual-handle time range slider so you can filter the data by a specific time window, which makes it easier to analyze usage patterns from a particular session or day.
+
+We decided to structure the architecture this way because having a standalone backend with a REST API means it can serve both interfaces independently. The Front app uses it to send data, while the React dashboard uses it to read and display that same data. Neither GUI is tied to the other, so we could swap out or update one without affecting the other at all. It also means that if we ever needed to add a third interface down the line, it would just be a matter of connecting it to the same API.
+
 # 3. Architectural Design (AD)
 
 
