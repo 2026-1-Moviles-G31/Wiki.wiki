@@ -129,7 +129,7 @@ Instead of writing manual SQL/NoSQL queries and building a complex Abstract Fact
 | 3 |Student's home screen, allowing the user (Student) to see different Tutors to choose from|Juan Esteban López|Kotlin|
 | 4 |  Listing all of the tutors in the home page                   |        Jessica Garay      |          Flutter            |
 | 5 | Context aware theme (Light-Dark mode) according to the settings of the device, or according to time | Juan David Perez | Flutter |
-| 6 |                                                               |              |                      |
+| 6 | Login using biometrics sensors | Juan David Perez | Flutter |
 
 # 5. Architectural and design patterns implemented
 
