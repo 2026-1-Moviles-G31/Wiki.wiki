@@ -1,4 +1,4 @@
-> _Ethics video [link](https://youtu.be/4pdrXzEEYLw)_
+> _Ethics video [link](https://youtu.be/lJIdVsXCXFA)_
 
 # 1. Business Questions Implemented
 
