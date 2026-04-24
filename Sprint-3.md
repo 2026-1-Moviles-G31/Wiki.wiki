@@ -3,7 +3,7 @@
 
 # Caching strategies
 
-## Usage Analytics Caching strategy
+## Flutter - Usage Analytics Caching strategy (Miguel Reina)
 
 To ensure no user events are lost between sessions or network failures, `AnalyticsIsolateWorker` 
 implements a three-layer caching strategy backed by SQLite. Events are durably persisted locally 
