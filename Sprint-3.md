@@ -25,13 +25,13 @@ in the DB and the flush is automatically retried on the next timer tick.
 
 ```mermaid
 flowchart TD
-    A([App startup]) --> B[FeatureUsageDAO.init\nAbre DB en el main isolate]
-    B --> C[_loadPersistedQueue\nLee eventos guardados del DB]
-    C --> D[_eventQueue en memoria\nCola en RAM del isolate]
-    D -->|nuevo evento| E[handleEvent\nAgrega a _eventQueue]
+    A([App startup]) --> B[FeatureUsageDAO.init\nOpens DB on main isolate]
+    B --> C[_loadPersistedQueue\nReads saved events from DB]
+    C --> D[_eventQueue in memory\nRAM queue on the isolate]
+    D -->|new event| E[handleEvent\nAppends to _eventQueue]
     E --> F[_persistEvent\ndao.insert → SQLite]
     F -->|timer tick| G[_flushQueue\nPOST /analytics/events]
-    G -->|éxito| H[dao.deleteAll\nLimpia la DB]
-    G -->|error| I[Eventos quedan en DB\nReintento próximo tick]
-    I -.->|próximo tick| G
+    G -->|success| H[dao.deleteAll\nClears the DB]
+    G -->|failure| I[Events remain in DB\nRetry on next tick]
+    I -.->|next tick| G
 ```
