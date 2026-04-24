@@ -64,7 +64,7 @@
 * [Sprint 2 deliverable](Sprint-2)
 
 
-<details open>
+<details>
 <summary> <strong> Micro Sprint 7 </strong> </summary> <br>
 
 1. [Value proposition](Micro-Sprint-7#1-value-proposition)
@@ -80,6 +80,10 @@
 
 </details>
 
+<details open>
+<summary> <strong> Sprint 3 </strong> </summary> <br>
+
+* [Sprint 3 deliverable](Sprint-3)
 
 
 
