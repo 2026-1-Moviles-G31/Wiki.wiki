@@ -1,31 +1,52 @@
 # Sprint 3 Deliverable
 
-## Eventual Connectivity strategies
+# Multithreading strategies
 
-## Business Questions
+## Flutter - Analytics Isolate
 
-## Multi-threading/Concurrency strategies
+The analytics feature runs on a dedicated Dart isolate separate from the main UI thread. The main isolate spawns the analytics isolate at startup and communicates with it exclusively through message passing via SendPort and ReceivePort. This ensures that event queuing, SQLite persistence, and Firebase flushing never block the UI. The two isolates share no memory — the only data crossing the boundary are UsageEvent objects sent as messages.
 
-##  Local storage strategies
+```mermaid
+flowchart TD
+    subgraph MAIN["Main Isolate — UI Thread"]
+        A[Firebase.initializeApp] --> B[FeatureUsageDAO.init\nWarms up SQLite]
+        B --> C[Isolate.spawn\nSpawns analytics isolate]
+        C --> D[UsageAnalyticsService\nSends UsageEvent messages]
+        D --> E[Flutter UI\nNever blocked]
+    end
 
-## Caching strategies
+    subgraph ANALYTICS["Analytics Isolate — Background Thread"]
+        F[BinaryMessenger.init\nEnables platform channels] --> G[AnalyticsIsolateWorker\nstart + timer]
+        G --> H[handleEvent\nQueue + SQLite insert]
+        H --> I[_flushQueue\nWrites batch to Firebase]
+        I --> J[ReceivePort.listen\nHandles incoming messages]
+    end
 
-### Flutter - Usage Analytics Caching strategy (Miguel Reina)
+    C -->|spawn| F
+    F -.->|SendPort| B
+    D -->|UsageEvent| J
+    D -.->|dispose| J
+    I --> K[(Firebase Firestore)]
+```
+
+# Caching strategies
+
+## Flutter - Usage Analytics Caching strategy (Miguel Reina)
 
 To ensure no user events are lost between sessions or network failures, `AnalyticsIsolateWorker` 
 implements a three-layer caching strategy backed by SQLite. Events are durably persisted locally 
 as soon as they are captured, held in memory for efficient batching, and periodically flushed to 
 the backend with automatic retry on failure.
 
-#### Layer 1 - Immediate persistence
+### Layer 1 - Immediate persistence
 Every time a new event is received, it is instantly written to SQLite via `dao.insert()`. 
 This guarantees that no event is lost if the app is unexpectedly closed or crashes before the next flush.
 
-#### Layer 2 - In-memory queue
+### Layer 2 - In-memory queue
 `_eventQueue` acts as a RAM mirror of the persisted events. It tracks what needs to be sent 
 on the next flush without requiring a DB read on every tick, keeping the flush logic fast and lightweight.
 
-#### Layer 3 - Periodic flush with rollback
+### Layer 3 - Periodic flush with rollback
 Every X seconds, the worker attempts to send all queued events to the backend in a single batch. 
 On success, the local DB is wiped via `dao.deleteAll()`. On failure, the events remain safely 
 in the DB and the flush is automatically retried on the next timer tick.
