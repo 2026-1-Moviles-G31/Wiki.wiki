@@ -1,10 +1,8 @@
 # Sprint 3 Deliverable
 
-# Functionalities
+# 4. Multithreading strategies
 
-# Multithreading strategies
-
-## Flutter - Analytics Isolate
+## Flutter - Analytics Isolate (Miguel Reina)
 
 The analytics feature runs on a dedicated Dart isolate separate from the main UI thread. The main isolate spawns the analytics isolate at startup and communicates with it exclusively through message passing via SendPort and ReceivePort. This ensures that event queuing, SQLite persistence, and Firebase flushing never block the UI. The two isolates share no memory — the only data crossing the boundary are UsageEvent objects sent as messages.
 
@@ -31,7 +29,10 @@ flowchart TD
     I --> K[(Firebase Firestore)]
 ```
 
-# Caching strategies
+# 5. Local storage
+
+
+# 7. Caching strategies
 
 ## Flutter - Usage Analytics Caching strategy (Miguel Reina)
 
