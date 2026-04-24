@@ -10,15 +10,15 @@ implements a three-layer caching strategy backed by SQLite. Events are durably p
 as soon as they are captured, held in memory for efficient batching, and periodically flushed to 
 the backend with automatic retry on failure.
 
-### Layer 1 — Immediate persistence
+### Layer 1 - Immediate persistence
 Every time a new event is received, it is instantly written to SQLite via `dao.insert()`. 
 This guarantees that no event is lost if the app is unexpectedly closed or crashes before the next flush.
 
-### Layer 2 — In-memory queue
+### Layer 2 - In-memory queue
 `_eventQueue` acts as a RAM mirror of the persisted events. It tracks what needs to be sent 
 on the next flush without requiring a DB read on every tick, keeping the flush logic fast and lightweight.
 
-### Layer 3 — Periodic flush with rollback
+### Layer 3 - Periodic flush with rollback
 Every X seconds, the worker attempts to send all queued events to the backend in a single batch. 
 On success, the local DB is wiped via `dao.deleteAll()`. On failure, the events remain safely 
 in the DB and the flush is automatically retried on the next timer tick.
