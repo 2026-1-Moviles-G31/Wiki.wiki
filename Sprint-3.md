@@ -30,6 +30,8 @@ flowchart TD
 ```
 
 # 5. Local storage
+
+## Flutter - Local storage of UserEvents via sqflite (Miguel Reina)
 The local storage layer uses SQLite via sqflite as a durable offline cache for analytics events. Every event is written to the local database the moment it is captured, ensuring no data is lost between sessions or during network failures. On app startup, any events that were never flushed to Firebase are recovered from the database and reloaded into the in-memory queue. Once a batch is successfully written to Firebase, the database is wiped clean via deleteAll(), keeping the local storage lightweight.
 
 ```mermaid
@@ -42,10 +44,6 @@ flowchart TD
     E -->|success| F[dao.deleteAll]
     E -->|failure| C
 ```
-## Flutter - Local storage of UserEvents via sqflite
-
-The local storage layer uses SQLite via sqflite as a durable offline cache for analytics events. Every event is written to the local database the moment it is captured, ensuring no data is lost between sessions or during network failures. On app startup, any events that were never flushed to Firebase are recovered from the database and reloaded into the in-memory queue. Once a batch is successfully written to Firebase, the database is wiped clean via deleteAll(), keeping the local storage lightweight.
-
 
 # 7. Caching strategies
 
