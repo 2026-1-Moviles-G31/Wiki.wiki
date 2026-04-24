@@ -1,7 +1,7 @@
 **Navigation bar**
 
 
-<details open>
+<details>
 <summary> <strong> Sprint 1 </strong> </summary> <br>
 
 * [Sprint 1 deliverable](Sprint-1)
