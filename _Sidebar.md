@@ -58,7 +58,7 @@
 </details>
 
 
-<details open>
+<details>
 <summary> <strong> Sprint 2 </strong> </summary> <br>
 
 * [Sprint 2 deliverable](Sprint-2)
