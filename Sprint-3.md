@@ -1,5 +1,7 @@
 # Sprint 3 Deliverable
 
+# Functionalities
+
 # Multithreading strategies
 
 ## Flutter - Analytics Isolate
