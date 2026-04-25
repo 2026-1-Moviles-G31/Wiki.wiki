@@ -1,5 +1,19 @@
 # Sprint 3 Deliverable
+# 1. List of implemented features (IF)
+| # | Feature                                                                                                                                                  | Member                 | Programming Language / Framework   |
+|:-:|----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|------------------------------------|
+| 1 | Navigation Bar and routing (stack) allowing the user (student) to navigate different pages. Feature Usage tracking from GUI to back to analytics front.  | Miguel Reina           | Flutter / Dart - python - react/d3 |
+| 2 | Authentication via Sign up and Login                                                                                                                     | Juan Esteban López     | Kotlin                             |
+| 3 | Student's home screen, allowing the user (Student) to see different Tutors to choose from                                                                | Juan Esteban López     | Kotlin                             |
+| 4 | Listing all of the tutors in the home page                                                                                                               | Jessica Garay          | Flutter                            |
+| 5 | Context aware theme (Light-Dark mode) according to the settings of the device, or according to time                                                      | Juan David Perez       | Flutter                            |
+| 6 | geolocalization system for cheaking tutors near by   | daniel Roa | Kotlin                             |
+| 7 | Edit the profile and upload photos with the camera   | Jessica Garay| Flutter    |                      
+| 8 | Booking a session from the detailed tutor page | Juan David P | Flutter |
+| 9 | | | |
+                                                            
 
+---
 # 2. Eventual Connectivity Strategies
 
 ## Kotlin
