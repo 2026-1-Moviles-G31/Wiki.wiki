@@ -24,7 +24,7 @@ flowchart TD
 
 ## Flutter
 
-### Eventual Connectivity Strategy in Poor Connectivity during session booking
+### Eventual Connectivity Strategy in Poor Connectivity during session booking (Juan David P)
 
 As one of the eventual connectivity solution, the scenario "Poor connectivity during session booking" was implemented. This scenario happens when a student tries to book a tutoring session but the device has poor internet connection, no connection, or the database takes too long to respond.
 
@@ -253,3 +253,7 @@ flowchart TD
     G -->|failure| I[Events remain in DB\nRetry on next tick]
     I -.->|next tick| G
 ```
+
+## Flutter - Light/Dark theme (Juan David P)
+
+To improve the user experience using the app, the themes were introduced storing the user preferences on which mode to use in the device using caching (sharedPreference). This allows the app to immediately restore the selected theme when it opens, without requiring network request or recomputing the setting from an external source. This works as a cache of the UI state, improving responsiveness and user experience.
