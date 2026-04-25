@@ -38,7 +38,7 @@ flowchart TD
 
 ## Flutter
 
-### Eventual Connectivity Strategy in Poor Connectivity during session booking (Juan David P)
+### 1 strategy. Eventual Connectivity Strategy in Poor Connectivity during session booking (Juan David P)
 
 As one of the eventual connectivity solution, the scenario "Poor connectivity during session booking" was implemented. This scenario happens when a student tries to book a tutoring session but the device has poor internet connection, no connection, or the database takes too long to respond.
 
@@ -126,6 +126,65 @@ This solution was chosen to improves the user experience during a poor connectiv
 It keeps consistency using the clientRequestId to make the booking operation idempotent.
 
 Overall, it follow an eventual connectivity strategy because the app allows the user action to be completed locally first and synchronized with the backend later when the network  becomes available again.
+
+
+
+### 2 strategy. Strict Online Strategy (Jessica Garay)
+
+As one of the connectivity strategies, the Strict Online Strategy was implemented for operations that require immediate consistency. This scenario occurs when a user performs critical actions that cannot be executed locally.
+
+Instead of attempting to simulate the action offline or storing it locally, the app enforces real-time validation through network communication to guarantee correctness and security.
+
+### Scenario managed
+
+**Critical operations that require real-time validation and cannot be executed offline.**
+
+This can happen when:
+* The user tries to log in or sign up and credentials must be validated remotely.
+* The user updates sensitive profile information.
+* The user confirms a tutoring session that depends on real-time availability.
+* The app needs to access remote services such as authentication or data storage.
+* The device has no internet connection.
+* The network is unstable or requests take too long to respond.
+
+In this scenario, the app does not allow the action to proceed without a successful network response.
+
+### Implemented solution
+
+When the user triggers a critical action, the app immediately performs a network request.
+
+The system relies entirely on the response from the network to confirm whether the action was successful.
+
+### Normal connectivity behavior
+
+1. The user triggers an action.
+2. The app sends the request through the network.
+3. The request is processed successfully.
+4. A response is returned.
+5. The app updates the UI accordingly.
+6. The user sees a confirmation message.
+
+### How the app behaves
+
+1. The user attempts a critical action.
+2. The app tries to send the request through the network.
+3. If the request succeeds, the action is completed and confirmed.
+4. If the request fails, the action is blocked.
+5. The user is notified about the connectivity issue.
+6. The user must retry the action once connectivity is restored.
+
+### Design justification
+
+This strategy was chosen for operations that require strong consistency and immediate validation.
+
+Allowing offline execution in these cases could:
+
+* Create conflicting states.
+* Break security constraints.
+* Cause *ata inconsistencies between client and remote services.
+
+By enforcing strict online execution, the system guarantees that all critical operations are valid and consistent.
+
 
 ---
 # 3. Business Questions Implemented
