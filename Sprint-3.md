@@ -22,6 +22,97 @@ flowchart TD
     H -- Success / Duplication --> F
 ```
 
+## Flutter
+
+### Eventual Connectivity Strategy in Poor Connectivity during session booking
+
+As one of the eventual connectivity solution, the scenario "Poor connectivity during session booking" was implemented. This scenario happens when a student tries to book a tutoring session but the device has poor internet connection, no connection, or the database takes too long to respond.
+
+Instead it failing completely or leaving an eternal loading screen, the app now saves the booking locally and synchronizes it automatically when the connection improves.
+
+### Scenario Managed
+
+**Poor or unavailable connectivity while creating a session booking.**
+
+This can happen when:
+* The user presses the Book Session button while offline.
+* The device has unstable internet.
+* Firestore does not respond quickly enough.
+* The network request hangs.
+
+In this scenario, the app will preserve the user's booking attempt and complete it later.
+
+### Implemented solution
+
+The booking process starts when the user presses the **Book session** button in the tutor detail page. That is when the app creates a Session object.
+
+Before sending the session to the database, the app creates a unique _clientRequestId_. Its purpose is to make each booking attempt easily identifiable inside the device, before the database creates a document ID for it.
+
+This is important because the app may retry the same booking later. Without this ID, the same pending booking could be uploaded more than once, creating duplicated sessions.
+
+### Normal Connectivity Behavior
+
+1. The user presses Book Session.
+2. The app builds the Session object.
+3. The app creates a clientRequestId.
+4. The session is sent to the database.
+5. The database creates the session successfully.
+6. The app receives the database session ID.
+7. The user sees a success message confirming that the session was booked.
+
+In this case, the booking is completed immediately and nothing is saved locally as pending.
+
+### Poor connectivity Behavior
+The app first checks if a session with the same clientRequestId already exists in the database. Then, it tries to create the session normally. If either operation fails or takes too long, the app assumes that the booking cannot be completed immediately.
+
+Instead of discarding the booking, the app saves the Session locally using SharedPreferences through a PendingBookingService.
+
+In the poor connectivity case, the function used to createSessions returns null. The UI uses this result to show the user a message explaining that the booking was saved and will be synchronized later when the connection improves.
+
+The button also uses a loading state with a try/finally block, so even if the network operation fails or times out, the button does not remain stuck loading forever.
+
+### Local Pending Booking Storage
+Pending bookings are managed by PendingBookingService.
+
+This service:
+* Saves locally the pending sessions.
+* Reads the stored pending sessions.
+* Removes a pending session after it has been uploaded successfully.
+
+Pending sessions are saved using SharedPreferences.
+
+### Automatic Synchronization
+
+The function syncPendingBookings reads all locally saved pending bookings and tries to upload them to the database when the connection is available again.
+
+### Connectivity detection
+
+The function ConnectivitySyncService is started when the app launches. It uses the connectivity_plus package to checks if the devices has an internet connection and it listens for future changes in the connection.
+
+It starts automatically the syncPendingBooking method when it detects the reconnection when there was a lost.
+
+### How the App Behaves
+
+The final behavior of the app is the following:
+
+1. The user tries to book a session.
+2. The app generates a clientRequestId.
+3. The app tries to create the session in the database while using a timeout.
+4. If the database succeeds, the session is booked immediately, and it shows a messages informing the user.
+5. If the database fails or times out, the session is saved locally as pending.
+6. The user sees a message saying the booking was saved and will be synchronized later.
+7. When the device reconnects to the internet, the app automatically retries pending bookings.
+8. Once a pending booking is uploaded successfully, it is removed from local storage.
+9. The clientRequestId prevents duplicated sessions during retries. 
+
+### Design Justification
+
+This solution was chosen to improves the user experience during a poor connectivity scenario. In this way, the user does not lose the attempt of booking, does not need to repeat the action manually, and does not get stuck on a loading screen.
+
+It keeps consistency using the clientRequestId to make the booking operation idempotent.
+
+Overall, it follow an eventual connectivity strategy because the app allows the user action to be completed locally first and synchronized with the backend later when the network  becomes available again.
+
 ---
 # 3. Business Questions Implemented
 
