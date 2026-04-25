@@ -1,5 +1,27 @@
 # Sprint 3 Deliverable
 
+# 2. Eventual Connectivity Strategies
+
+## Kotlin
+
+### Cache then Network Strategy (Juan Esteban)
+- **Real-time Network Monitoring:** We implemented a NetworkMonitor.kt that utilizes ConnectivityManager to emit a continuous Flow<Boolean> of the connection status. This allows the app to react instantly and concurrently to connectivity changes without blocking data loads.
+- **Informative UI Feedback:** To mitigate **Anti-pattern #3 (Non-informative message)** and avoid stuck progress bars, we implemented a reactive Smart Banner on the Sessions screen:
+    - **Offline State:** When the connection is lost, a non-intrusive banner appears, informing the user that the app is in "Offline Mode" and is safely displaying cached data from the local database.
+    - **Reconnection State:** When internet access returns, a temporary green banner ("Back online") provides positive reinforcement that the app is synchronizing.
+- **Resiliency (Single Source of Truth):** The UI layer never reads directly from the network. It exclusively observes the Room Database via a reactive Kotlin Flow. This ensures 100% data availability even when offline.
+
+```mermaid
+flowchart TD
+    A[NetworkMonitor] -- Connectivity Flow --> B{Is Online?}
+    B -- No --> C[Display Gray Banner: Offline Mode]
+    B -- Yes --> D[Display Green Banner: Back Online]
+    E[SessionsViewModel] -- collect() --> F[(Room DB: Single Source of Truth)]
+    F -- Flow Emission --> G[UI: Sessions List]
+    D -- Background Sync --> H[Fetch from Firebase Firestore]
+    H -- Success / Duplication --> F
+```
+
 ---
 # 3. Business Questions Implemented
 
