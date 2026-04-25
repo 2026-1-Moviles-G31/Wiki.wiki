@@ -7,7 +7,7 @@
 | 3 | Student's home screen, allowing the user (Student) to see different Tutors to choose from                                                                | Juan Esteban López     | Kotlin                             |
 | 4 | Listing all of the tutors in the home page                                                                                                               | Jessica Garay          | Flutter                            |
 | 5 | Context aware theme (Light-Dark mode) according to the settings of the device, or according to time                                                      | Juan David Perez       | Flutter                            |
-| 6 | geolocalization system for cheaking tutors near by   | daniel Roa | Kotlin                             |
+| 6 | geolocalization system for cheaking tutors near by   | Daniel Roa | Kotlin                             |
 | 7 | Edit the profile and upload photos with the camera   | Jessica Garay| Flutter    |                      
 | 8 | Booking a session from the detailed tutor page | Juan David P | Flutter |
 | 9 | | | |
@@ -133,9 +133,10 @@ Overall, it follow an eventual connectivity strategy because the app allows the 
 |        Member       |                              BQ implemented                              | Answer Location | Subgroup |
 |:--------------------|:-------------------------------------------------------------------------|:----------------|:---------|
 | Miguel Arturo Reina | Which days and time slots show the highest tutoring session demand? (T5) | Analytics Front | Flutter  |
-|  Juan David Perez  |  What percentage of booking attempts are completed immediately versus saved as pending due to poor connectivity? (T1?) | Analytics Front | Flutter |
-|Juan Esteban Lopez   |What functionalities spent our clients the most time in the last month?   | Analytics Front | Kotlin   |
-| Jessica Sofia Garay Acosta| Which tutoring-subject has increased the most in demand in the last week? (T5)| Analytics Front |   Flutter  |                                                                    
+| Juan David Perez    | What percentage of booking attempts are completed immediately versus saved as pending due to poor connectivity? (T1?) | Analytics Front | Flutter |
+| Juan Esteban Lopez  | What functionalities spent our clients the most time in the last month?   | Analytics Front | Kotlin   |
+| Jessica Sofia Garay Acosta | Which tutoring-subject has increased the most in demand in the last week? (T5) | Analytics Front | Flutter |
+| Daniel Roa Uribe       | Which tutors with high booking conversion can be recommended to external partners for marketing or recruitment purposes? (T4)  | Analytics Front | Kotlin   |
 
 ---
 # 4. Multithreading strategies
@@ -271,3 +272,57 @@ flowchart TD
 ## Flutter - Light/Dark theme (Juan David P)
 
 To improve the user experience using the app, the themes were introduced storing the user preferences on which mode to use in the device using caching (sharedPreference). This allows the app to immediately restore the selected theme when it opens, without requiring network request or recomputing the setting from an external source. This works as a cache of the UI state, improving responsiveness and user experience.
+
+## Kotlin - Explore Search Caching strategy (Daniel Roa)
+
+To improve user experience and reduce unnecessary recomputation in the Explore screen, 
+a local caching strategy was implemented for search queries and their results. 
+This strategy persists recent searches and reuses previous results when possible, 
+minimizing processing and providing faster response times.
+
+### Storage and persistence
+The cache is implemented using `SharedPreferences`, not a database. Data is serialized as JSON 
+and survives across app sessions.
+
+Stored data:
+- `recentSearches`: list of recent queries
+- `cachedResults`: mapping of query → cached tutor IDs + dataset signature
+
+### Cache structure and policy
+The caching strategy follows an LRU (Least Recently Used) approach limited to 5 entries.
+
+- Cache key: normalized query (`trim() + lowercase()`)
+- If a query already exists, it is moved to the front
+- If a sixth query is added, the oldest one is evicted
+- No semantic duplicates (case/spacing differences are normalized)
+
+### What is cached
+Instead of storing full Tutor objects, the cache stores:
+- List of `tutorIds` returned by the query
+- A `datasetSignature` representing the state of the tutor dataset at the time of the search
+
+This reduces storage size and avoids stale object duplication.
+
+### Cache invalidation
+Cached results are only reused if:
+- The query matches
+- The current dataset signature matches the stored one
+
+If the tutor dataset changes (e.g., name, subjects, rating, reviews), 
+the cache is invalidated and recomputed automatically.
+
+### Execution flow
+
+```mermaid
+flowchart TD
+    A[User types query] --> B[Debounce 250ms]
+    B --> C{Query not empty?}
+    C -->|No| D[Show recent searches UI]
+    C -->|Yes| E[Normalize query]
+    E --> F[Check cache]
+    F -->|Valid cache hit| G[Reuse cached tutorIds]
+    F -->|Cache miss or invalid| H[Compute results]
+    H --> I[Update cache]
+    G --> J[Apply subject filter]
+    I --> J
+    J --> K[Render results]
