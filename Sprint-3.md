@@ -6,7 +6,7 @@
 |        Member       |                              BQ implemented                              | Answer Location | Subgroup |
 |:--------------------|:-------------------------------------------------------------------------|:----------------|:---------|
 | Miguel Arturo Reina | Which days and time slots show the highest tutoring session demand? (T5) | Analytics Front | Flutter  |
-|                     |                                                                          |                 |          |
+|  Juan David Perez  |  What percentage of booking attempts are completed immediately versus saved as pending due to poor connectivity? (T1?) | Analytics Front | Flutter |
 |                     |                                                                          |                 |          |
 |                     |                                                                          |                 |          |
 
