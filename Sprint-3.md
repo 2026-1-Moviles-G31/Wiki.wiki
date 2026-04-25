@@ -13,8 +13,9 @@
 | 7 | Edit the profile and upload photos with the camera   | Jessica Garay| Flutter    |                      
 | 8 | Booking a session from the detailed tutor page | Juan David P | Flutter |
 | 9 | Authentication via Sign up and Login                                                                                                                     | Jessica Garay   | Flutter                           |
-| 10 | | | |
-                                                            
+| 10 | Implement tutor profile view | Daniel Roa | Kotlin | 
+| 11 | Booking a session from the tutor page or home page| Daniel Roa | Kotlin |
+| 12 | Search Caching Strategy | Daniel Roa | Kotlin |                                                           
 
 ---
 # 2. Eventual Connectivity Strategies
