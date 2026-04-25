@@ -40,7 +40,7 @@ flowchart TD
 
 ## Flutter
 
-### 1 strategy. Eventual Connectivity Strategy in Poor Connectivity during session booking (Juan David P)
+### 1 strategy) Eventual Connectivity Strategy in Poor Connectivity during session booking (Juan David P)
 
 As one of the eventual connectivity solution, the scenario "Poor connectivity during session booking" was implemented. This scenario happens when a student tries to book a tutoring session but the device has poor internet connection, no connection, or the database takes too long to respond.
 
@@ -131,7 +131,7 @@ Overall, it follow an eventual connectivity strategy because the app allows the 
 
 
 
-### 2 strategy. Strict Online Strategy (Jessica Garay)
+### 2 strategy) Strict Online Strategy (Jessica Garay)
 
 As one of the connectivity strategies, the Strict Online Strategy was implemented for operations that require immediate consistency. This scenario occurs when a user performs critical actions that cannot be executed locally.
 
@@ -159,21 +159,24 @@ The system relies entirely on the response from the network to confirm whether t
 
 ### Normal connectivity behavior
 
-1. The user triggers an action.
-2. The app sends the request through the network.
-3. The request is processed successfully.
-4. A response is returned.
-5. The app updates the UI accordingly.
-6. The user sees a confirmation message.
+1. The user enters their credentials and taps "Log In" or "Sign Up".
+2. The app sends the authentication request to Firebase.
+3 Firebase validates the credentials.
+If the credentials are correct and the network is available:
+ 4. The backend returns a success response.
+ 5.The app grants access and navigates the user to the main screen.
+
+The user can now use the app with their authenticated session.
 
 ### How the app behaves
 
-1. The user attempts a critical action.
-2. The app tries to send the request through the network.
-3. If the request succeeds, the action is completed and confirmed.
-4. If the request fails, the action is blocked.
-5. The user is notified about the connectivity issue.
-6. The user must retry the action once connectivity is restored.
+When the user tries to log in or sign up, the app:
+
+1. Checks for an active internet connection.
+2. Sends the credentials to Firebase.
+3. If the network responds successfully, the user is granted access and navigated to the main screen.
+4. If there is no connection or the request fails, the action is blocked and a message is shown:
+"No internet connection. Unable to log in."
 
 ### Design justification
 
@@ -183,10 +186,118 @@ Allowing offline execution in these cases could:
 
 * Create conflicting states.
 * Break security constraints.
-* Cause *ata inconsistencies between client and remote services.
+* Cause data inconsistencies between client and remote services.
 
 By enforcing strict online execution, the system guarantees that all critical operations are valid and consistent.
 
+### 3 strategy) Cache First, Then Network (Miguel)
+
+As one of the connectivity strategies, the Cache First, Then Network Strategy was implemented for data that should be quickly available to the user while still being updated when possible.
+
+Instead of waiting for a network response, the app prioritizes showing locally stored data and then refreshes it in the background when connectivity is available.
+
+### Scenario Managed
+
+Data that is useful offline but should be updated when possible.
+
+This can happen when:
+* The user opens a screen that displays previously fetched data.
+* The device has slow or unstable internet.
+* The device is temporarily offline.
+* The user revisits a section that was already loaded before.
+
+In this scenario, the app prioritizes immediate data display while ensuring it can be updated later.
+
+### Implemented solution
+
+When the app needs to retrieve data, it first checks the local cache and returns it immediately if available.
+
+After that, the app attempts to fetch updated data through the network in the background.
+
+If new data is received, the cache is updated without interrupting the user experience.
+
+### Normal connectivity behavior
+
+1. User requests subject data.
+2. App waits for a network response.
+3, Data is displayed once it’s received from the server.
+4, If the network is slow or unavailable, the user waits or sees an error.
+
+### How the app behaves
+
+The final behavior of the app is the following:
+
+1. User requests subject data.
+2. App instantly displays cached subject data.
+3.App fetches updated data from the network in the background.
+4. If new data arrives, the UI updates and the cache is refreshed.
+5.If the update fails, the user continues to see the cached data without interruption.
+
+### Design Justification
+
+This strategy was chosen to improve user experience.
+
+It allows:
+* Instant data access without waiting for the network.
+* Continued usability in offline scenarios.
+* Gradual data improvement when connectivity is restored.
+
+It is especially effective for data that does not change frequently.
+
+### 4. Network First, Fallback to Cache (Jessica Garay)
+
+As one of the connectivity strategies, the Network First, Fallback to Cache Strategy was implemented for data that should be as up-to-date as possible, while still remaining accessible when connectivity is limited or unavailable.
+
+Instead of prioritizing speed, this strategy prioritizes freshness, only relying on cached data when the network request cannot be completed.
+
+### Scenario Managed
+
+Data that should be as fresh as possible, but still usable offline.
+
+This can happen when:
+* The user opens a screen where updated information is important.
+* The device has unstable internet.
+* The network request fails or times out.
+* The user temporarily loses connection while navigating the app.
+
+
+### Implemented solution
+
+When data is requested, the app first attempts to retrieve it through the network.
+
+If the request succeeds, the data is returned and stored in cache for future use.
+
+If the request fails, the app falls back to the locally cached data.
+
+### Normal Connectivity Behavior
+
+1.User requests the tutor list.
+2. App waits for a network response.
+3. Latest tutor data is displayed if the network is available.
+4. If the network is unavailable, the user sees an error or no data.
+In this case, the user always sees fresh and updated data.
+
+
+### How the App Behaves
+
+The final behavior of the app is the following:
+
+1. User requests the tutor list.
+2. App tries to fetch the latest data from the network.
+3. If the network request succeeds, fresh tutor data is shown and cached.
+4. If the network request fails, cached tutor data is displayed instead.
+5. The user can always see tutor information, even with poor or no internet.
+
+### Design Justification
+
+This strategy was chosen to maintain data freshness as a priority, while still ensuring the app remains functional in offline scenarios.
+
+It allows:
+* Access to the most recent data whenever possible.
+* Graceful degradation when connectivity is poor.
+* Continuity of user experience without breaking the app.
+
+It is especially useful for data that changes frequently and benefits from being up-to-date, such as lists of tutors or sessions.
 
 ---
 # 3. Business Questions Implemented
@@ -202,7 +313,7 @@ By enforcing strict online execution, the system guarantees that all critical op
 ---
 # 4. Multithreading strategies
 
-## Flutter - Analytics Isolate (Miguel Reina)
+## Flutter - Analytics Isolate (Miguel Reina y Jessica)
 
 The analytics feature runs on a dedicated Dart isolate separate from the main UI thread. The main isolate spawns the analytics isolate at startup and communicates with it exclusively through message passing via SendPort and ReceivePort. This ensures that event queuing, SQLite persistence, and Firebase flushing never block the UI. The two isolates share no memory — the only data crossing the boundary are UsageEvent objects sent as messages.
 
