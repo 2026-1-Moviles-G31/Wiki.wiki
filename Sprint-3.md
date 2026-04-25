@@ -56,6 +56,29 @@ flowchart TD
     E -->|failure| C
 ```
 
+## Kotlin
+
+### 1. Session Management (Juan Esteban)
+For user authentication state we utilize Android's SharedPreferences framework. We created this files:
+- SessionManager.kt: The core utility class handling the shared preferences logic.
+- StorageModule.kt: Instructs Hilt on how to provide the SessionManager as a Singleton across the app.
+
+**Purpose:** The primary goal of this component is to persist the user's active session state ( is_logged_in boolean and the user_id string). This allows the application to "remember" the user across app restarts, bypassing the login screen on subsequent launches.
+
+**Privacy & Security:** The storage is initialized using Context.MODE_PRIVATE. This OS-level security constraint guarantees that the XML file containing these preferences is completely private. No other applications on the device can read or write to this file, protecting the user's unique identifier.
+
+### 2. Room Database for sessions (Juan Esteban)
+
+We implemented a local SQLite database using the **Room Persistence Library** for sessions and we created this files:
+
+- SessionEntity.kt: The data class defining the SQLite table schema.
+- SessionDao.kt: The Data Access Object containing the SQL queries and operations.
+- AppDatabase.kt: The abstract class extending RoomDatabase that ties the entities and DAOs together.
+
+**Purpose:** So we can provide offline mode by storing a local copy of the user's tutoring sessions, the student can view their upcoming schedule and session history even when they are in a subway, basement, or any area with zero cellular connectivity.
+
+**The Entity (SessionEntity):** This file maps our Kotlin data objects directly into an SQLite table. It defines the primary keys, column names, and data types, ensuring type safety when saving complex session details (tutor name, dates, topics, and status).
+
 # 7. Caching strategies
 
 ## Flutter - Usage Analytics Caching strategy (Miguel Reina)
