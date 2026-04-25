@@ -4,7 +4,7 @@
 # 3. Business Questions Implemented
 
 |        Member       |                              BQ implemented                              | Answer Location | Subgroup |
-|:-------------------:|:------------------------------------------------------------------------:|-----------------|----------|
+|:-------------------:|:-------------------------------------------------------------------------|-----------------|----------|
 | Miguel Arturo Reina | Which days and time slots show the highest tutoring session demand? (T5) | Analytics Front | Flutter  |
 |                     |                                                                          |                 |          |
 |                     |                                                                          |                 |          |
