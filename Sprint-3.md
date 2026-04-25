@@ -39,6 +39,33 @@ flowchart TD
     D -.->|dispose| J
     I --> K[(Firebase Firestore)]
 ```
+## Kotlin
+
+### Coroutines and Structured Concurrency (Juan Esteban)
+To avoid the **GUI lagging anti-pattern** and ensure a responsive experience, we utilized Kotlin Coroutines to offload intensive tasks and manage concurrency:
+
+- **Dispatchers.IO:** For the SessionManager.kt (SharedPreferences), we explicitly launch coroutines using Dispatchers.IO (during the login success callback). This ensures that disk read/write operations are performed on a dedicated thread pool optimized for I/O, preventing any blocking of the main thread and avoiding Application Not Responding errors.
+- **Room:** By defining database operations as suspend functions and returning Flow in our SessionDao, we leverage Room's native Main-Safe design. Room automatically executes these database transactions on its own background I/O dispatcher.
+- **Lifecycle-Aware Execution:** All coroutines are launched within the viewModelScope. This guarantees that background tasks (such as network monitoring or data fetching) are automatically canceled when the ViewModel is cleared, preventing memory leaks. State updates to the UI safely default to the Main thread.
+```mermaid
+flowchart TD
+    subgraph MAIN["Main Thread (UI)"]
+        A[SessionsViewModel] --> B[viewModelScope.launch]
+        B --> C[Update UI StateFlow]
+        C --> D[SessionsScreen updates]
+    end
+
+    subgraph BACKGROUND["Background Threads (I/O)"]
+        E[NetworkMonitor Flow]
+        F[Room DAO suspend / Flow]
+        G[SessionManager SharedPreferences]
+    end
+
+    B -.->|Dispatchers.IO| G
+    B -.->|Main-Safe| F
+    E -.->|Emits Boolean| B
+```
+
 
 # 5. Local storage
 
