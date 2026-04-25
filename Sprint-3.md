@@ -12,7 +12,8 @@
 | 6 | geolocalization system for cheaking tutors near by   | Daniel Roa | Kotlin                             |
 | 7 | Edit the profile and upload photos with the camera   | Jessica Garay| Flutter    |                      
 | 8 | Booking a session from the detailed tutor page | Juan David P | Flutter |
-| 9 | | | |
+| 9 | Authentication via Sign up and Login                                                                                                                     | Jessica Garay   | Flutter                           |
+| 10 | | | |
                                                             
 
 ---
