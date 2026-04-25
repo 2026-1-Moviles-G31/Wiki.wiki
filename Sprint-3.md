@@ -1,4 +1,6 @@
 # Sprint 3 Deliverable
+
+[Ethics video link](https://youtu.be/8YC0IPGxRNA)
 # 1. List of implemented features (IF)
 | # | Feature                                                                                                                                                  | Member                 | Programming Language / Framework   |
 |:-:|----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|------------------------------------|
