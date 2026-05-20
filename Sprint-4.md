@@ -9,9 +9,10 @@ Here is a summary of the implemented micro-optimizations made for this Sprint
 | Microptimization strategy | Repository / App | Feature involved | Team Member |
 |---|---|---|---|
 | Usage of `const` constructors as much as possible | Flutter | NavigationBar for student and tutor menu | Miguel Reina |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+|  |  |  | Juan David  |
+|  |  |  | Jessica |
+|  |  |  | Juan Esteban |
+|  |  |  | Daniel | 
 
 ## 2.1. Usage of `const` constructors as much as possible (by Miguel Reina)
 
