@@ -15,6 +15,13 @@ Here is a summary of the implemented micro-optimizations made for this Sprint
 
 ## 2.1. Usage of `const` constructors as much as possible (by Miguel Reina)
 
+
+According to the official [Flutter documentation](https://docs.flutter.dev/perf/best-practices), a practical micro-optimization is the usage of `const` for the creation of constant objects. This enables the Flutter engine to not re-render the same widgets/components and saves precious time for the main thread and avoid GUI lags:
+
+<img width="1436" height="auto" alt="image" src="https://github.com/user-attachments/assets/a57ba38e-532a-47f4-a36f-5f93283bf519" />
+
+Thus, we made changes primarily to the navigation bars the app (student navigation bar and tutor navigation bar) since they are one of the UI elements that change the most in our app. 
+
 ---
 # 3. List of implemented features (IF)
 | # | Feature | Member | Programming Language / Framework |
