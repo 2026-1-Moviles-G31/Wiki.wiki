@@ -85,6 +85,9 @@
 
 * [Sprint 3 deliverable](Sprint-3)
 
+<details open>
+<summary> <strong> Sprint 4 </strong> </summary> <br>
+
 * [Sprint 4 deliverable](Sprint-4)
 
 
