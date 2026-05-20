@@ -16,7 +16,7 @@ Here is a summary of the implemented micro-optimizations made for this Sprint
 ## 2.1. Usage of `const` constructors as much as possible (by Miguel Reina)
 
 
-According to the official [Flutter documentation](https://docs.flutter.dev/perf/best-practices), a practical micro-optimization is the usage of `const` for the creation of constant objects. This enables the Flutter engine to not re-render the same widgets/components and saves precious time for the main thread and avoid GUI lags:
+The official [Flutter documentation](https://docs.flutter.dev/perf/best-practices) recommends marking constant objects with const wherever possible. This tells the Flutter engine to skip re-rendering widgets that haven't changed, reducing work on the main thread and keeping the UI smooth
 
 <img width="1436" height="auto" alt="image" src="https://github.com/user-attachments/assets/a57ba38e-532a-47f4-a36f-5f93283bf519" />
 
