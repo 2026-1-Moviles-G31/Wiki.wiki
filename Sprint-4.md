@@ -1,9 +1,9 @@
 # Sprint 4 deliverable
+---
 # 1. Value proposition and justification
----
 
-# 2. Implemented micro-optimizations
 ---
+# 2. Implemented micro-optimizations
 
 Here is a summary of the implemented micro-optimizations made for this Sprint
 | Microptimization strategy | Repository / App | Feature involved | Team Member |
@@ -15,39 +15,38 @@ Here is a summary of the implemented micro-optimizations made for this Sprint
 
 ## 2.1. Usage of `const` constructors as much as possible (by Miguel Reina)
 
-
+---
 # 3. List of implemented features (IF)
 | # | Feature | Member | Programming Language / Framework |
 |:-:|---------|--------|----------------------------------|
 | 1 | Concurrent workers to sync the pending sessions when the app is back online | Juan David Pérez | Flutter |
 | 2 | Booking a session at a specific date and time after fetching the availability slots | Juan David Perez | Flutter  |
 | 3 |   |   |   |                                                        
----
 
+---
 # 4. GUI views implemented
 | # |                 Feature                | Member       | Programming Language |
 |:-:|:--------------------------------------:|--------------|----------------------|
 | 1 | 'Book session' student view | Juan David Pérez | Flutter |
 | 2 |   |   |   |
 | 3 |   |   |   |
----
 
+---
 # 5. Business Questions implemented
 | # | Member | BQ implemented | Answer Location | Subgroup |
 |:-:|--------|----------------|-----------------| -------- |
 | 1 | Juan David Perez | Which subjects show the highest tutoring demand and could become opportunities for academic partnerships? | Analytics Front | Flutter |
 | 2 |   |   |   |   |
 | 3 |   |   |   |   |                                                      
----
 
+---
 # 6. Eventual connectivity strategies
----
 
-# 7. Local storage strategies
 ---
+# 7. Local storage strategies
+
 
 # 8. Multi-threading/Concurrent strategies
-
 ## Flutter - Pending Booking Recovery Worker (Juan David Perez)
 The app implements a concurrent recovery strategy for pending booking request through a dedicated new component called `PendingBookingRecoveryWorker`.
 
