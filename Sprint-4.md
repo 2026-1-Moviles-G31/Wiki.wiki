@@ -5,6 +5,17 @@
 # 2. Implemented micro-optimizations
 ---
 
+Here is a summary of the implemented micro-optimizations made for this Sprint
+| Microptimization strategy | Repository / App | Feature involved | Team Member |
+|---|---|---|---|
+| Usage of `const` constructors as much as possible | Flutter | NavigationBar for student and tutor menu | Miguel Reina |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+## 2.1. Usage of `const` constructors as much as possible (by Miguel Reina)
+
+
 # 3. List of implemented features (IF)
 | # | Feature | Member | Programming Language / Framework |
 |:-:|---------|--------|----------------------------------|
