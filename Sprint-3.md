@@ -15,7 +15,8 @@
 | 9 | Authentication via Sign up and Login                                                                                                                     | Jessica Garay   | Flutter                           |
 | 10 | Implement tutor profile view | Daniel Roa | Kotlin | 
 | 11 | Booking a session from the tutor page or home page| Daniel Roa | Kotlin |
-| 12 | Search Caching Strategy | Daniel Roa | Kotlin |                                                           
+| 12 | Search Caching Strategy | Daniel Roa | Kotlin |     
+| 13 | Session list for upcoming and past | Kotlin |                                                      
 
 ---
 # 2. Eventual Connectivity Strategies
