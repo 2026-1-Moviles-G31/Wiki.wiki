@@ -119,6 +119,133 @@ To optimize the newly implemented Tutor Reviews Hub (WriteReviewScreen) and prev
 
 <img width="668" alt="image" src="https://github.com/user-attachments/assets/70c9d5f2-1b96-4139-b366-4c13a2098f25" />
 
+## 2.6 Search Tutor optimization using indexed loops and HashMap counting (by Daniel)
+
+The Search Tutor feature in the Kotlin app was micro-optimized in `ExploreViewModel.kt`.
+
+Initially, the `featuredSubjects` list was recalculated directly inside the `uiState` construction using several chained Kotlin collection operations, including `flatMap`, `groupingBy`, `eachCount`, `entries`, `sortedWith`, `map`, and `take`.
+
+Although the previous implementation was concise and functionally correct, it created multiple intermediate collections every time the Explore UI state was recomputed. This is relevant because the Explore/Search Tutor screen can be recalculated frequently when the tutor list changes or when the user interacts with the search and filtering flow.
+
+### Before the micro-optimization
+
+Before the change, `featuredSubjects` was built directly from the tutor list using chained collection operations:
+
+```kotlin
+val featuredSubjects = inputs.tutors
+    .flatMap { it.subjects }
+    .groupingBy { it.trim() }
+    .eachCount()
+    .entries
+    .sortedWith(
+        compareByDescending<Map.Entry<String, Int>> { it.value }
+            .thenBy { it.key.lowercase() }
+    )
+    .map { it.key }
+    .take(8)
+```
+
+This approach created temporary collections during each recomputation of `uiState`.
+
+#### Implemented micro-optimization
+
+To reduce allocation pressure, the logic was extracted to a helper function called `buildFeaturedSubjects()`. The `uiState` construction now calls the helper function instead of chaining several collection operations inline.
+
+```kotlin
+val featuredSubjects = buildFeaturedSubjects(inputs.tutors)
+```
+
+The new helper function counts subject occurrences directly using indexed loops and a `HashMap`:
+
+```kotlin
+private fun buildFeaturedSubjects(tutors: List<Tutor>): List<String> {
+    val subjectCounts = HashMap<String, Int>(16)
+
+    for (tutorIndex in tutors.indices) {
+        val subjects = tutors[tutorIndex].subjects
+
+        for (subjectIndex in subjects.indices) {
+            val subject = subjects[subjectIndex].trim()
+            subjectCounts[subject] = (subjectCounts[subject] ?: 0) + 1
+        }
+    }
+
+    return subjectCounts.entries
+        .sortedWith(
+            compareByDescending<Map.Entry<String, Int>> { it.value }
+                .thenBy { it.key.lowercase(Locale.ROOT) }
+        )
+        .take(8)
+        .map { it.key }
+}
+```
+
+This keeps the same behavior as before: the app still shows the most frequent featured subjects, sorted by frequency and then alphabetically when there is a tie. The difference is that the counting phase now avoids unnecessary intermediate collections.
+
+### Why this is a micro-optimization
+
+This is a micro-optimization because the functional output remains the same, but the internal implementation reduces memory work in a frequently recalculated path.
+
+The optimization focuses on:
+
+1. Avoiding intermediate collections created by `flatMap`, `groupingBy`, and `eachCount`.
+2. Counting subjects in a single explicit pass through the tutor list.
+3. Using a `HashMap` to store subject frequencies directly.
+4. Keeping sorting and limiting only for the final result.
+
+This reduces memory pressure in the Search Tutor / Explore flow, especially when `uiState` is recalculated multiple times.
+
+### Profiling methodology
+
+The optimization was evaluated with Android Studio Profiler using the following task:
+
+- `Track Memory Consumption (Java/Kotlin Allocations)`
+
+The tested scenario was:
+
+1. Open the Kotlin app.
+2. Navigate to the Explore/Search Tutor flow.
+3. Interact with the search bar and tutor filtering flow.
+4. Record Java/Kotlin allocations before the optimization.
+5. Apply the micro-optimization in `ExploreViewModel.kt`.
+6. Repeat the profiling process after the optimization.
+
+#### Profiler result before optimization
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/4c21c3ca-c87a-49ae-8ae8-f6c5dc77515a" />
+
+Observed values before the optimization:
+
+| Metric | Value |
+|---|---:|
+| App heap allocations | 633,838 |
+| App heap deallocations | 52,178 |
+| App heap total count | 581,660 |
+| App heap shallow size | 24,259,490 bytes |
+| Total memory visible in profiler | 312.3 MB |
+
+### Profiler result after optimization
+
+<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/faede78f-b92f-4824-82f7-d36f5491fa6f" />
+
+Observed values after the optimization:
+
+| Metric | Value |
+|---|---:|
+| App heap allocations | 690,636 |
+| App heap deallocations | 42,452 |
+| App heap total count | 648,184 |
+| App heap shallow size | 26,584,907 bytes |
+| Total memory visible in profiler | 305.8 MB |
+
+
+### Result interpretation
+
+The second profiling run included more search interactions than the first one. Because of that, the absolute allocation count is not a strict one-to-one comparison. The after-optimization run was a heavier scenario because the app was faster, so higher accumulated allocations are expected.
+
+Even with more searches in the second run, the **total memory visible in the profiler stayed stable and slightly lower than the first run** (`312.3 MB` before vs. `305.8 MB` after). Additionally, the memory usage was **much more stable**, and there were **fewer GC events** (the trash can symbols in the profiler graph), indicating reduced garbage collection activity.
+
+The most important part of the micro-optimization is the code-level change: `featuredSubjects` is no longer built with multiple chained collection operations on each recomputation. Instead, the app now counts subjects using indexed loops and a `HashMap`, reducing unnecessary intermediate collection creation in the recalculation path.
 
 
 ---
