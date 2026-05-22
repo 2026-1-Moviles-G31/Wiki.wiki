@@ -14,7 +14,9 @@ Here is a summary of the implemented micro-optimizations made for this Sprint
 | Usage of onChangedEnd for the price range bar | Flutter | Home page and it price range | Juan David |
 |  |  |  | Jessica |
 |  |  |  | Juan Esteban |
-|  |  |  | Daniel | 
+| Search optimization using indexed loops, preallocated HashMap, and normalized query caching to reduce intermediate collections, GC pressure, and CPU overhead  | Kotlin | Tutor search and filtering (ExploreViewModel) | Daniel | 
+
+
 
 ## 2.1. Usage of `const` constructors as much as possible (by Miguel Reina)
 
