@@ -1,5 +1,4 @@
-# Sprint 4 deliverable
----
+
 # 1. Value proposition and justification
 
 ### **Value Proposition**
