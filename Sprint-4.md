@@ -25,7 +25,9 @@ The implemented features directly support this proposition. Login and signup wit
 
 #### Kotlin app
 
+<img src="https://github.com/user-attachments/assets/b3459541-f6a4-476c-9958-31ecb9731d40" width="400"/>
 
+<img src="https://github.com/user-attachments/assets/f65e8dc4-3899-41a0-b401-95c7924c398e" width="400"/>
 
 ---
 # 2. Implemented micro-optimizations
