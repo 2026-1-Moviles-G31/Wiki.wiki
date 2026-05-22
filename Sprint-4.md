@@ -85,6 +85,7 @@ This improve the performance in the same way as subsection 2.3. because it would
 | 1 | 'Book session' student view | Juan David Pérez | Flutter |
 | 2 |  'Write Review' Dialog | Juan Esteban Lopez  | Kotlin  |
 | 3 |  Tutor Reviews Hub | Juan Esteban Lopez  | Kotlin  |
+| 4 |                                         |          |
 
 ---
 # 5. Business Questions implemented
@@ -97,8 +98,24 @@ This improve the performance in the same way as subsection 2.3. because it would
 ---
 # 6. Eventual connectivity strategies
 
+## Kotlin
+
+### Offline Reviews Sync (Juan Esteban)
+
+To handle poor or non-existent network conditions when a student submits a review, the app implements a reactive eventual connectivity strategy.
+
+1. Network Monitoring: A NetworkMonitor constantly observes the device's connectivity status through a Kotlin StateFlow.
+2. Action Interception: When a review is submitted, the ReviewRepositoryImpl checks the current network state. If offline, the request is intercepted and redirected to the local database instead of failing.
+3. Automatic Recovery: As soon as the NetworkMonitor detects that the device is back online, it triggers syncPendingReviews(). This function reads all pending operations from the local storage, pushes them to Firestore, and safely deletes the local copies only after a successful upload.
+
 ---
 # 7. Local storage strategies
+
+## Kotlin
+
+### Room Database for Pending Operations (Juan Esteban)
+
+Local storage is strictly utilized as a safety net for eventual connectivity. Using the Room Persistence Library, a pending_reviews table was created via the ReviewEntity. It temporarily stores the complete domain model (including studentId, tutorId, sessionId, and createdAt). This ensures that no data integrity is lost while the device is offline, allowing the app to perfectly reconstruct the NoSQL DTOs once connectivity is restored.
 
 
 # 8. Multi-threading/Concurrent strategies
@@ -166,6 +183,19 @@ flowchart TD
 
     N --> O[Finish worker execution]
 ```
+
+## Kotlin
+
+### Parallel Client-Side Joins for NoSQL (Juan Esteban)
+
+In NoSQL databases like Firestore, data is denormalized. The reviews collection only stores the studentId, meaning the UI needs to resolve the actual names before rendering the Hub.
+To prevent UI blocking and optimize network calls, a concurrent fetch strategy was implemented using Kotlin Coroutines (async / await):
+
+1. A callbackFlow listens to real-time review updates.
+2. Upon receiving documents, a new coroutineScope extracts all unique studentIds using a Set.
+3. It launches parallel async requests to the users collection to resolve all names simultaneously.
+4. Only when all concurrent tasks finish, the repository maps the data to the Domain model and uses send() to safely deliver the fully populated list to the UI thread.
+
 ---
 
 # 9. Caching strategies
