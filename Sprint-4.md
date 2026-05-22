@@ -102,6 +102,8 @@ To optimize the newly implemented Tutor Reviews Hub (WriteReviewScreen) and prev
 | 2 |  'Write Review' Dialog | Juan Esteban Lopez  | Kotlin  |
 | 3 |  Tutor Reviews Hub | Juan Esteban Lopez  | Kotlin  |
 | 4 |                                         |          |
+| 5 | Availability slot in tutor view | Miguel Reina | Flutter |
+| 6 | Sessions in tutor view | Miguel Reina | Flutter |
 
 ---
 # 5. Business Questions implemented
