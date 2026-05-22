@@ -81,7 +81,8 @@ As stated in the Android documentation, when rendering dynamic lists using a Laz
 
 To optimize the newly implemented Tutor Reviews Hub (WriteReviewScreen) and prevent future rendering bottlenecks when scrolling through extensive feedback logs, we explicitly assigned the document's unique Firestore ID as the key parameter in the items block. This guarantees stable structural identity. By doing this, the Compose runtime can track the exact instance of each review card, bypassing the composition phase entirely for rows whose data hasn't changed.
 
-<img width="668" height="652" alt="image" src="https://github.com/user-attachments/assets/360fac54-d6c1-48f8-ada4-747a65369c58" />
+<img width="668" height="652" alt="image" src="https://github.com/user-attachments/assets/70c9d5f2-1b96-4139-b366-4c13a2098f25" />
+
 
 
 ---
