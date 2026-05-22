@@ -257,7 +257,8 @@ The most important part of the micro-optimization is the code-level change: `fea
 | 3 | Offline-first Tutor Reviews Hub with eventual connectivity sync | Juan Esteban Lopez  | Kotlin |
 | 4 | Session Lifecycle Management | Juan Esteban Lopez | Kotlin |
 | 5 | Availability slots choosing for tutors | Miguel Reina | Flutter |
-| 6 | History sessions for tutors | Miguel Reina | Flutter |                                                            
+| 6 | History sessions for tutors | Miguel Reina | Flutter |
+| 7 | Offline-first Session Booking with eventual connectivity sync | Daniel Roa Uribe | Kotlin |                                                            
 
 ---
 # 4. GUI views implemented
