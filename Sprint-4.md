@@ -243,7 +243,7 @@ Observed values after the optimization:
 
 The second profiling run included more search interactions than the first one. Because of that, the absolute allocation count is not a strict one-to-one comparison. The after-optimization run was a heavier scenario because the app was faster, so higher accumulated allocations are expected.
 
-Even with more searches in the second run, the **total memory visible in the profiler stayed stable and slightly lower than the first run** (`312.3 MB` before vs. `305.8 MB` after). Additionally, the memory usage was **much more stable**, and there were **fewer GC events** (the trash can symbols in the profiler graph), indicating reduced garbage collection activity.
+Even with more searches in the second run, the total memory visible in the profiler stayed stable and slightly lower than the first run (`312.3 MB` before vs. `305.8 MB` after). Additionally, the memory usage was much more stable, and there were fewer GC events, indicating reduced garbage collection activity.
 
 The most important part of the micro-optimization is the code-level change: `featuredSubjects` is no longer built with multiple chained collection operations on each recomputation. Instead, the app now counts subjects using indexed loops and a `HashMap`, reducing unnecessary intermediate collection creation in the recalculation path.
 
