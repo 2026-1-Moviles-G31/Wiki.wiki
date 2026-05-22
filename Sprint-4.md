@@ -129,7 +129,8 @@ To optimize the newly implemented Tutor Reviews Hub (WriteReviewScreen) and prev
 | 2 | Booking a session at a specific date and time after fetching the availability slots | Juan David Perez | Flutter  |
 | 3 | Offline-first Tutor Reviews Hub with eventual connectivity sync | Juan Esteban Lopez  | Kotlin |
 | 4 | Session Lifecycle Management | Juan Esteban Lopez | Kotlin |
-| 5 | Availability slots choosing for tutors | Miguel Reina | Flutter |                                                          
+| 5 | Availability slots choosing for tutors | Miguel Reina | Flutter |
+| 6 | History sessions for tutors | Miguel Reina | Flutter |                                                            
 
 ---
 # 4. GUI views implemented
@@ -146,7 +147,7 @@ To optimize the newly implemented Tutor Reviews Hub (WriteReviewScreen) and prev
 | # | Member | BQ implemented | Answer Location | Subgroup |
 |:-:|--------|----------------|-----------------| -------- |
 | 1 | Juan David Perez | Which subjects show the highest tutoring demand and could become opportunities for academic partnerships? | Analytics Front | Flutter |
-| 2 |   |   |   |   |
+| 2 | Miguel Arturo Reina  |  What is the average revenue generated per tutor in the last month? | Analytics Front  |  Flutter |
 | 3 |   |   |   |   |                                                      
 
 ---
