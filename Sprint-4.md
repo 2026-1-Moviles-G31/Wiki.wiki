@@ -26,16 +26,25 @@ The official [Flutter documentation](https://docs.flutter.dev/perf/best-practice
 
 Thus, we made changes primarily to the navigation bars the app (student navigation bar and tutor navigation bar) since they are one of the UI elements that change the most in our app. 
 
+
+#### Code Before
+<img width="437" height="769" alt="image" src="https://github.com/user-attachments/assets/0865b056-d6a4-4853-a49c-c8f31b189721" />
+
+#### Code Now
+
+<img width="642" alt="image" src="https://github.com/user-attachments/assets/914cfb2c-0da5-4e7f-ab85-81c224a7897d" />
+
+
 ## 2.2. Usage of `wait` to load the upcoming and history sessions non-sequentially (Juan David)
 [Video for subsections 2.2. - 2.3. - 2.4.](https://youtu.be/dSx85fVS4ac?si=5c0rLBVbiVvoi8BC)
 
 Initially the application was loading sequentially the upcoming sessions and then the history sessions, causing a little delay since history had to wait for upcoming to load:
 
-<img width="572" height="355" alt="image" src="https://github.com/user-attachments/assets/f71c37a3-0260-4e51-b82a-f565ef80da79" />
+<img width="572" alt="image" src="https://github.com/user-attachments/assets/f71c37a3-0260-4e51-b82a-f565ef80da79" />
 
 To micro-optimize this, it was decided that it would be better to load both of the concurrently using `wait` as shown in the following snippet:
 
-<img width="545" height="361" alt="image" src="https://github.com/user-attachments/assets/9ed67c73-fb9b-4cc2-aa5c-1d27076de5b0" />
+<img width="545" alt="image" src="https://github.com/user-attachments/assets/9ed67c73-fb9b-4cc2-aa5c-1d27076de5b0" />
 
 So now the app would fetch both of them at the same time reducing delay.
 
@@ -44,17 +53,17 @@ So now the app would fetch both of them at the same time reducing delay.
 
 When the searching bar was used, the application would to start to look for what was being typed right away:
 
-<img width="646" height="400" alt="image" src="https://github.com/user-attachments/assets/7425c589-a02d-4d14-88de-2c3c1d6a4fa3" />
+<img width="646" alt="image" src="https://github.com/user-attachments/assets/7425c589-a02d-4d14-88de-2c3c1d6a4fa3" />
 
 This could affect the performance in a bad way since it would try to search as soon as something is typed, even when there is typos or there is a fast typing; overlapping several searches. To avoid this, it was decided a debunker had to be implemented so the searches would delay 300ms on every typed letter allowing the user to finish typing what it is searching for or correct typos. This was implemented in the following way:
 
 1. A Timer was declared at the start of the class (and also its disposition).
 
-<img width="545" height="491" alt="image" src="https://github.com/user-attachments/assets/c69ac104-d5e8-4add-9af0-2e733b9b96b8" />
+<img width="545" alt="image" src="https://github.com/user-attachments/assets/c69ac104-d5e8-4add-9af0-2e733b9b96b8" />
 
 2. A timer cancel every time a letter is typed, and restart its 300ms. Once it is done, the query proceeds.
 
-<img width="674" height="298" alt="image" src="https://github.com/user-attachments/assets/feda1e5b-3ee0-40e7-94ff-914c8fca3744" />
+<img width="674" alt="image" src="https://github.com/user-attachments/assets/feda1e5b-3ee0-40e7-94ff-914c8fca3744" />
 
 This reduces the cpu used on every query since it will not be searching after every letter is typed, but it will wait for a bit.
 
@@ -63,11 +72,11 @@ This reduces the cpu used on every query since it will not be searching after ev
 
 Initially, when the price range bar was used, it would start to filter after every single pixel of movement, since it was acting onChange:
 
-<img width="633" height="206" alt="image" src="https://github.com/user-attachments/assets/9dd86593-1541-40a7-82cb-55efde5e6394" />
+<img width="633" alt="image" src="https://github.com/user-attachments/assets/9dd86593-1541-40a7-82cb-55efde5e6394" />
 
 But with this micro-optimization, the price range bar will wait until the onChangeEnd to start the query:
 
-<img width="657" height="207" alt="image" src="https://github.com/user-attachments/assets/6ad516a6-3146-4f0b-8449-4e5b0fbe612e" />
+<img width="657" alt="image" src="https://github.com/user-attachments/assets/6ad516a6-3146-4f0b-8449-4e5b0fbe612e" />
 
 This improve the performance in the same way as subsection 2.3. because it would make the query to wait for a bit before it starts, stopping unnecessary queries.
 
@@ -77,11 +86,11 @@ Following the official [Jetpack Compose Performance Best Practices](https://deve
 
 As stated in the Android documentation, when rendering dynamic lists using a LazyColumn without an explicit key, the runtime defaults to tracking items by their positional index. If an item changes its state, or if new data streams in (e.g., when the real-time Firestore listener pushes a new student review to the UI), Compose is forced to unnecessarily recompose the entire list.
 
-<img width="1097" height="540" alt="image" src="https://github.com/user-attachments/assets/85ec5610-ca60-4e64-8017-38864ed4bafe" />
+<img width="1097" alt="image" src="https://github.com/user-attachments/assets/85ec5610-ca60-4e64-8017-38864ed4bafe" />
 
 To optimize the newly implemented Tutor Reviews Hub (WriteReviewScreen) and prevent future rendering bottlenecks when scrolling through extensive feedback logs, we explicitly assigned the document's unique Firestore ID as the key parameter in the items block. This guarantees stable structural identity. By doing this, the Compose runtime can track the exact instance of each review card, bypassing the composition phase entirely for rows whose data hasn't changed.
 
-<img width="668" height="652" alt="image" src="https://github.com/user-attachments/assets/70c9d5f2-1b96-4139-b366-4c13a2098f25" />
+<img width="668" alt="image" src="https://github.com/user-attachments/assets/70c9d5f2-1b96-4139-b366-4c13a2098f25" />
 
 
 
