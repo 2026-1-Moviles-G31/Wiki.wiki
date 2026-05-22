@@ -276,7 +276,7 @@ The most important part of the micro-optimization is the code-level change: `fea
 |:-:|--------|----------------|-----------------| -------- |
 | 1 | Juan David Perez | Which subjects show the highest tutoring demand and could become opportunities for academic partnerships? | Analytics Front | Flutter |
 | 2 | Miguel Arturo Reina  |  What is the average revenue generated per tutor in the last month? | Analytics Front  |  Flutter |
-| 3 |   |   |   |   |                                                      
+| 3 | Daniel Roa Uribe  | How many days without attending a session | Home Page | Kotlin |                                                      
 
 ---
 # 6. Eventual connectivity strategies
