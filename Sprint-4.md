@@ -268,6 +268,7 @@ The most important part of the micro-optimization is the code-level change: `fea
 | 3 |  Tutor Reviews Hub | Juan Esteban Lopez  | Kotlin  |
 | 4 | Availability slot in tutor view | Miguel Reina | Flutter |
 | 5 | Sessions in tutor view | Miguel Reina | Flutter |
+| 6 | History in sessions view | Daniel Roa | Kotlin |
 
 ---
 # 5. Business Questions implemented
