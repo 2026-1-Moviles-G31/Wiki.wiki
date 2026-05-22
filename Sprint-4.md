@@ -71,6 +71,19 @@ But with this micro-optimization, the price range bar will wait until the onChan
 
 This improve the performance in the same way as subsection 2.3. because it would make the query to wait for a bit before it starts, stopping unnecessary queries.
 
+## 2.5 Usage of unique key parameters in LazyColumn to prevent redundant UI recompositions (by Juan Esteban)
+
+Following the official [Jetpack Compose Performance Best Practices](https://developer.android.com/develop/ui/compose/performance/bestpractices), we implemented a proactive UI micro-optimization for our newly created dynamic lists.
+
+As stated in the Android documentation, when rendering dynamic lists using a LazyColumn without an explicit key, the runtime defaults to tracking items by their positional index. If an item changes its state, or if new data streams in (e.g., when the real-time Firestore listener pushes a new student review to the UI), Compose is forced to unnecessarily recompose the entire list.
+
+<img width="1097" height="540" alt="image" src="https://github.com/user-attachments/assets/85ec5610-ca60-4e64-8017-38864ed4bafe" />
+
+To optimize the newly implemented Tutor Reviews Hub (WriteReviewScreen) and prevent future rendering bottlenecks when scrolling through extensive feedback logs, we explicitly assigned the document's unique Firestore ID as the key parameter in the items block. This guarantees stable structural identity. By doing this, the Compose runtime can track the exact instance of each review card, bypassing the composition phase entirely for rows whose data hasn't changed.
+
+<img width="668" height="652" alt="image" src="https://github.com/user-attachments/assets/360fac54-d6c1-48f8-ada4-747a65369c58" />
+
+
 ---
 # 3. List of implemented features (IF)
 | # | Feature | Member | Programming Language / Framework |
