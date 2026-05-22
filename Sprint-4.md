@@ -13,7 +13,7 @@ Here is a summary of the implemented micro-optimizations made for this Sprint
 | Implementation of a 300ms debouncer for the typing search bar | Flutter | Home page and its search | Juan David |
 | Usage of onChangedEnd for the price range bar | Flutter | Home page and it price range | Juan David |
 |  |  |  | Jessica |
-|  |  |  | Juan Esteban |
+| Usage of unique key parameters in LazyColumn to prevent redundant UI recompositions | Kotlin | Reviews Hub | Juan Esteban |
 | Search optimization using indexed loops, preallocated HashMap, and normalized query caching to reduce intermediate collections, GC pressure, and CPU overhead  | Kotlin | Tutor search and filtering (ExploreViewModel) | Daniel | 
 
 
