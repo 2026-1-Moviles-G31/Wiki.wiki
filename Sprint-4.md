@@ -127,8 +127,9 @@ To optimize the newly implemented Tutor Reviews Hub (WriteReviewScreen) and prev
 |:-:|---------|--------|----------------------------------|
 | 1 | Concurrent workers to sync the pending sessions when the app is back online | Juan David Pérez | Flutter |
 | 2 | Booking a session at a specific date and time after fetching the availability slots | Juan David Perez | Flutter  |
-| 3 |  Offline-first Tutor Reviews Hub with eventual connectivity sync | Juan Esteban Lopez  | Kotlin |
-| 4 | Session Lifecycle Management | Juan Esteban Lopez | Kotlin |                                                        
+| 3 | Offline-first Tutor Reviews Hub with eventual connectivity sync | Juan Esteban Lopez  | Kotlin |
+| 4 | Session Lifecycle Management | Juan Esteban Lopez | Kotlin |
+| 5 | Availability slots choosing for tutors | Miguel Reina | Flutter |                                                          
 
 ---
 # 4. GUI views implemented
@@ -137,9 +138,8 @@ To optimize the newly implemented Tutor Reviews Hub (WriteReviewScreen) and prev
 | 1 | 'Book session' student view | Juan David Pérez | Flutter |
 | 2 |  'Write Review' Dialog | Juan Esteban Lopez  | Kotlin  |
 | 3 |  Tutor Reviews Hub | Juan Esteban Lopez  | Kotlin  |
-| 4 |                                         |          |
-| 5 | Availability slot in tutor view | Miguel Reina | Flutter |
-| 6 | Sessions in tutor view | Miguel Reina | Flutter |
+| 4 | Availability slot in tutor view | Miguel Reina | Flutter |
+| 5 | Sessions in tutor view | Miguel Reina | Flutter |
 
 ---
 # 5. Business Questions implemented
