@@ -2,25 +2,29 @@
 ---
 # 1. Value proposition and justification
 
-**Value Proposition**
+### **Value Proposition**
 
 Our app connects students with tutors in a fast, safe, and informed way. Unlike generic messaging platforms or informal word-of-mouth referrals, we offer a dedicated space where students can discover tutors, view their profiles, book sessions, and rate their experience, all from their phones. The core value we deliver is reducing friction in the tutor-finding process while building trust through transparency and accountability.
 
 
-**Justification**
+### **Justification**
 
 The implemented features directly support this proposition. Login and signup with session persistence (via SharedPreferences and a local Room database) ensure users stay connected and have a smooth experience from the first open. The tutor search and tutor profile views address the student's core need: finding the right person quickly with enough information to decide. The session booking flow closes the loop from discovery to commitment. The offline banner and network monitor show a commitment to reliability even in poor connectivity conditions, which matters in real student environments. Feature tracking and crash analytics (sent to Firestore) allow the team to understand usage patterns and prioritize improvements based on real data, which supports our data-driven approach. The tutor conversion rate business question ties directly to revenue viability: if students who view a tutor profile actually book a session, the platform sustains itself. A freemium or commission-based revenue model, where the platform takes a percentage of paid sessions or charges tutors a subscription for visibility, is supported by this funnel data.
 
-**Screenshots**
+### **Screenshots**
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/1a36dc28-dd2f-4542-9f83-8053047a8da6" />
+#### Flutter app
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/1a36dc28-dd2f-4542-9f83-8053047a8da6" />
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/455a9104-6fb6-4c25-b757-5a7c568050f7" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/455a9104-6fb6-4c25-b757-5a7c568050f7" />
 
 
+#### Analytics Dashboard
 <img width="1837" alt="image" src="https://github.com/user-attachments/assets/cddf41b3-e411-4af5-adb9-53945033d6bc" />
 
 <img width="1837" alt="image" src="https://github.com/user-attachments/assets/2e684d80-b0ee-4264-a502-bad560b0615e" />
+
+#### Kotlin app
 
 
 
