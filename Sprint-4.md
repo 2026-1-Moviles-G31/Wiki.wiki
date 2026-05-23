@@ -71,7 +71,7 @@ Notice there is a peak latency due to the build method, each time the user press
 
 Notice now, there is only one high latency peak (because of the GUI specific page creation) but the other peaks of high latency are gone. 
 
-## 3.2. Usage of `wait` to load the upcoming and history sessions non-sequentially (Juan David)
+## 3.2. Usage of `wait` to load the upcoming and history sessions non-sequentially (by Miguel, Juan David, Jessica)
 [Video for subsections 2.2. - 2.3. - 2.4.](https://youtu.be/dSx85fVS4ac?si=5c0rLBVbiVvoi8BC)
 
 Initially the application was loading sequentially the upcoming sessions and then the history sessions, causing a little delay since history had to wait for upcoming to load:
