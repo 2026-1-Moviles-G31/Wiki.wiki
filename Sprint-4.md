@@ -303,6 +303,7 @@ The most important part of the micro-optimization is the code-level change: `fea
 To successfully acomplish this item from the deliverable, some additional sections are presented so that the content is complete. The other sections can be found before this one. 
 
 ## 7.1 Complete list of functionalities
+
 | Functionality | Sprint | Member |
 |---|---|---|
 | **[Kotlin] User Login** | Sprint 2 | Juaneslot01 |
@@ -311,10 +312,12 @@ To successfully acomplish this item from the deliverable, some additional sectio
 | **[Flutter] Bottom navigation bar** | Sprint 2 | mreinaroca (Miguel) |
 | **[Flutter] Feature and tab interaction tracking** | Sprint 2 | mreinaroca (Miguel) |
 | **[Flutter] List of tutors component** | Sprint 2 | Jssoff |
+| **[Flutter] Edit profile and upload photos with camera** | Sprint 2 | Jssoff |
+| **[Flutter] Authentication via Sign Up and Login** | Sprint 3 | Jssoff |
 | **[Flutter] Context-aware Light/Dark mode theme** | Sprint 2 | iamdavidpd |
 | **[Flutter] Biometric login (fingerprint/face)** | Sprint 2 | iamdavidpd |
 | **[Flutter] Analytics back-end connection** | Sprint 2 | mreinaroca (Miguel) |
-| **[Kotlin] Backend integration ** | Sprint 3 | Juaneslot01 |
+| **[Kotlin] Backend integration** | Sprint 3 | Juaneslot01 |
 | **[Kotlin] User session persistence (SharedPreferences)** | Sprint 3 | Juaneslot01 |
 | **[Kotlin] Session booking flow** | Sprint 3 | Juaneslot01 |
 | **[Kotlin] Network connectivity monitor** | Sprint 3 | DanielRoaUribe |
@@ -329,6 +332,12 @@ To successfully acomplish this item from the deliverable, some additional sectio
 | **[Flutter] Availability slots selection for tutors** | Sprint 4 | mreinaroca (Miguel Reina) |
 | **[Flutter] Tutor session history view** | Sprint 4 | mreinaroca (Miguel Reina) |
 | **[Kotlin] Session booking with eventual connectivity sync** | Sprint 4 | DanielRoaUribe (Daniel Roa Uribe) |
+| **[Flutter] Tutor Home View** | Sprint 4 | Jssoff |
+| **[Flutter] Tutor Statistics Dashboard** | Sprint 4 | Jssoff |
+| **[Flutter] Tutor Review Management View** | Sprint 4 | Jssoff |
+| **[Flutter] Tutor Review Form** | Sprint 4 | Jssoff |
+| **[Flutter] Create and Edit Tutor Reviews** | Sprint 4 | Jssoff |
+
 
 ## 7.2 Complete list of BQ
 
