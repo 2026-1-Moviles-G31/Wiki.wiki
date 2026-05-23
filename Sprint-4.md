@@ -349,7 +349,18 @@ To handle poor or non-existent network conditions when a student submits a revie
 1. Network Monitoring: A NetworkMonitor constantly observes the device's connectivity status through a Kotlin StateFlow.
 2. Action Interception: When a review is submitted, the ReviewRepositoryImpl checks the current network state. If offline, the request is intercepted and redirected to the local database instead of failing.
 3. Automatic Recovery: As soon as the NetworkMonitor detects that the device is back online, it triggers syncPendingReviews(). This function reads all pending operations from the local storage, pushes them to Firestore, and safely deletes the local copies only after a successful upload.
+  
+#### Offline Tutor Booking Sync (Daniel Roa) 
 
+To support unreliable or unavailable network conditions during tutor session booking, the app implements an eventual connectivity strategy focused on preserving user actions and synchronizing them automatically when possible.
+
+Network Monitoring: A `NetworkMonitor` continuously observes connectivity changes through a Kotlin `Flow`, allowing the app to react as soon as the device goes offline or comes back online.  
+
+Action Interception: When a student attempts to book a tutor session, the `SessionRepositoryImpl` first evaluates the current network state. If the device is online, it tries to perform the remote booking immediately. If the device is offline, or the request fails due to temporary network issues such as connection loss or timeout, the booking is not discarded. Instead, it is stored locally as a pending operation.  
+
+Automatic Recovery: Once the `NetworkMonitor` detects that connectivity has been restored, the repository automatically triggers the synchronization process for all pending booking requests. Each pending operation is retried against Firestore. If the booking succeeds, its status is updated to `CONFIRMED`. If the slot is no longer available, it is marked as `FAILED`. If the retry still fails due to temporary network issues, it remains `PENDING` for a future retry.  
+
+State Safety: The strategy guarantees that a booking is never shown as confirmed before the remote operation actually succeeds. Clear sync states such as `PENDING`, `SYNCING`, `CONFIRMED`, and `FAILED` are exposed to the UI so the student always sees the real status of the request.
 
 ## 7.4 Local storage strategies
 
@@ -359,6 +370,13 @@ To handle poor or non-existent network conditions when a student submits a revie
 
 Local storage is strictly utilized as a safety net for eventual connectivity. Using the Room Persistence Library, a pending_reviews table was created via the ReviewEntity. It temporarily stores the complete domain model (including studentId, tutorId, sessionId, and createdAt). This ensures that no data integrity is lost while the device is offline, allowing the app to perfectly reconstruct the NoSQL DTOs once connectivity is restored.
 
+#### Room Database for Pending Booking Requests (Daniel Roa)
+
+Local storage is used as a persistence layer for booking operations that cannot be completed immediately due to connectivity problems. Using the Room Persistence Library, a `booking_requests` table was added through the `BookingRequestEntity`.  
+
+This entity stores the essential booking information required to reconstruct and retry the operation later, including `sessionId`, `studentId`, `tutorId`, `subject`, `sessionDate`, `startTime`, `endTime`, and the local synchronization status. It also stores metadata such as update timestamps and failure messages when needed.  
+
+This approach ensures that booking requests are never lost when the device is offline. It also allows the app to preserve the correct booking lifecycle locally, so pending and failed operations can still be displayed in the Sessions screen until they are either successfully synchronized or permanently rejected by business rules.
 
 ## 7.5 Multi-threading/Concurrent strategies
 ### Flutter - Pending Booking Recovery Worker (Juan David Perez)
