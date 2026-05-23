@@ -90,6 +90,14 @@
 <summary> <strong> Sprint 4 </strong> </summary> <br>
 
 * [Sprint 4 deliverable](Sprint-4)
+1. [Ethics video](Micro-Sprint-7#1-value-proposition)
+2. [Value Proposition and justification](https://github.com/2026-1-Moviles-G31/Wiki/wiki/Sprint-4#2-value-proposition-and-justification)
+3. [Implemented Micro-optimizations](https://github.com/2026-1-Moviles-G31/Wiki/wiki/Sprint-4#3-implemented-micro-optimizations)
+4. [List of implemented features](https://github.com/2026-1-Moviles-G31/Wiki/wiki/Sprint-4#4-list-of-implemented-features-if)
+5. [GUI implemented](https://github.com/2026-1-Moviles-G31/Wiki/wiki/Sprint-4#5-gui-views-implemented)
+6. [Business Questions Implemented](https://github.com/2026-1-Moviles-G31/Wiki/wiki/Sprint-4#6-business-questions-implemented)
+7. [Functionalities and design details](https://github.com/2026-1-Moviles-G31/Wiki/wiki/Sprint-4#7-functionalities-and-design-details)
+
 
 </details>
 
