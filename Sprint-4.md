@@ -212,7 +212,7 @@ The tested scenario was:
 
 #### Profiler result before optimization
 
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/4c21c3ca-c87a-49ae-8ae8-f6c5dc77515a" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/4c21c3ca-c87a-49ae-8ae8-f6c5dc77515a" />
 
 Observed values before the optimization:
 
@@ -226,7 +226,7 @@ Observed values before the optimization:
 
 ### Profiler result after optimization
 
-<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/faede78f-b92f-4824-82f7-d36f5491fa6f" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/faede78f-b92f-4824-82f7-d36f5491fa6f" />
 
 Observed values after the optimization:
 
