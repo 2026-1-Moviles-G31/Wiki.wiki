@@ -1,5 +1,7 @@
 # 1. Ethics video 
 
+[_Ethics video link_](https://youtu.be/zvO4ldyyZ_E?si=xM5WzK_sjKiaC7qY)
+
 # 2. Value proposition and justification
 
 ### **Value Proposition**
