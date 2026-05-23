@@ -58,6 +58,11 @@ Thus, we made changes primarily to the navigation bars the app (student navigati
 #### Code Before
 <img width="437" height="769" alt="image" src="https://github.com/user-attachments/assets/0865b056-d6a4-4853-a49c-c8f31b189721" />
 
+Notice there is a peak latency due to the build method, each time the user presses a different tab:
+
+<img width="1914" height="auto" alt="image" src="https://github.com/user-attachments/assets/7a1ef641-0a54-4f00-8be3-22439fa4faa0" />
+
+
 #### Code Now
 
 <img width="642" alt="image" src="https://github.com/user-attachments/assets/914cfb2c-0da5-4e7f-ab85-81c224a7897d" />
