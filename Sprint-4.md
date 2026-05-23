@@ -306,40 +306,40 @@ To successfully acomplish this item from the deliverable, some additional sectio
 
 | Functionality | Sprint | Member |
 |---|---|---|
-| **[Kotlin] User Login** | Sprint 2 | Juaneslot01 |
-| **[Kotlin] User Sign Up** | Sprint 2 | Juaneslot01 |
-| **[Kotlin] User profile view with location** | Sprint 2 | DanielRoaUribe |
+| **[Kotlin] User Login** | Sprint 2 | Juaneslot01 (Juan Esteban) |
+| **[Kotlin] User Sign Up** | Sprint 2 | Juaneslot01 (Juan Esteban) |
+| **[Kotlin] User profile view with location** | Sprint 2 | DanielRoaUribe (Daniel Roa Uribe) |
 | **[Flutter] Bottom navigation bar** | Sprint 2 | mreinaroca (Miguel) |
 | **[Flutter] Feature and tab interaction tracking** | Sprint 2 | mreinaroca (Miguel) |
-| **[Flutter] List of tutors component** | Sprint 2 | Jssoff |
-| **[Flutter] Edit profile and upload photos with camera** | Sprint 2 | Jssoff |
-| **[Flutter] Authentication via Sign Up and Login** | Sprint 3 | Jssoff |
-| **[Flutter] Context-aware Light/Dark mode theme** | Sprint 2 | iamdavidpd |
-| **[Flutter] Biometric login (fingerprint/face)** | Sprint 2 | iamdavidpd |
+| **[Flutter] List of tutors component** | Sprint 2 | Jssoff (Jessica) |
+| **[Flutter] Edit profile and upload photos with camera** | Sprint 2 | Jssoff (Jessica) |
+| **[Flutter] Context-aware Light/Dark mode theme** | Sprint 2 | iamdavidpd (Juan David Pérez) |
+| **[Flutter] Biometric login (fingerprint/face)** | Sprint 2 | iamdavidpd (Juan David Pérez) |
 | **[Flutter] Analytics back-end connection** | Sprint 2 | mreinaroca (Miguel) |
-| **[Kotlin] Backend integration** | Sprint 3 | Juaneslot01 |
-| **[Kotlin] User session persistence (SharedPreferences)** | Sprint 3 | Juaneslot01 |
-| **[Kotlin] Session booking flow** | Sprint 3 | Juaneslot01 |
-| **[Kotlin] Network connectivity monitor** | Sprint 3 | DanielRoaUribe |
-| **[Kotlin] Offline banner (UX)** | Sprint 3 | DanielRoaUribe |
+| **[Kotlin] Backend integration** | Sprint 3 | Juaneslot01 (Juan Esteban) |
+| **[Kotlin] User session persistence (SharedPreferences)** | Sprint 3 | Juaneslot01 (Juan Esteban) |
+| **[Kotlin] Session booking flow** | Sprint 3 | Juaneslot01 (Juan Esteban) |
+| **[Kotlin] Network connectivity monitor** | Sprint 3 | DanielRoaUribe (Daniel Roa Uribe) |
+| **[Kotlin] Offline banner (UX)** | Sprint 3 | DanielRoaUribe (Daniel Roa Uribe) |
+| **[Flutter] Authentication via Sign Up and Login** | Sprint 3 | Jssoff (Jessica) |
+| **[Flutter] Local storage for tutor listing, filtering, and authentication features** | Sprint 3 | Jssoff (Jessica) |
+| **[Flutter] Multithreading for tutor-related functionalities** | Sprint 3 | Jssoff (Jessica) |
+| **[Flutter] Eventual connectivity sync strategies for tutor and authentication flows** | Sprint 3 | Jssoff (Jessica) |
 | **[Flutter] Local database for usage tracking (replaces SharedPreferences)** | Sprint 3 | mreinaroca (Miguel) |
 | **[Flutter] Multithreading (worker isolate) for UsageAnalyticsTracking** | Sprint 3 | mreinaroca (Miguel) |
-| **[Flutter] Offline-First Session Booking (eventual connectivity sync)** | Sprint 3 | iamdavidpd |
-| **[Flutter] Local storage for tutor listing, filtering, and authentication features** | Sprint 3 | Jssoff |
-| **[Flutter] Multithreading for tutor-related functionalities** | Sprint 3 | Jssoff |
-| **[Flutter] Eventual connectivity sync strategies for tutor and authentication flows** | Sprint 3 | Jssoff |
+| **[Flutter] Offline-First Session Booking (eventual connectivity sync)** | Sprint 3 | iamdavidpd (Juan David Pérez) |
 | **[Flutter] Concurrent workers to sync pending sessions when back online** | Sprint 4 | iamdavidpd (Juan David Pérez) |
 | **[Flutter] Session booking at a specific date and time with availability slots** | Sprint 4 | iamdavidpd (Juan David Pérez) |
-| **[Kotlin] Offline-First Tutor Reviews Hub with eventual connectivity sync** | Sprint 4 | Juaneslot01 (Juan Esteban López) |
-| **[Kotlin] Session Lifecycle Management** | Sprint 4 | Juaneslot01 (Juan Esteban López) |
+| **[Kotlin] Offline-First Tutor Reviews Hub with eventual connectivity sync** | Sprint 4 | Juaneslot01 (Juan Esteban) |
+| **[Kotlin] Session Lifecycle Management** | Sprint 4 | Juaneslot01 (Juan Esteban) |
 | **[Flutter] Availability slots selection for tutors** | Sprint 4 | mreinaroca (Miguel Reina) |
 | **[Flutter] Tutor session history view** | Sprint 4 | mreinaroca (Miguel Reina) |
 | **[Kotlin] Session booking with eventual connectivity sync** | Sprint 4 | DanielRoaUribe (Daniel Roa Uribe) |
-| **[Flutter] Tutor Home View** | Sprint 4 | Jssoff |
-| **[Flutter] Tutor Statistics Dashboard** | Sprint 4 | Jssoff |
-| **[Flutter] Tutor Review Management View** | Sprint 4 | Jssoff |
-| **[Flutter] Tutor Review Form** | Sprint 4 | Jssoff |
-| **[Flutter] Create and Edit Tutor Reviews** | Sprint 4 | Jssoff |
+| **[Flutter] Tutor Home View** | Sprint 4 | Jssoff (Jessica) |
+| **[Flutter] Tutor Statistics Dashboard** | Sprint 4 | Jssoff (Jessica) |
+| **[Flutter] Tutor Review Management View** | Sprint 4 | Jssoff (Jessica) |
+| **[Flutter] Tutor Review Form** | Sprint 4 | Jssoff (Jessica) |
+| **[Flutter] Create and Edit Tutor Reviews** | Sprint 4 | Jssoff (Jessica) |
 
 
 ## 7.2 Complete list of BQ
@@ -356,6 +356,7 @@ To successfully acomplish this item from the deliverable, some additional sectio
 | **Which subjects show the highest tutoring demand and could become opportunities for academic partnerships?** | Type 2 | Sprint 4 | iamdavidpd (Juan David Pérez) |
 | **What is the average revenue generated per tutor in the last month?** | Type 4 | Sprint 4 | mreinaroca (Miguel Reina) |
 | **How many days has a student gone without attending a session?** | Type 1 | Sprint 4 | DanielRoaUribe (Daniel Roa Uribe) |
+| **How many new users joined the platform in the last month?** | Type 4 | Sprint 4 | Jssoff (Jessica) |
 
 
 ## 7.3 Eventual connectivity strategies
