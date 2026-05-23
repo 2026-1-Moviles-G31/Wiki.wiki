@@ -341,8 +341,8 @@ To handle poor or non-existent network conditions when a student submits a revie
 2. Action Interception: When a review is submitted, the ReviewRepositoryImpl checks the current network state. If offline, the request is intercepted and redirected to the local database instead of failing.
 3. Automatic Recovery: As soon as the NetworkMonitor detects that the device is back online, it triggers syncPendingReviews(). This function reads all pending operations from the local storage, pushes them to Firestore, and safely deletes the local copies only after a successful upload.
 
----
-# 7.3 Local storage strategies
+
+## 7.4 Local storage strategies
 
 ### Kotlin
 
@@ -351,7 +351,7 @@ To handle poor or non-existent network conditions when a student submits a revie
 Local storage is strictly utilized as a safety net for eventual connectivity. Using the Room Persistence Library, a pending_reviews table was created via the ReviewEntity. It temporarily stores the complete domain model (including studentId, tutorId, sessionId, and createdAt). This ensures that no data integrity is lost while the device is offline, allowing the app to perfectly reconstruct the NoSQL DTOs once connectivity is restored.
 
 
-## 7.3 Multi-threading/Concurrent strategies
+## 7.5 Multi-threading/Concurrent strategies
 ### Flutter - Pending Booking Recovery Worker (Juan David Perez)
 The app implements a concurrent recovery strategy for pending booking request through a dedicated new component called `PendingBookingRecoveryWorker`.
 
@@ -428,3 +428,54 @@ To prevent UI blocking and optimize network calls, a concurrent fetch strategy w
 2. Upon receiving documents, a new coroutineScope extracts all unique studentIds using a Set.
 3. It launches parallel async requests to the users collection to resolve all names simultaneously.
 4. Only when all concurrent tasks finish, the repository maps the data to the Domain model and uses send() to safely deliver the fully populated list to the UI thread.
+
+
+## 7.6 Caching strategies
+
+### Flutter 
+The Flutter front-end for the tutor-student platform applies caching at multiple layers to improve performance, support offline scenarios, and reduce unnecessary network calls. This page documents each strategy, where it is applied, and why it was chosen.
+
+#### UI Preference Caching — Dark Mode Theme
+
+**Mechanism:** Persistent key-value cache via `shared_preferences`
+
+The app stores the user's selected UI theme (light or dark mode) in `SharedPreferences` so it is restored immediately on the next launch without waiting for any network response or re-selection by the user.
+
+When the app starts, the `ThemeController` reads the cached value synchronously before the first frame is rendered. This prevents a flash of the wrong theme during startup.
+
+A bug was identified and fixed in Sprint 3 (issues #25, #24, #27) where stale cached theme values were being applied incorrectly to certain screens (auth pages and tutor pages), causing visual inconsistencies. The fix ensured the cached preference was read from a single source of truth and applied consistently across all routes.
+
+**Cached data:** `theme_mode` (string: `"light"` or `"dark"`)  
+**Storage:** `SharedPreferences`  
+**TTL:** No expiry — preference persists until the user changes it
+
+
+#### Usage Analytics Local Database Cache
+
+**Mechanism:** Persistent local cache via SQLite (`sqflite`)
+
+In Sprint 2, feature usage events (tab interactions, screen views) were stored directly in `SharedPreferences`. This was replaced in Sprint 3 (issue #22) with a proper SQLite database to support structured querying, higher write throughput, and more reliable data persistence under concurrent writes.
+
+The `UsageAnalyticsService` writes events to a local SQLite table (`usage_events`) as they happen. A background isolate (see [Multithreading Strategy](./Multithreading-Strategy)) periodically flushes batches of events to the remote analytics backend. Until they are flushed and acknowledged, records remain in the local database acting as a write-behind cache.
+
+This approach ensures no analytics events are lost if the app is closed mid-session or the network is unavailable at the time of the interaction.
+
+**Cached data:** Feature interaction events (screen name, timestamp, action type)  
+**Storage:** SQLite via `sqflite`  
+**Eviction:** Records are deleted from the local table after successful sync to the backend  
+**Responsible:** mreinaroca
+
+#### Offline Booking Queue — Write-Behind Cache
+
+**Mechanism:** Offline-first write-behind cache via SQLite
+
+When a student attempts to book a session under poor or no connectivity, the booking is not dropped or shown as failed. Instead it is persisted locally in a `pending_bookings` SQLite table (issue #30, PR #29). This table acts as a write-behind cache: the booking is accepted immediately from the user's perspective, and a background worker retries the sync once the device regains connectivity.
+
+The connectivity monitor listens to network state changes. When the device comes back online, the worker isolate reads all pending records from the local table and attempts to POST each one to the backend. Successfully synced bookings are removed from the local queue. Failed syncs are retried on the next connectivity event.
+
+This strategy directly feeds the BQ answered by the Flutter app: _"What percentage of booking attempts are completed immediately versus saved as pending due to poor connectivity?"_ The local table provides the data source for this metric.
+
+**Cached data:** Pending session booking payloads (tutor ID, student ID, date/time, subject)  
+**Storage:** SQLite via `sqflite`  
+**Eviction:** Record deleted after successful backend sync  
+**Responsible:** iamdavidpd
