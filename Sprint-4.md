@@ -542,3 +542,46 @@ This strategy directly feeds the BQ answered by the Flutter app: _"What percenta
 **Storage:** SQLite via `sqflite`  
 **Eviction:** Record deleted after successful backend sync  
 **Responsible:** iamdavidpd
+
+#### Local Storage via SharedPreferences — Review and Tutor Statistics Cache
+
+**Mechanism:** Persistent key-value cache via `SharedPreferences` wrapped in `LocalCacheService`
+
+- **ReviewService:** Stores the list of reviews per tutor as JSON in `review.list.<tutorId>`.
+- **TutorStatisticsViewModel:** Stores combined snapshot of statistics and rating in `tutor.statistics.combined.<userId>`.
+- When a review is created or edited, the corresponding cache for the tutor is invalidated (`remove()`) to ensure the next load fetches fresh data.
+
+**Cached data:** Tutor reviews, combined tutor statistics  
+**Storage:** `SharedPreferences` via `LocalCacheService`  
+**Eviction:** Invalidate specific cache key on review creation/edit  
+**Responsible:** Jssoff (Jessica)  
+
+---
+
+#### Cache-First Strategy — Instant UI Loading
+
+**Mechanism:** Read from local cache first, then refresh in background from Firebase
+
+- On page load, the app reads cached data without showing a loading spinner → UI renders instantly.
+- Simultaneously, a background refresh fetches fresh data from Firebase.
+- When fresh data arrives, the UI updates silently, providing a smooth user experience.
+
+**Cached data:** Tutor reviews, tutor statistics  
+**Storage:** `SharedPreferences`  
+**Responsible:** Jssoff (Jessica)  
+
+---
+
+#### Eventual Connectivity Handling — Offline to Online Sync
+
+**Mechanism:** Connectivity-aware refresh with visual feedback
+
+- Listens to `Connectivity().onConnectivityChanged` stream.
+- If the device was offline and displaying cached data, upon reconnecting:
+  - Background auto-refresh triggers without user action.
+  - Yellow banner “Showing cached data” switches to blue “Updating…” during sync.
+  - Banner disappears once data is up-to-date.
+
+**Cached data:** Tutor reviews, tutor statistics  
+**Storage:** `SharedPreferences`  
+**Responsible:** Jssoff (Jessica)  
