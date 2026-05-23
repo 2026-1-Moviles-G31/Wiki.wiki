@@ -68,7 +68,9 @@ Notice there is a peak latency due to the build method, each time the user press
 <img width="642" alt="image" src="https://github.com/user-attachments/assets/914cfb2c-0da5-4e7f-ab85-81c224a7897d" />
 
 
+<img width="1911" height="auto" alt="image" src="https://github.com/user-attachments/assets/5b5148c0-4f27-487a-9d12-2055c38cdb38" />
 
+Notice now, there is only one high latency peak (because of the GUI specific page creation) but the other peaks of high latency are gone. 
 
 ## 3.2. Usage of `wait` to load the upcoming and history sessions non-sequentially (Juan David)
 [Video for subsections 2.2. - 2.3. - 2.4.](https://youtu.be/dSx85fVS4ac?si=5c0rLBVbiVvoi8BC)
