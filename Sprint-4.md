@@ -325,6 +325,9 @@ To successfully acomplish this item from the deliverable, some additional sectio
 | **[Flutter] Local database for usage tracking (replaces SharedPreferences)** | Sprint 3 | mreinaroca (Miguel) |
 | **[Flutter] Multithreading (worker isolate) for UsageAnalyticsTracking** | Sprint 3 | mreinaroca (Miguel) |
 | **[Flutter] Offline-First Session Booking (eventual connectivity sync)** | Sprint 3 | iamdavidpd |
+| **[Flutter] Local storage for tutor listing, filtering, and authentication features** | Sprint 3 | Jssoff |
+| **[Flutter] Multithreading for tutor-related functionalities** | Sprint 3 | Jssoff |
+| **[Flutter] Eventual connectivity sync strategies for tutor and authentication flows** | Sprint 3 | Jssoff |
 | **[Flutter] Concurrent workers to sync pending sessions when back online** | Sprint 4 | iamdavidpd (Juan David Pérez) |
 | **[Flutter] Session booking at a specific date and time with availability slots** | Sprint 4 | iamdavidpd (Juan David Pérez) |
 | **[Kotlin] Offline-First Tutor Reviews Hub with eventual connectivity sync** | Sprint 4 | Juaneslot01 (Juan Esteban López) |
