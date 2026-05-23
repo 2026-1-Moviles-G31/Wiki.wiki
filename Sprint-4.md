@@ -276,7 +276,7 @@ The most important part of the micro-optimization is the code-level change: `fea
 
 ---
 
-# Sprint 3 Features
+# Sprint 3 additional features
 
 | # | Feature | Member | Programming Language / Framework |
 |:-:|---------|--------|----------------------------------|
@@ -314,6 +314,10 @@ The most important part of the micro-optimization is the code-level change: `fea
 | 4 | Availability slot in tutor view | Miguel Reina | Flutter |
 | 5 | Sessions in tutor view | Miguel Reina | Flutter |
 | 6 | History in sessions view | Daniel Roa | Kotlin |
+| 7 | Tutor Home view | Jessica Garay | Flutter |
+| 8 | Review Management view | Jessica Garay | Flutter |
+| 9 | Tutor Review Form view | Jessica Garay | Flutter |
+| 10 | Tutor Statistics view | Jessica Garay | Flutter |
 
 ---
 # 6. Business Questions implemented
@@ -322,6 +326,7 @@ The most important part of the micro-optimization is the code-level change: `fea
 | 1 | Juan David Perez | Which subjects show the highest tutoring demand and could become opportunities for academic partnerships? | Analytics Front | Flutter |
 | 2 | Miguel Arturo Reina  |  What is the average revenue generated per tutor in the last month? | Analytics Front  |  Flutter |
 | 3 | Daniel Roa Uribe  | How many days without attending a session | Home Page | Kotlin |                                                      
+| 4 | Jessica Garay | How many new users joined the platform in the last month? | Analytics Front | Flutter |
 
 ---
 # 7 Functionalities and design details 
