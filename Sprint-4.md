@@ -36,17 +36,16 @@ The implemented features directly support this proposition. Login and signup wit
 Here is a summary of the implemented micro-optimizations made for this Sprint
 | Microptimization strategy | Repository / App | Feature involved | Team Member |
 |---|---|---|---|
-| Usage of `const` constructors as much as possible | Flutter | NavigationBar for student and tutor menu | Miguel Reina |
-| Usage of `wait` to load the upcoming and history sessions non-sequentially | Flutter | Sessions page and both of its tabs | Juan David  |
-| Implementation of a 300ms debouncer for the typing search bar | Flutter | Home page and its search | Juan David |
-| Usage of onChangedEnd for the price range bar | Flutter | Home page and it price range | Juan David |
-|  |  |  | Jessica |
+| Usage of `const` constructors as much as possible | Flutter | NavigationBar for student and tutor menu | Miguel Reina, Juan David, Jessica |
+| Usage of `wait` to load the upcoming and history sessions non-sequentially | Flutter | Sessions page and both of its tabs | Miguel Reina, Juan David , Jessica|
+| Implementation of a 300ms debouncer for the typing search bar | Flutter | Home page and its search | Miguel Reina, Juan David , Jessica |
+| Usage of onChangedEnd for the price range bar | Flutter | Home page and it price range | Miguel Reina, Juan David, Jessica |
 | Usage of unique key parameters in LazyColumn to prevent redundant UI recompositions | Kotlin | Reviews Hub | Juan Esteban |
 | Search optimization using indexed loops, preallocated HashMap, and normalized query caching to reduce intermediate collections, GC pressure, and CPU overhead  | Kotlin | Tutor search and filtering (ExploreViewModel) | Daniel | 
 
 
 
-## 3.1. Usage of `const` constructors as much as possible (by Miguel Reina)
+## 3.1. Usage of `const` constructors as much as possible (by Miguel, Juan David, Jessica)
 
 The official [Flutter documentation](https://docs.flutter.dev/perf/best-practices) recommends marking constant objects with const wherever possible. This tells the Flutter engine to skip re-rendering widgets that haven't changed, reducing work on the main thread and keeping the UI smooth
 
@@ -117,7 +116,7 @@ But with this micro-optimization, the price range bar will wait until the onChan
 
 This improve the performance in the same way as subsection 2.3. because it would make the query to wait for a bit before it starts, stopping unnecessary queries.
 
-## 3.5 Usage of unique key parameters in LazyColumn to prevent redundant UI recompositions (by Juan Esteban)
+## 3.5 Usage of unique key parameters in LazyColumn to prevent redundant UI recompositions (by Miguel, Juan David, Jessica)
 
 Following the official [Jetpack Compose Performance Best Practices](https://developer.android.com/develop/ui/compose/performance/bestpractices), we implemented a proactive UI micro-optimization for our newly created dynamic lists.
 
