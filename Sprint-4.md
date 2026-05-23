@@ -266,8 +266,8 @@ The most important part of the micro-optimization is the code-level change: `fea
 | # |                 Feature                | Member       | Programming Language |
 |:-:|:--------------------------------------:|--------------|----------------------|
 | 1 | 'Book session' student view | Juan David Pérez | Flutter |
-| 2 |  'Write Review' Dialog | Juan Esteban Lopez  | Kotlin  |
-| 3 |  Tutor Reviews Hub | Juan Esteban Lopez  | Kotlin  |
+| 2 | 'Write Review' Dialog | Juan Esteban Lopez  | Kotlin  |
+| 3 | Tutor Reviews Hub | Juan Esteban Lopez  | Kotlin  |
 | 4 | Availability slot in tutor view | Miguel Reina | Flutter |
 | 5 | Sessions in tutor view | Miguel Reina | Flutter |
 | 6 | History in sessions view | Daniel Roa | Kotlin |
@@ -283,7 +283,53 @@ The most important part of the micro-optimization is the code-level change: `fea
 ---
 # 7 Functionalities and design details 
 
-## 7.1 Eventual connectivity strategies
+To successfully acomplish this item from the deliverable, some additional sections are presented so that the content is complete. The other sections can be found before this one. 
+
+## 7.1 Complete list of functionalities
+| Functionality | Sprint | Member |
+|---|---|---|
+| **[Kotlin] User Login** | Sprint 2 | Juaneslot01 |
+| **[Kotlin] User Sign Up** | Sprint 2 | Juaneslot01 |
+| **[Kotlin] User profile view with location** | Sprint 2 | DanielRoaUribe |
+| **[Flutter] Bottom navigation bar** | Sprint 2 | mreinaroca (Miguel) |
+| **[Flutter] Feature and tab interaction tracking** | Sprint 2 | mreinaroca (Miguel) |
+| **[Flutter] List of tutors component** | Sprint 2 | Jssoff |
+| **[Flutter] Context-aware Light/Dark mode theme** | Sprint 2 | iamdavidpd |
+| **[Flutter] Biometric login (fingerprint/face)** | Sprint 2 | iamdavidpd |
+| **[Flutter] Analytics back-end connection** | Sprint 2 | mreinaroca (Miguel) |
+| **[Kotlin] Backend integration ** | Sprint 3 | Juaneslot01 |
+| **[Kotlin] User session persistence (SharedPreferences)** | Sprint 3 | Juaneslot01 |
+| **[Kotlin] Session booking flow** | Sprint 3 | Juaneslot01 |
+| **[Kotlin] Network connectivity monitor** | Sprint 3 | DanielRoaUribe |
+| **[Kotlin] Offline banner (UX)** | Sprint 3 | DanielRoaUribe |
+| **[Flutter] Local database for usage tracking (replaces SharedPreferences)** | Sprint 3 | mreinaroca (Miguel) |
+| **[Flutter] Multithreading (worker isolate) for UsageAnalyticsTracking** | Sprint 3 | mreinaroca (Miguel) |
+| **[Flutter] Offline-First Session Booking (eventual connectivity sync)** | Sprint 3 | iamdavidpd |
+| **[Flutter] Concurrent workers to sync pending sessions when back online** | Sprint 4 | iamdavidpd (Juan David Pérez) |
+| **[Flutter] Session booking at a specific date and time with availability slots** | Sprint 4 | iamdavidpd (Juan David Pérez) |
+| **[Kotlin] Offline-First Tutor Reviews Hub with eventual connectivity sync** | Sprint 4 | Juaneslot01 (Juan Esteban López) |
+| **[Kotlin] Session Lifecycle Management** | Sprint 4 | Juaneslot01 (Juan Esteban López) |
+| **[Flutter] Availability slots selection for tutors** | Sprint 4 | mreinaroca (Miguel Reina) |
+| **[Flutter] Tutor session history view** | Sprint 4 | mreinaroca (Miguel Reina) |
+| **[Kotlin] Session booking with eventual connectivity sync** | Sprint 4 | DanielRoaUribe (Daniel Roa Uribe) |
+
+## 7.2 Complete list of BQ
+
+> There are few BQ since some members at some sprints did not developed a BQ for that sprint. 
+
+| BQ | BQ Type | Sprint | Member |
+|---|---|---|---|
+| **Where are the top 5 code locations where the app fails?** | Type 1 | Sprint 2 | Juaneslot01 (Juan Esteban) |
+| **What are the most used features in our app in a given period time?** | Type 3 | Sprint 2 | mreinaroca (Miguel Reina) |
+| **What percentage of booking attempts are completed immediately vs saved as pending due to poor connectivity?** | Type 2 | Sprint 3 | iamdavidpd (Juan David Pérez) |
+| **Which days and time slots show the highest tutoring session demand?** | Type 5 | Sprint 3 | mreinaroca (Miguel Reina) |
+| **Which tutoring-subject has increased the most in demand in the last week?** | Type 5 | Sprint 3 | Jssoff (Jessica) |
+| **Which subjects show the highest tutoring demand and could become opportunities for academic partnerships?** | Type 2 | Sprint 4 | iamdavidpd (Juan David Pérez) |
+| **What is the average revenue generated per tutor in the last month?** | Type 4 | Sprint 4 | mreinaroca (Miguel Reina) |
+| **How many days has a student gone without attending a session?** | Type 1 | Sprint 4 | DanielRoaUribe (Daniel Roa Uribe) |
+
+
+## 7.3 Eventual connectivity strategies
 
 ### Kotlin
 
@@ -296,7 +342,7 @@ To handle poor or non-existent network conditions when a student submits a revie
 3. Automatic Recovery: As soon as the NetworkMonitor detects that the device is back online, it triggers syncPendingReviews(). This function reads all pending operations from the local storage, pushes them to Firestore, and safely deletes the local copies only after a successful upload.
 
 ---
-# 7.2 Local storage strategies
+# 7.3 Local storage strategies
 
 ### Kotlin
 
