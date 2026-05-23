@@ -456,6 +456,21 @@ To prevent UI blocking and optimize network calls, a concurrent fetch strategy w
 3. It launches parallel async requests to the users collection to resolve all names simultaneously.
 4. Only when all concurrent tasks finish, the repository maps the data to the Domain model and uses send() to safely deliver the fully populated list to the UI thread.
 
+#### Concurrent Pending Booking Sync (Daniel Roa)   
+
+To improve recovery after connectivity is restored, the tutor booking flow uses a concurrent synchronization strategy for pending booking requests stored locally.
+
+A repository-level synchronization process is triggered when the `NetworkMonitor` detects that the device is back online.  
+The repository reads all booking requests currently marked as `PENDING` or `SYNCING` from the local Room database.  
+Using Kotlin Coroutines, the sync process enters a `supervisorScope` and launches a separate coroutine for each pending booking request. This allows multiple booking retries to be processed concurrently without blocking the UI thread.  
+
+A `Mutex` is used to prevent overlapping global sync executions, ensuring that only one recovery cycle runs at a time while still allowing individual booking operations inside that cycle to execute in parallel.  
+Each coroutine independently attempts the remote Firestore booking transaction and then updates the local state based on the result:
+- `CONFIRMED` if the remote booking succeeds
+- `FAILED` if the slot is no longer available
+- `PENDING` if the retry still fails because of temporary network problems
+
+This strategy improves responsiveness and scalability during reconnection, especially when multiple offline booking actions were accumulated before the device regained connectivity.
 
 ## 7.6 Caching strategies
 
