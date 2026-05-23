@@ -259,15 +259,50 @@ The most important part of the micro-optimization is the code-level change: `fea
 
 ---
 # 4. List of implemented features (IF)
+
+
+# Sprint 2 Features
+
 | # | Feature | Member | Programming Language / Framework |
 |:-:|---------|--------|----------------------------------|
-| 1 | Concurrent workers to sync the pending sessions when the app is back online | Juan David Pérez | Flutter |
-| 2 | Booking a session at a specific date and time after fetching the availability slots | Juan David Perez | Flutter  |
-| 3 | Offline-first Tutor Reviews Hub with eventual connectivity sync | Juan Esteban Lopez  | Kotlin |
+| 1 | Navigation Bar and routing (stack) allowing the user (student) to navigate different pages. Feature Usage tracking from GUI to backend analytics front. | Miguel Reina | Flutter / Dart - Python - React/D3 |
+| 2 | Authentication via Sign up and Login | Juan Esteban López | Kotlin |
+| 3 | Student's home screen, allowing the user (Student) to see different Tutors to choose from | Juan Esteban López | Kotlin |
+| 4 | Listing all of the tutors in the home page | Jessica Garay | Flutter |
+| 5 | Context aware theme (Light-Dark mode) according to the settings of the device, or according to time | Juan David Perez | Flutter |
+| 6 | Login using biometrics sensors | Juan David Perez | Flutter |
+| 7 | Geolocalization system for checking tutors nearby | Daniel Roa Uribe | Kotlin |
+| 8 | Edit profile and upload photos using the camera | Jessica Garay | Flutter 
+
+---
+
+# Sprint 3 Features
+
+| # | Feature | Member | Programming Language / Framework |
+|:-:|---------|--------|----------------------------------|
+| 1 | Booking a session from the detailed tutor page | Juan David Perez | Flutter |
+| 2 | Authentication via Sign up and Login | Jessica Garay | Flutter |
+| 3 | Implement tutor profile view | Daniel Roa | Kotlin |
+| 4 | Booking a session from the tutor page or home page | Daniel Roa | Kotlin |
+| 5 | Search Caching Strategy | Daniel Roa | Kotlin |
+| 6 | Session list for upcoming and past sessions | Juan Esteban López | Kotlin |
+
+---
+
+# Sprint 4 Features
+
+| # | Feature | Member | Programming Language / Framework |
+|:-:|---------|--------|----------------------------------|
+| 1 | Concurrent workers to sync pending sessions when the app is back online | Juan David Perez | Flutter |
+| 2 | Booking a session at a specific date and time after fetching availability slots | Juan David Perez | Flutter |
+| 3 | Offline-first Tutor Reviews Hub with eventual connectivity sync | Juan Esteban Lopez | Kotlin |
 | 4 | Session Lifecycle Management | Juan Esteban Lopez | Kotlin |
 | 5 | Availability slots choosing for tutors | Miguel Reina | Flutter |
 | 6 | History sessions for tutors | Miguel Reina | Flutter |
-| 7 | Session Booking with eventual connectivity sync | Daniel Roa Uribe | Kotlin |                                                            
+| 7 | Session Booking with eventual connectivity sync | Daniel Roa Uribe | Kotlin |
+| 8 | Tutor statistics dashboard showing tutor performance and earnings | Jessica Garay | Flutter |
+| 9 | Functionality to create and edit tutor reviews | Jessica Garay | Flutter |
+                                                          
 
 ---
 # 5. GUI views implemented
