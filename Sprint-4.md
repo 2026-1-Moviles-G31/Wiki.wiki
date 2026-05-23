@@ -1,5 +1,6 @@
+# 1. Ethics video 
 
-# 1. Value proposition and justification
+# 2. Value proposition and justification
 
 ### **Value Proposition**
 
@@ -30,7 +31,7 @@ The implemented features directly support this proposition. Login and signup wit
 <img src="https://github.com/user-attachments/assets/f65e8dc4-3899-41a0-b401-95c7924c398e" width="400"/>
 
 ---
-# 2. Implemented micro-optimizations
+# 3. Implemented micro-optimizations
 
 Here is a summary of the implemented micro-optimizations made for this Sprint
 | Microptimization strategy | Repository / App | Feature involved | Team Member |
@@ -45,7 +46,7 @@ Here is a summary of the implemented micro-optimizations made for this Sprint
 
 
 
-## 2.1. Usage of `const` constructors as much as possible (by Miguel Reina)
+## 3.1. Usage of `const` constructors as much as possible (by Miguel Reina)
 
 The official [Flutter documentation](https://docs.flutter.dev/perf/best-practices) recommends marking constant objects with const wherever possible. This tells the Flutter engine to skip re-rendering widgets that haven't changed, reducing work on the main thread and keeping the UI smooth
 
@@ -62,7 +63,7 @@ Thus, we made changes primarily to the navigation bars the app (student navigati
 <img width="642" alt="image" src="https://github.com/user-attachments/assets/914cfb2c-0da5-4e7f-ab85-81c224a7897d" />
 
 
-## 2.2. Usage of `wait` to load the upcoming and history sessions non-sequentially (Juan David)
+## 3.2. Usage of `wait` to load the upcoming and history sessions non-sequentially (Juan David)
 [Video for subsections 2.2. - 2.3. - 2.4.](https://youtu.be/dSx85fVS4ac?si=5c0rLBVbiVvoi8BC)
 
 Initially the application was loading sequentially the upcoming sessions and then the history sessions, causing a little delay since history had to wait for upcoming to load:
@@ -75,7 +76,7 @@ To micro-optimize this, it was decided that it would be better to load both of t
 
 So now the app would fetch both of them at the same time reducing delay.
 
-## 2.3. Implementation of a 300ms debouncer for the typing search bar
+## 3.3. Implementation of a 300ms debouncer for the typing search bar
 [Video for subsections 2.2. - 2.3. - 2.4.](https://youtu.be/dSx85fVS4ac?si=5c0rLBVbiVvoi8BC)
 
 When the searching bar was used, the application would to start to look for what was being typed right away:
@@ -94,7 +95,7 @@ This could affect the performance in a bad way since it would try to search as s
 
 This reduces the cpu used on every query since it will not be searching after every letter is typed, but it will wait for a bit.
 
-## 2.4. Usage of onChangedEnd for the price range bar
+## 3.4. Usage of onChangedEnd for the price range bar
 [Video for subsections 2.2. - 2.3. - 2.4.](https://youtu.be/dSx85fVS4ac?si=5c0rLBVbiVvoi8BC)
 
 Initially, when the price range bar was used, it would start to filter after every single pixel of movement, since it was acting onChange:
@@ -107,7 +108,7 @@ But with this micro-optimization, the price range bar will wait until the onChan
 
 This improve the performance in the same way as subsection 2.3. because it would make the query to wait for a bit before it starts, stopping unnecessary queries.
 
-## 2.5 Usage of unique key parameters in LazyColumn to prevent redundant UI recompositions (by Juan Esteban)
+## 3.5 Usage of unique key parameters in LazyColumn to prevent redundant UI recompositions (by Juan Esteban)
 
 Following the official [Jetpack Compose Performance Best Practices](https://developer.android.com/develop/ui/compose/performance/bestpractices), we implemented a proactive UI micro-optimization for our newly created dynamic lists.
 
@@ -119,7 +120,7 @@ To optimize the newly implemented Tutor Reviews Hub (WriteReviewScreen) and prev
 
 <img width="668" alt="image" src="https://github.com/user-attachments/assets/70c9d5f2-1b96-4139-b366-4c13a2098f25" />
 
-## 2.6 Search Tutor optimization using indexed loops and HashMap counting (by Daniel)
+## 3.6 Search Tutor optimization using indexed loops and HashMap counting (by Daniel)
 
 The Search Tutor feature in the Kotlin app was micro-optimized in `ExploreViewModel.kt`.
 
@@ -249,7 +250,7 @@ The most important part of the micro-optimization is the code-level change: `fea
 
 
 ---
-# 3. List of implemented features (IF)
+# 4. List of implemented features (IF)
 | # | Feature | Member | Programming Language / Framework |
 |:-:|---------|--------|----------------------------------|
 | 1 | Concurrent workers to sync the pending sessions when the app is back online | Juan David Pérez | Flutter |
@@ -261,7 +262,7 @@ The most important part of the micro-optimization is the code-level change: `fea
 | 7 | Session Booking with eventual connectivity sync | Daniel Roa Uribe | Kotlin |                                                            
 
 ---
-# 4. GUI views implemented
+# 5. GUI views implemented
 | # |                 Feature                | Member       | Programming Language |
 |:-:|:--------------------------------------:|--------------|----------------------|
 | 1 | 'Book session' student view | Juan David Pérez | Flutter |
@@ -272,7 +273,7 @@ The most important part of the micro-optimization is the code-level change: `fea
 | 6 | History in sessions view | Daniel Roa | Kotlin |
 
 ---
-# 5. Business Questions implemented
+# 6. Business Questions implemented
 | # | Member | BQ implemented | Answer Location | Subgroup |
 |:-:|--------|----------------|-----------------| -------- |
 | 1 | Juan David Perez | Which subjects show the highest tutoring demand and could become opportunities for academic partnerships? | Analytics Front | Flutter |
@@ -280,11 +281,13 @@ The most important part of the micro-optimization is the code-level change: `fea
 | 3 | Daniel Roa Uribe  | How many days without attending a session | Home Page | Kotlin |                                                      
 
 ---
-# 6. Eventual connectivity strategies
+# 7 Functionalities and design details 
 
-## Kotlin
+## 7.1 Eventual connectivity strategies
 
-### Offline Reviews Sync (Juan Esteban)
+### Kotlin
+
+#### Offline Reviews Sync (Juan Esteban)
 
 To handle poor or non-existent network conditions when a student submits a review, the app implements a reactive eventual connectivity strategy.
 
@@ -293,17 +296,17 @@ To handle poor or non-existent network conditions when a student submits a revie
 3. Automatic Recovery: As soon as the NetworkMonitor detects that the device is back online, it triggers syncPendingReviews(). This function reads all pending operations from the local storage, pushes them to Firestore, and safely deletes the local copies only after a successful upload.
 
 ---
-# 7. Local storage strategies
+# 7.2 Local storage strategies
 
-## Kotlin
+### Kotlin
 
-### Room Database for Pending Operations (Juan Esteban)
+#### Room Database for Pending Operations (Juan Esteban)
 
 Local storage is strictly utilized as a safety net for eventual connectivity. Using the Room Persistence Library, a pending_reviews table was created via the ReviewEntity. It temporarily stores the complete domain model (including studentId, tutorId, sessionId, and createdAt). This ensures that no data integrity is lost while the device is offline, allowing the app to perfectly reconstruct the NoSQL DTOs once connectivity is restored.
 
 
-# 8. Multi-threading/Concurrent strategies
-## Flutter - Pending Booking Recovery Worker (Juan David Perez)
+## 7.3 Multi-threading/Concurrent strategies
+### Flutter - Pending Booking Recovery Worker (Juan David Perez)
 The app implements a concurrent recovery strategy for pending booking request through a dedicated new component called `PendingBookingRecoveryWorker`.
 
 This worker is responsible for automatically retrying session bookings that were saved locally when the user experienced poor or unavailable connectivity.
@@ -368,9 +371,9 @@ flowchart TD
     N --> O[Finish worker execution]
 ```
 
-## Kotlin
+### Kotlin
 
-### Parallel Client-Side Joins for NoSQL (Juan Esteban)
+#### Parallel Client-Side Joins for NoSQL (Juan Esteban)
 
 In NoSQL databases like Firestore, data is denormalized. The reviews collection only stores the studentId, meaning the UI needs to resolve the actual names before rendering the Hub.
 To prevent UI blocking and optimize network calls, a concurrent fetch strategy was implemented using Kotlin Coroutines (async / await):
@@ -379,8 +382,3 @@ To prevent UI blocking and optimize network calls, a concurrent fetch strategy w
 2. Upon receiving documents, a new coroutineScope extracts all unique studentIds using a Set.
 3. It launches parallel async requests to the users collection to resolve all names simultaneously.
 4. Only when all concurrent tasks finish, the repository maps the data to the Domain model and uses send() to safely deliver the fully populated list to the UI thread.
-
----
-
-# 9. Caching strategies
----
