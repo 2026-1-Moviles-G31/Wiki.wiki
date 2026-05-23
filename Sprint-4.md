@@ -68,6 +68,8 @@ Notice there is a peak latency due to the build method, each time the user press
 <img width="642" alt="image" src="https://github.com/user-attachments/assets/914cfb2c-0da5-4e7f-ab85-81c224a7897d" />
 
 
+
+
 ## 3.2. Usage of `wait` to load the upcoming and history sessions non-sequentially (Juan David)
 [Video for subsections 2.2. - 2.3. - 2.4.](https://youtu.be/dSx85fVS4ac?si=5c0rLBVbiVvoi8BC)
 
